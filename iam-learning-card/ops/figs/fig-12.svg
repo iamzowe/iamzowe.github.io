@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 520" role="img" aria-label="客服问题怎么分流" font-size="11" width="1000" height="520" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="520" fill="#ffffff"/>
+  <defs>
+    <marker id="o10-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">大半问题平台自己就能答：先查交易和单据，答不了的才转 vendor</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">高频问题按「先查什么 → 谁来答」分三条路；问题的排序不代表频次</text>
+  <text x="24" y="92" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">用户问的</text>
+  <text x="244" y="92" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">先查什么</text>
+  <g>
+    <rect x="550" y="74" width="124" height="360" rx="8" fill="#ffffff" fill-opacity="1" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="612" y="92" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台自答</text>
+    <text x="612" y="106" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">FAQ、机器人，不用查</text>
+  </g>
+  <g>
+    <rect x="690" y="74" width="124" height="360" rx="8" fill="#eeeeeb" fill-opacity="0.8" stroke="none" stroke-width="1"/>
+    <text x="752" y="92" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">查系统后答</text>
+    <text x="752" y="106" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">客服后台查单据</text>
+  </g>
+  <g>
+    <rect x="830" y="74" width="124" height="360" rx="8" fill="#ffffff" fill-opacity="1" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="892" y="92" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">转 vendor</text>
+    <text x="892" y="106" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">平台查不到、做不了的</text>
+  </g>
+  <g>
+    <rect x="24" y="114" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="132" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">怎么充值、费用多少、哪里能刷</text>
+    <path d="M226 128H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="114" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="254" y="132" font-size="9.5" fill="#5d6066" text-anchor="start" font-weight="400">不用查：FAQ 写清楚</text>
+    <path d="M504 128H603" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="612" cy="128" r="6" fill="#1c1d1f"/>
+  </g>
+  <g>
+    <rect x="24" y="154" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="172" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">刷卡被拒</text>
+    <path d="M226 168H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="154" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="172" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">交易的拒绝原因码</text>
+    <path d="M504 168H743" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="752" cy="168" r="6" fill="#1c1d1f"/>
+    <g>
+      <path d="M760 168H883" fill="none" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#o10-ak)"/>
+      <circle cx="892" cy="168" r="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+      <text x="822" y="162" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">vendor 侧原因</text>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="194" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="212" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">充值没到账</text>
+    <path d="M226 208H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="194" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="212" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">充值单状态</text>
+    <path d="M504 208H743" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="752" cy="208" r="6" fill="#1c1d1f"/>
+  </g>
+  <g>
+    <rect x="24" y="234" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="252" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">扣的钱和刷的不一样</text>
+    <path d="M226 248H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="234" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="252" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">授权金额和入账金额（汇率、小费）</text>
+    <path d="M504 248H743" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="752" cy="248" r="6" fill="#1c1d1f"/>
+  </g>
+  <g>
+    <rect x="24" y="274" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="292" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">退款多久到</text>
+    <path d="M226 288H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="274" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="292" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">退款交易是否已入账</text>
+    <path d="M504 288H743" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="752" cy="288" r="6" fill="#1c1d1f"/>
+    <g>
+      <path d="M760 288H883" fill="none" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="4 3" marker-end="url(#o10-ak)"/>
+      <circle cx="892" cy="288" r="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+      <text x="822" y="282" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">超过商户承诺时间</text>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="314" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="332" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">卡被冻了</text>
+    <path d="M226 328H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="314" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="332" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">卡操作记录里的冻结来源</text>
+    <path d="M504 328H743" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="752" cy="328" r="6" fill="#1c1d1f"/>
+  </g>
+  <g>
+    <rect x="24" y="354" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="372" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">返现什么时候到</text>
+    <path d="M226 368H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="354" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="372" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">奖励单状态和观察期</text>
+    <path d="M504 368H743" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="752" cy="368" r="6" fill="#1c1d1f"/>
+  </g>
+  <g>
+    <rect x="24" y="394" width="200" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="412" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">要求争议、拒付</text>
+    <path d="M226 408H241" stroke="#b9b6ad" stroke-width="1"/>
+    <rect x="244" y="394" width="258" height="28" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="254" y="412" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">原交易，收齐材料</text>
+    <path d="M504 408H883" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o10-ak)"/>
+    <circle cx="892" cy="408" r="6" fill="#1c1d1f"/>
+  </g>
+  <rect x="24" y="452" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="471" font-size="10.5" fill="#1c1d1f">客服后台能查到交易、充值单、卡操作、奖励单，也能代用户冻卡；查得到，大部分问题就不用转 vendor【6.1 客服】</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="503">图例：</text>
+    <circle cx="66" cy="500" r="6" fill="#1c1d1f"/>
+    <text x="78" y="503">通常由这条路答</text>
+    <circle cx="184" cy="500" r="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <path d="M194 500H218" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="224" y="503">特定情况下再转，灰字是条件</text>
+    <rect x="384" y="492" width="26" height="16" rx="3" fill="#eeeeeb" fill-opacity="0.8"/>
+    <text x="416" y="503">大半问题走这一列</text>
+    <rect x="524" y="492" width="26" height="16" rx="3" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 3"/>
+    <text x="556" y="503">虚线框 = 不用查单据</text>
+  </g>
+</svg>

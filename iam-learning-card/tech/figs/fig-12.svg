@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 514" role="img" aria-label="交易状态机" font-size="11" width="1000" height="514" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="514" fill="#ffffff"/>
+  <defs>
+    <marker id="s11-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="s11-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">交易：状态只往前走；退款是一笔新交易，关联原交易</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">一笔交易 = vendor 的一笔授权或入账，或平台的一张充值单、奖励单；括号里是谁触发；资金模式 A、B 相同</text>
+  <circle cx="40" cy="214" r="6" fill="#1c1d1f"/>
+  <path d="M47 214H129" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="36" y="202" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">授权事件：V 批准</text>
+  <g>
+    <rect x="132" y="192" width="136" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="200" y="212" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">AUTHORIZED</text>
+    <text x="200" y="226" text-anchor="middle" font-size="9" fill="#5d6066">已授权</text>
+  </g>
+  <path d="M174 190C170 150 230 150 226 188" fill="none" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#s11-ak)"/>
+  <text x="200" y="150" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">增量授权、部分撤销：只改授权金额，状态不变</text>
+  <g>
+    <rect x="472" y="192" width="136" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="540" y="212" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">POSTED</text>
+    <text x="540" y="226" text-anchor="middle" font-size="9" fill="#5d6066">已入账</text>
+  </g>
+  <path d="M270 214H469" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="370" y="206" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">入账事件（vendor）</text>
+  <text x="370" y="230" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">入账金额可以 ≠ 授权金额，以入账为准</text>
+  <text x="370" y="244" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">迟到的授权事件不会把它拉回</text>
+  <circle cx="506" cy="120" r="6" fill="#1c1d1f"/>
+  <path d="M506 127V189" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="496" y="116" font-size="9" fill="#1c1d1f" text-anchor="end" font-weight="400">没有授权直接入账（vendor）</text>
+  <text x="496" y="130" font-size="8.5" fill="#5d6066" text-anchor="end" font-weight="400">如部分线下交易、强制入账</text>
+  <circle cx="574" cy="120" r="6" fill="#1c1d1f"/>
+  <path d="M574 127V189" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="584" y="116" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">平台构建的交易（平台）</text>
+  <text x="584" y="130" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">单子完成时直接建成</text>
+  <circle cx="40" cy="352" r="6" fill="#1c1d1f"/>
+  <path d="M47 352H129" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="36" y="340" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">授权事件：V 拒绝</text>
+  <g>
+    <rect x="132" y="330" width="136" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="200" y="350" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">DECLINED</text>
+    <text x="200" y="364" text-anchor="middle" font-size="9" fill="#5d6066">已拒绝</text>
+  </g>
+  <text x="200" y="392" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">decline_code 记拒绝原因</text>
+  <text x="200" y="406" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">适配器翻成平台的原因码</text>
+  <g>
+    <rect x="312" y="330" width="136" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="380" y="350" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">REVERSED</text>
+    <text x="380" y="364" text-anchor="middle" font-size="9" fill="#5d6066">已撤销</text>
+  </g>
+  <path d="M240 238L350 327" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="278" y="305" font-size="9" fill="#1c1d1f" text-anchor="end" font-weight="400">撤销或授权过期（vendor）</text>
+  <text x="380" y="392" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">A：vendor 释放卡上占用</text>
+  <text x="380" y="406" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">B：解冻用户的 U（5.4）</text>
+  <path d="M414 328L494 239" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+  <text x="452" y="262" font-size="9" fill="#1c1d1f" text-anchor="end" font-weight="400">授权过期后迟到的入账（vendor）</text>
+  <text x="452" y="276" font-size="8.5" fill="#5d6066" text-anchor="end" font-weight="400">只有因过期撤销的能转，照常入账</text>
+  <path d="M540 238V319" fill="none" stroke="#2b7bd6" stroke-width="1.3" stroke-dasharray="2 3" marker-start="url(#s11-ai)"/>
+  <text x="548" y="290" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">之后退款（vendor）</text>
+  <rect x="482" y="322" width="200" height="82" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+  <text x="494" y="340" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">退款：新建一笔交易</text>
+  <text x="494" y="357" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">txn_type = REFUND，直接 POSTED</text>
+  <text x="494" y="372" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">origin_txn_no 指向原交易</text>
+  <text x="494" y="387" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">原交易保持 POSTED 不变</text>
+  <rect x="742" y="96" width="234" height="308" rx="8" fill="#eeeeeb" fill-opacity="0.7"/>
+  <text x="754" y="116" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">交易类型（txn_type）和来源（source）</text>
+  <rect x="752" y="128" width="214" height="20" rx="4" fill="#ffffff"/>
+  <text x="762" y="142" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="700">source = VENDOR：vendor 构建</text>
+  <g>
+    <text x="762" y="166" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">PURCHASE</text>
+    <text x="866" y="166" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">消费</text>
+  </g>
+  <g>
+    <text x="762" y="184" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">REFUND</text>
+    <text x="866" y="184" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">退款</text>
+  </g>
+  <g>
+    <text x="762" y="202" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">FEE</text>
+    <text x="866" y="202" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">vendor 收的费用</text>
+  </g>
+  <g>
+    <text x="762" y="220" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">DISPUTE_CREDIT</text>
+    <text x="866" y="220" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">争议贷记</text>
+  </g>
+  <g>
+    <text x="762" y="238" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">DISPUTE_DEBIT</text>
+    <text x="866" y="238" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">争议借记</text>
+  </g>
+  <g>
+    <text x="762" y="256" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">UNLOAD</text>
+    <text x="866" y="256" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">转出（仅 A）</text>
+  </g>
+  <text x="762" y="278" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">从收件箱进来，走授权 → 入账</text>
+  <rect x="752" y="288" width="214" height="20" rx="4" fill="#ffffff"/>
+  <text x="762" y="302" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="700">source = PLATFORM：平台构建</text>
+  <g>
+    <text x="762" y="326" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">TOPUP</text>
+    <text x="866" y="326" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">充值（仅 A）</text>
+  </g>
+  <g>
+    <text x="762" y="344" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">REWARD</text>
+    <text x="866" y="344" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">返现和奖励</text>
+  </g>
+  <text x="762" y="370" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">biz_no 指向来源单号</text>
+  <text x="762" y="386" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">（充值单、奖励单）</text>
+  <rect x="24" y="446" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="465" font-size="10.5" fill="#1c1d1f">已入账、已拒绝是终态；已撤销只有因授权过期撤销、之后迟到入账时会转成已入账；退款、争议都建成新交易并指向原交易</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="497">图例：</text>
+    <rect x="60" y="485" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="102" y="497">状态</text>
+    <rect x="140" y="485" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="182" y="497">终态</text>
+    <circle cx="226" cy="493.5" r="5" fill="#1c1d1f"/>
+    <text x="236" y="497">起点：交易在这里被建出来</text>
+    <path d="M372 494H400" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s11-ak)"/>
+    <text x="406" y="497">状态转换</text>
+    <path d="M464 494H492" stroke="#2b7bd6" stroke-width="1.3" stroke-dasharray="2 3" marker-start="url(#s11-ai)"/>
+    <text x="498" y="497">新交易指向原交易</text>
+    <rect x="600" y="486" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="632" y="497">新建的另一笔交易</text>
+    <rect x="738" y="486" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="770" y="497">类型说明</text>
+  </g>
+</svg>

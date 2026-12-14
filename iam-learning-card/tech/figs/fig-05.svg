@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 512" role="img" aria-label="vendor 接入层" font-size="11" width="1000" height="512" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="512" fill="#ffffff"/>
+  <defs>
+    <marker id="s5-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">差异关在适配器里：业务层只认一套内部模型，vendor 的异步消息都从收件箱进来</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：平台同时接 vendor V1、V2；资金模式 A、B 共用这一层，③ 实时授权仅 B；①～④ 是四个通道，编号和图 03 一致</text>
+  <text x="80" y="80" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">卡 vendor</text>
+  <text x="208" y="80" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">适配器</text>
+  <text x="515" y="80" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">接入层的公共部分（3.2）</text>
+  <text x="873" y="80" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">业务层</text>
+  <rect x="24" y="92" width="112" height="328" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="5 4"/>
+  <text x="80" y="114" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">V1、V2 ……</text>
+  <text x="80" y="130" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">接口、字段、</text>
+  <text x="80" y="143" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">回调方式各不相同</text>
+  <rect x="156" y="92" width="104" height="328" rx="8" fill="#eeeeeb"/>
+  <text x="208" y="154" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">每家一个</text>
+  <text x="208" y="169" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">同一套接口（3.1）</text>
+  <text x="208" y="183" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">只翻译，不做业务判断</text>
+  <text x="208" y="197" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">剔除卡号等数据</text>
+  <text x="274" y="106" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">① 接口调用（同步）：开卡、KYC、卡操作、充值、查询；都带请求号</text>
+  <path d="M767 132H139" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)" marker-start="url(#s5-ak)"/>
+  <g>
+    <rect x="770" y="114" width="206" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="873" y="130" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">开卡、用卡、营销、账务</text>
+    <text x="873" y="144" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">调统一接口，不知道是哪一家</text>
+  </g>
+  <text x="274" y="188" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">② 事件回调（异步）：KYC 结果、卡状态、交易、资金到账、合规问询</text>
+  <g>
+    <rect x="300" y="196" width="112" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="356" y="212" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">回调网关</text>
+    <text x="356" y="226" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">验签，落库后应答</text>
+  </g>
+  <g>
+    <rect x="446" y="196" width="120" height="36" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.8"/>
+    <text x="506" y="212" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">收件箱</text>
+    <text x="506" y="226" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">按事件 ID 去重</text>
+  </g>
+  <g>
+    <rect x="600" y="196" width="132" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="666" y="212" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">处理器</text>
+    <text x="666" y="226" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">翻译，按类型分发</text>
+  </g>
+  <path d="M139 214H297" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <path d="M412 214H443" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <path d="M566 214H597" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <path d="M732 214H767" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <g>
+    <rect x="770" y="196" width="206" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="873" y="212" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">开卡域、用卡域</text>
+    <text x="873" y="226" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">合规问询转合规运营（7.2）</text>
+  </g>
+  <g>
+    <rect x="446" y="247" width="120" height="30" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="506" y="266" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">补偿拉取</text>
+  </g>
+  <path d="M443 262H139" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#s5-ak)"/>
+  <text x="300" y="256" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">定时拉，补漏推的</text>
+  <path d="M506 247V235" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <text x="274" y="300" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">③ 实时授权（仅 B，同步）：每笔授权问平台批不批，时限内应答</text>
+  <g>
+    <rect x="446" y="308" width="120" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="506" y="324" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">授权接口</text>
+    <text x="506" y="338" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">不走收件箱</text>
+  </g>
+  <path d="M139 326H443" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)" marker-start="url(#s5-ak)"/>
+  <path d="M566 326H767" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)" marker-start="url(#s5-ak)"/>
+  <g>
+    <rect x="770" y="308" width="206" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="873" y="324" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">用卡域</text>
+    <text x="873" y="338" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">冻结用户的资产再批（5.4）</text>
+  </g>
+  <text x="274" y="360" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">④ 报表和账单（批量）：日交易报表、资金流水、月账单</text>
+  <g>
+    <rect x="446" y="368" width="120" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="506" y="384" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">报表接入</text>
+    <text x="506" y="398" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">解析成平台格式</text>
+  </g>
+  <path d="M139 386H443" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <path d="M566 386H767" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+  <g>
+    <rect x="770" y="368" width="206" height="36" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="873" y="384" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">账务域</text>
+    <text x="873" y="398" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">账单核对、日终对账（8.1、8.3）</text>
+  </g>
+  <rect x="24" y="444" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="463" font-size="10.5" fill="#1c1d1f">接一家新 vendor：写一个适配器、加一份配置、跑同一套测试用例；收件箱、补偿拉取、业务层都不用动</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="495">图例：</text>
+    <rect x="60" y="483" width="26" height="17" rx="4" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="5 4"/>
+    <text x="94" y="495">系统边界外</text>
+    <rect x="166" y="483" width="26" height="17" rx="4" fill="#eeeeeb"/>
+    <text x="200" y="495">每家 vendor 各写一份</text>
+    <rect x="322" y="483" width="26" height="17" rx="4" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.8"/>
+    <text x="356" y="495">粗框 = 所有异步消息的唯一入口</text>
+    <path d="M540 492H566" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)"/>
+    <text x="574" y="495">消息方向</text>
+    <path d="M640 492H666" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#s5-ak)"/>
+    <text x="674" y="495">平台主动去拉</text>
+    <path d="M760 492H786" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s5-ak)" marker-start="url(#s5-ak)"/>
+    <text x="794" y="495">一来一回，同步</text>
+  </g>
+</svg>

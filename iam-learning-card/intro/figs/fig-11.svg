@@ -1,0 +1,302 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 1134" role="img" aria-label="商户到卡组织一侧不变，U 卡的变化都在发卡机构右边" font-size="10" width="760" height="1134" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="1134" fill="#ffffff"/>
+  <defs>
+    <marker id="ud-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2b7bd6"/>
+    </marker>
+    <marker id="ud-arrow-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <linearGradient id="ud-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">商户到卡组织一侧不变，U 卡的变化都在发卡机构右边</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">Bob 用交易所 U 卡买 100 美元咖啡，主线按 B 托管型实时扣款，不计手续费；蓝色虚线 = 信息（报文、文件、回调），橙色实线 = 钱，灰字 = 其他模式</text>
+  <g>
+    <g>
+      <rect x="24" y="106" width="712" height="121" rx="6" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M24 106H179V117L171 124H24z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+    <g>
+      <rect x="24" y="237" width="712" height="97" rx="6" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M24 237H223V248L215 255H24z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+    <g>
+      <rect x="24" y="344" width="712" height="280" rx="6" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M24 344H248V355L240 362H24z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+    <g>
+      <rect x="24" y="634" width="712" height="256" rx="6" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M24 634H200V645L192 652H24z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+    <g>
+      <rect x="24" y="900" width="712" height="121" rx="6" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M24 900H146V911L138 918H24z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+  </g>
+  <g fill="none" stroke="#b9b6ad" stroke-width="1">
+    <path d="M80 96V106M80 124V237M80 255V344M80 362V634M80 652V900M80 918V1031"/>
+    <path d="M200 96V106M200 139V199M200 211V237M200 270V344M200 362V596M200 608V634M200 652V900M200 918V993M200 1005V1031"/>
+    <path d="M320 96V106M320 124V237M320 255V344M320 362V634M320 652V900M320 918V1031"/>
+    <path d="M440 96V106M440 124V237M440 255V344M440 362V634M440 652V900M440 918V1031"/>
+    <path d="M560 96V106M560 124V237M560 255V344M560 362V634M560 652V900M560 918V1031"/>
+    <path d="M680 96V106M680 124V237M680 255V344M680 362V634M680 652V900M680 918V1031"/>
+  </g>
+  <g font-size="11" font-weight="700" fill="#1c1d1f">
+    <text x="32" y="119">① 开卡 · 一次性，几分钟</text>
+    <text x="32" y="250">② 充值 · 看链上确认，不是银行日</text>
+    <text x="32" y="357">③ 授权 · 秒级，JIT 回调，仍在 2 秒内</text>
+    <text x="32" y="647">④ 清算结算 · T 日日终 / T+1</text>
+    <text x="32" y="913">⑤ 退款 · 清算之后</text>
+  </g>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="728" y="250" text-anchor="end">A 预充值法币：平台换成法币后充进卡，由发卡机构上账；D 链上代币化法币：发卡机构自己发行法币代币</text>
+    <text x="728" y="357" text-anchor="end">C 自托管钱包及链上借贷的 E 抵押借贷：消费后还有链上交易，时点可能晚于授权</text>
+  </g>
+  <g>
+    <rect x="212" y="636" width="92" height="15" rx="7.5" fill="#e96a35" fill-opacity="0.18" stroke="#e96a35" stroke-width="1"/>
+    <text x="258" y="647" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">美元在这一步才动</text>
+  </g>
+  <g>
+    <g>
+      <rect x="28" y="64" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="26" y="62" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="148" y="64" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="146" y="62" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="268" y="64" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="266" y="62" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="388" y="64" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="386" y="62" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="508" y="64" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="506" y="62" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="628" y="64" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="626" y="62" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="80" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">持卡人</text>
+    <text x="80" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">Bob</text>
+    <text x="200" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">商户与收单</text>
+    <text x="200" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">咖啡店 + 收单行</text>
+    <text x="320" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
+    <text x="320" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">VISA</text>
+    <text x="440" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡机构</text>
+    <text x="440" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">X 公司 + 处理商</text>
+    <text x="560" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">U 卡平台</text>
+    <text x="560" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">交易所（项目方）</text>
+    <text x="680" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">区块链</text>
+    <text x="680" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">链上钱包</text>
+  </g>
+  <g>
+    <g>
+      <rect x="28" y="1033" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="26" y="1031" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="148" y="1033" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="146" y="1031" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="268" y="1033" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="266" y="1031" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="388" y="1033" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="386" y="1031" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="508" y="1033" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="506" y="1031" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="628" y="1033" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="626" y="1031" width="108" height="34" rx="10" fill="url(#ud-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="80" y="1052" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">持卡人</text>
+    <text x="200" y="1052" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">商户与收单</text>
+    <text x="320" y="1052" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
+    <text x="440" y="1052" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡机构</text>
+    <text x="560" y="1052" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">U 卡平台</text>
+    <text x="680" y="1052" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">区块链</text>
+  </g>
+  <g>
+    <path d="M80 142H558" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 166H442" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M440 190H558" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 214H82" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M80 273H677" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ud-arrow-m)"/>
+    <path d="M680 297H562" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 321H82" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M80 380H198" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M200 404H318" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M320 428H438" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M440 452H558" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 478H582V491H563" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 515H442" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M440 539H322" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M320 563H202" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M200 587H82" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 611H82" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M200 670H318" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M320 694H438" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M440 718H558" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 744H582V757H563" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M320 781H202" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M320 805H438" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M440 829H323" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ud-arrow-m)"/>
+    <path d="M320 853H203" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ud-arrow-m)"/>
+    <path d="M560 877H443" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#ud-arrow-m)"/>
+    <path d="M200 936H318" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M320 960H438" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M440 984H558" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+    <path d="M560 1008H82" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#ud-arrow)"/>
+  </g>
+  <g>
+    <circle cx="68" cy="142" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="572" cy="166" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="428" cy="190" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="572" cy="214" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="68" cy="273" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <circle cx="692" cy="297" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="572" cy="321" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="68" cy="380" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="188" cy="404" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="308" cy="428" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="428" cy="452" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="548" cy="478" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="572" cy="515" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="452" cy="539" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="332" cy="563" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="212" cy="587" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="572" cy="611" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="188" cy="670" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="308" cy="694" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="428" cy="718" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="548" cy="744" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="332" cy="781" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="308" cy="805" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="452" cy="829" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <circle cx="332" cy="853" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <circle cx="572" cy="877" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <circle cx="188" cy="936" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="308" cy="960" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="428" cy="984" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="572" cy="1008" r="7.5" fill="#b9b6ad" fill-opacity="0.12" stroke="#b9b6ad" stroke-width="1"/>
+  </g>
+  <g font-size="9.5" font-weight="700" text-anchor="middle" fill="#1c1d1f">
+    <text x="68" y="145.5">1</text>
+    <text x="572" y="169.5">2</text>
+    <text x="428" y="193.5">3</text>
+    <text x="572" y="217.5">4</text>
+    <text x="68" y="276.5">5</text>
+    <text x="692" y="300.5">6</text>
+    <text x="572" y="324.5">7</text>
+    <text x="68" y="383.5">8</text>
+    <text x="188" y="407.5">9</text>
+    <text x="308" y="431.5">10</text>
+    <text x="428" y="455.5">11</text>
+    <text x="548" y="481.5">12</text>
+    <text x="572" y="518.5">13</text>
+    <text x="452" y="542.5">14</text>
+    <text x="332" y="566.5">15</text>
+    <text x="212" y="590.5">16</text>
+    <text x="572" y="614.5">17</text>
+    <text x="188" y="673.5">18</text>
+    <text x="308" y="697.5">19</text>
+    <text x="428" y="721.5">20</text>
+    <text x="548" y="747.5">21</text>
+    <text x="332" y="784.5">22</text>
+    <text x="308" y="808.5">23</text>
+    <text x="452" y="832.5">24</text>
+    <text x="332" y="856.5">25</text>
+    <text x="572" y="880.5">26</text>
+    <text x="188" y="939.5">27</text>
+    <text x="308" y="963.5">28</text>
+    <text x="428" y="987.5">29</text>
+    <text x="572" y="1011.5">30</text>
+  </g>
+  <g font-size="10" text-anchor="middle" fill="#1c1d1f">
+    <text x="90" y="136" text-anchor="start">提交 KYC：护照、地址证明</text>
+    <text x="500" y="160">申请开卡</text>
+    <text x="500" y="184">卡 ID、卡号令牌</text>
+    <text x="90" y="208" text-anchor="start">虚拟卡 + USDT 充值地址</text>
+    <text x="620" y="291">链上确认 + 交易哈希</text>
+    <text x="90" y="315" text-anchor="start">记上 100 U 余额</text>
+    <text x="140" y="374">刷卡 100 美元</text>
+    <text x="260" y="398">0100 授权请求</text>
+    <text x="380" y="422">0100 授权请求</text>
+    <text x="500" y="446">校验、风控后回调</text>
+    <text x="536" y="475" text-anchor="end">查 U 余额</text>
+    <text x="536" y="488" text-anchor="end">冻结 100 U</text>
+    <text x="500" y="509">批准</text>
+    <text x="380" y="533">0110 应答</text>
+    <text x="260" y="557">0110 应答</text>
+    <text x="140" y="581">小票：交易成功</text>
+    <text x="90" y="605" text-anchor="start">App 推送：已冻结 100 U</text>
+    <text x="260" y="664">清算文件（请款）</text>
+    <text x="380" y="688">清算明细</text>
+    <text x="500" y="712">清算通知：100 美元</text>
+    <text x="536" y="741" text-anchor="end">正式扣掉 100 U</text>
+    <text x="536" y="754" text-anchor="end">多退少补</text>
+    <text x="260" y="775">净额报表 + 结算通知</text>
+    <text x="380" y="799">净额报表 + 结算通知</text>
+    <text x="260" y="930">退款记录：退 5 美元</text>
+    <text x="380" y="954">退款记录</text>
+    <text x="500" y="978">退款通知</text>
+    <text x="90" y="1002" text-anchor="start">退 5 U 还是 5 美元？按哪天汇率</text>
+  </g>
+  <g font-size="10" text-anchor="middle" font-weight="700" fill="#1c1d1f">
+    <text x="90" y="267" text-anchor="start">转 100 USDT 到充值地址</text>
+    <text x="380" y="823">备付金付 100 美元</text>
+    <text x="260" y="847">付给收单与商户</text>
+    <text x="500" y="858">卖 U 或用已换法币</text>
+    <text x="500" y="871">补备付金</text>
+  </g>
+  <text x="24" y="1088" font-size="10.5" fill="#5d6066">商户到卡组织的报文和 1.2 完全一样；发卡侧先风控，平台定资金；美元先从备付金付出、平台之后补回（第 24、26 步为推断）</text>
+  <g>
+    <g>
+      <rect x="188" y="108" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="206" y="118.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化①</text>
+    </g>
+    <g>
+      <rect x="232" y="239" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="250" y="249.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化①</text>
+    </g>
+    <g>
+      <rect x="378" y="445" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="396" y="455.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化②</text>
+    </g>
+    <g>
+      <rect x="378" y="711" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="396" y="721.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化③</text>
+    </g>
+    <g>
+      <rect x="378" y="977" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="396" y="987.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化③</text>
+    </g>
+    <g>
+      <rect x="466" y="822" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="484" y="832.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化④</text>
+    </g>
+    <g>
+      <rect x="586" y="870" width="36" height="14" rx="7" fill="#1c1d1f"/>
+      <text x="604" y="880.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化④</text>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="1096" width="36" height="14" rx="7" fill="#1c1d1f"/>
+    <text x="42" y="1106.2" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">变化①</text>
+    <text x="66" y="1107" font-size="10.5" fill="#5d6066">～④ = 和图 04 不同的地方，与 2.2 正文的四条对应：</text>
+    <text x="24" y="1124" font-size="10.5" fill="#5d6066">① 开卡多了身份审核和链上充值 · ② 授权时实时回调平台（JIT） · ③ 清算、退款结果转给平台 · ④ 美元先从备付金付出，平台事后补回</text>
+  </g>
+</svg>

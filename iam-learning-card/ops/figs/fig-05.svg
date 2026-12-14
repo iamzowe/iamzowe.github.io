@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 490" role="img" aria-label="候选区域按主业务用户量和获客上限排" font-size="11" width="1000" height="490" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="490" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">区域先看主业务用户量和获客上限：两样都高的先上，vendor 不覆盖的再好也做不了</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">A～E 是示意区域；获客上限 = 每月贡献 × 平均活跃月数 × 安全系数【1.4 回本周期和获客上限】，每月贡献随当地消费水平走</text>
+  <rect x="410" y="82" width="290" height="116" fill="#eeeeeb" fill-opacity="0.6"/>
+  <g>
+    <path d="M120 372H700" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="112" y="375.5" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">0</text>
+  </g>
+  <g>
+    <path d="M120 314H700" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="112" y="317.5" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">2</text>
+  </g>
+  <g>
+    <path d="M120 256H700" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="112" y="259.5" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">4</text>
+  </g>
+  <g>
+    <path d="M120 198H700" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="112" y="201.5" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">6</text>
+  </g>
+  <g>
+    <path d="M120 140H700" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="112" y="143.5" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">8</text>
+  </g>
+  <g>
+    <path d="M120 82H700" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="112" y="85.5" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">10</text>
+  </g>
+  <path d="M120 82V372" stroke="#b9b6ad" stroke-width="1"/>
+  <path d="M410 82V372" stroke="#1c1d1f" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <path d="M120 198H700" stroke="#1c1d1f" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <text x="24" y="70" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">获客上限（USDT）</text>
+  <text x="700" y="394" font-size="9.5" fill="#5d6066" text-anchor="end" font-weight="400">主业务在当地的用户量 →</text>
+  <text x="120" y="394" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">少</text>
+  <g>
+    <text x="555" y="93.60000000000002" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">先上</text>
+    <text x="555" y="108.60000000000002" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">站内入口和投放都能做</text>
+  </g>
+  <g>
+    <text x="555" y="267.6" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">站内转化为主</text>
+    <text x="555" y="282.6" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">投放容易超护栏，少买量</text>
+  </g>
+  <g>
+    <text x="265" y="93.60000000000002" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用卡开新区域</text>
+    <text x="265" y="108.60000000000002" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">上限可算主业务贡献，要约定口径</text>
+  </g>
+  <g>
+    <text x="265" y="267.6" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">暂缓</text>
+    <text x="265" y="282.6" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">用户少，账也难算过来</text>
+  </g>
+  <g>
+    <circle cx="607.2" cy="169" r="7" fill="#1c1d1f" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="619.2" y="173" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">A</text>
+  </g>
+  <g>
+    <circle cx="537.5999999999999" cy="302.4" r="7" fill="#1c1d1f" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="549.5999999999999" y="306.4" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">B</text>
+  </g>
+  <g>
+    <circle cx="224.39999999999998" cy="180.60000000000002" r="7" fill="#1c1d1f" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="236.39999999999998" y="184.60000000000002" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">C</text>
+  </g>
+  <g>
+    <circle cx="270.8" cy="319.8" r="7" fill="#1c1d1f" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="282.8" y="323.8" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">D</text>
+  </g>
+  <g>
+    <circle cx="468" cy="128.39999999999998" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="480" y="132.39999999999998" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">E</text>
+  </g>
+  <text x="724" y="86" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">示意区域</text>
+  <g>
+    <text x="724" y="112" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">A</text>
+    <text x="742" y="112" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">主业务用户最多，消费水平高；</text>
+    <text x="742" y="127" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">Bob 所在区域，上限 7</text>
+  </g>
+  <g>
+    <text x="724" y="148" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">B</text>
+    <text x="742" y="148" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">用户多但消费低，上限 2.4</text>
+    <text x="742" y="163" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">【1.4 回本周期和获客上限】</text>
+  </g>
+  <g>
+    <text x="724" y="184" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">C</text>
+    <text x="742" y="184" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">主业务还没起量，</text>
+    <text x="742" y="199" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">但跨境刷卡的需求强</text>
+  </g>
+  <g>
+    <text x="724" y="220" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">D</text>
+    <text x="742" y="220" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">用户少、消费低</text>
+  </g>
+  <g>
+    <text x="724" y="256" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">E</text>
+    <text x="742" y="256" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">条件好，但没有 vendor</text>
+    <text x="742" y="271" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">覆盖，做不了</text>
+  </g>
+  <rect x="24" y="424" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="443" font-size="10.5" fill="#1c1d1f">先集中做一两个右上角的区域；每个区域单独算上限和成本护栏【3.1 目标和指标】，跑通了再扩</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="473">图例：</text>
+    <circle cx="68" cy="470" r="6" fill="#1c1d1f"/>
+    <text x="80" y="473">有 vendor 覆盖</text>
+    <circle cx="176" cy="470" r="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="188" y="473">没有 vendor 覆盖</text>
+    <path d="M290 470H316" stroke="#1c1d1f" stroke-width="0.9" stroke-dasharray="4 3"/>
+    <text x="324" y="473">分界线：横线是获客净成本 6（上限低于它，账就没有安全余量），竖线是用户量中位</text>
+    <rect x="720" y="462" width="26" height="16" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="754" y="473">浅底 = 先上的区域</text>
+  </g>
+</svg>

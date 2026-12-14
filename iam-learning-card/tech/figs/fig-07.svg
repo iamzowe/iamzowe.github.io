@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 458" role="img" aria-label="申请单状态机" font-size="11" width="1000" height="458" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="458" fill="#ffffff"/>
+  <defs>
+    <marker id="s6-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">申请单：管到 KYC 出结果为止；三个终态各自处理开卡费</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">一张申请单 = 一个用户 × 一张卡（卡定义里已绑定 vendor）；括号里是谁触发这次变化；资金模式 A、B 相同</text>
+  <circle cx="40" cy="150" r="6" fill="#1c1d1f"/>
+  <path d="M47 150H67" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+  <text x="24" y="96" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">用户选卡、提交申请（用户）</text>
+  <path d="M44 102V140" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <g>
+    <rect x="70" y="128" width="112" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="126" y="154" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">待 KYC</text>
+  </g>
+  <g>
+    <rect x="224" y="128" width="112" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="280" y="154" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">KYC 提交中</text>
+  </g>
+  <g>
+    <rect x="378" y="128" width="112" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="434" y="154" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">KYC 审核中</text>
+  </g>
+  <g>
+    <rect x="532" y="128" width="112" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="588" y="154" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">KYC 通过</text>
+  </g>
+  <g>
+    <path d="M184 150H221" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+    <text x="203" y="118" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">资料齐了，推给 V（平台）</text>
+  </g>
+  <g>
+    <path d="M338 150H375" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+    <text x="357" y="118" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">V 受理（vendor）</text>
+  </g>
+  <g>
+    <path d="M492 150H529" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+    <text x="511" y="118" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">审核通过（vendor）</text>
+  </g>
+  <text x="656" y="140" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">同时建卡：开卡中（图 09）</text>
+  <text x="656" y="156" font-size="9" fill="#e96a35" text-anchor="start" font-weight="700">开卡费：仍冻结，交给卡</text>
+  <text x="656" y="171" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">开卡成功才扣，开卡失败解冻</text>
+  <g>
+    <rect x="301" y="258" width="112" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="357" y="284" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">待补件</text>
+  </g>
+  <path d="M414 174L379 255" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+  <text x="424" y="221" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">要补件（vendor）</text>
+  <path d="M335 256L300 175" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+  <text x="266" y="217" font-size="9" fill="#1c1d1f" text-anchor="end" font-weight="400">补完重推（用户、平台）</text>
+  <g>
+    <rect x="532" y="258" width="112" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="588" y="284" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">已拒绝</text>
+  </g>
+  <path d="M480 174L562 255" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+  <text x="535" y="211" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">拒绝（vendor）</text>
+  <text x="588" y="320" font-size="9" fill="#e96a35" text-anchor="middle" font-weight="700">开卡费：解冻</text>
+  <text x="588" y="334" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">高风险的 uid 加入黑名单（4.1）</text>
+  <g>
+    <rect x="704" y="258" width="112" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="760" y="284" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">已关闭</text>
+  </g>
+  <text x="826" y="264" font-size="9" fill="#e96a35" text-anchor="start" font-weight="700">开卡费：解冻</text>
+  <text x="826" y="279" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">冻结失败的无需解冻</text>
+  <text x="826" y="294" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">推 KYC 时 vendor 不可用</text>
+  <text x="826" y="309" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">也关在这里，引导重新选卡</text>
+  <path d="M126 174V362H760V305" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s6-ak)"/>
+  <path d="M357 304V362" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+  <circle cx="357" cy="362" r="2.5" fill="#1c1d1f"/>
+  <text x="136" y="356" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">超时、用户放弃、冻结开卡费失败（平台、用户）</text>
+  <rect x="24" y="392" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="411" font-size="10.5" fill="#1c1d1f">申请单在「KYC 通过」「已拒绝」「已关闭」三处结束；KYC 通过时建卡，开卡费随之交给卡（图 09）：开出卡才扣，否则解冻</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="441">图例：</text>
+    <rect x="60" y="429" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="102" y="441">状态</text>
+    <rect x="140" y="429" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="182" y="441">终态</text>
+    <circle cx="226" cy="437.5" r="5" fill="#1c1d1f"/>
+    <text x="236" y="441">起点</text>
+    <text x="280" y="441">箭头 = 状态转换，旁边写触发事件，括号里是谁触发</text>
+    <text x="560" y="441" fill="#e96a35" font-weight="700">橙色</text>
+    <text x="586" y="441">= 开卡费怎么处理</text>
+  </g>
+</svg>

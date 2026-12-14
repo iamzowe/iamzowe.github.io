@@ -1,0 +1,263 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 524" role="img" aria-label="主线是从流量到收入" font-size="11" width="1000" height="524" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="524" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">主线是从流量到收入：每一级转化对应一个状态，收入挂在开卡、充值和消费上</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 经 KOL 的邀请码来到平台，一路走到持续消费；资金模式 A；箭头条越往后越窄，表示人越来越少（示意，不对应真实数据）</text>
+  <g>
+    <path d="M112 93H221L233 124L221 155H112Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="168.5" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">流量</text>
+  </g>
+  <g>
+    <path d="M235.8 95.5H344.8L356.8 124L344.8 152.5H235.8L247.8 124Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="299.3" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">申请</text>
+  </g>
+  <g>
+    <path d="M359.6 98H468.6L480.6 124L468.6 150H359.6L371.6 124Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="423.1" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">KYC 通过</text>
+  </g>
+  <g>
+    <path d="M483.4 100.5H592.4L604.4 124L592.4 147.5H483.4L495.4 124Z" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.2"/>
+    <g>
+      <rect x="491.9" y="69" width="104" height="18" rx="9" fill="#1c1d1f"/>
+      <text x="543.9" y="81.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">核心指标：开卡数</text>
+    </g>
+    <text x="546.9" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">开卡</text>
+  </g>
+  <g>
+    <path d="M607.2 103H716.2L728.2 124L716.2 145H607.2L619.2 124Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="670.7" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">激活</text>
+  </g>
+  <g>
+    <path d="M731 105.5H840L852 124L840 142.5H731L743 124Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="794.5" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">充值</text>
+  </g>
+  <g>
+    <path d="M854.8 108H963.8L975.8 124L963.8 140H854.8L866.8 124Z" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.2"/>
+    <g>
+      <rect x="863.3" y="69" width="104" height="18" rx="9" fill="#1c1d1f"/>
+      <text x="915.3" y="81.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#ffffff">核心指标：消费金额</text>
+    </g>
+    <text x="918.3" y="128" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">持续消费</text>
+  </g>
+  <g>
+    <text x="24" y="195" font-size="10.5" font-weight="700" fill="#1c1d1f">平台记的状态</text>
+    <path d="M24 215H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="115" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="123" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">推荐关系</text>
+        <text x="123" y="202" font-size="9" fill="#5d6066">KOL、邀请码</text>
+      </g>
+    </g>
+    <g>
+      <rect x="238.8" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="246.8" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单</text>
+        <text x="246.8" y="202" font-size="9" fill="#5d6066">待 KYC</text>
+      </g>
+    </g>
+    <g>
+      <rect x="362.6" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="370.6" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单</text>
+        <text x="370.6" y="202" font-size="9" fill="#5d6066">KYC 通过</text>
+      </g>
+    </g>
+    <g>
+      <rect x="486.4" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="494.4" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">卡</text>
+        <text x="494.4" y="202" font-size="9" fill="#5d6066">已开卡待激活</text>
+      </g>
+    </g>
+    <g>
+      <rect x="610.2" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="618.2" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">卡</text>
+        <text x="618.2" y="202" font-size="9" fill="#5d6066">已激活可用</text>
+      </g>
+    </g>
+    <g>
+      <rect x="734" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="742" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">充值单</text>
+        <text x="742" y="202" font-size="9" fill="#5d6066">已完成</text>
+      </g>
+    </g>
+    <g>
+      <rect x="857.8" y="171" width="115" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="865.8" y="188" font-size="9.5" font-weight="700" fill="#1c1d1f">交易</text>
+        <text x="865.8" y="202" font-size="9" fill="#5d6066">已入账</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="253" font-size="10.5" font-weight="700" fill="#e96a35">收入</text>
+    <path d="M24 279H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="172.5" y="253" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <text x="296.3" y="253" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <text x="420.1" y="253" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <g>
+      <rect x="486.4" y="223" width="115" height="52" rx="6" fill="#ffffff" stroke="#e96a35" stroke-width="1.6"/>
+      <g>
+        <text x="494.4" y="238" font-size="9.5" font-weight="700" fill="#e96a35">开卡费</text>
+        <text x="494.4" y="252" font-size="9" fill="#5d6066">用户付</text>
+        <path d="M494.4 258H593.4" stroke="#e96a35" stroke-width="0.6" stroke-dasharray="2 2"/>
+        <text x="494.4" y="270" font-size="9" fill="#1c1d1f">记：平台账本收入</text>
+      </g>
+    </g>
+    <text x="667.7" y="253" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <g>
+      <rect x="734" y="223" width="115" height="52" rx="6" fill="#ffffff" stroke="#e96a35" stroke-width="1.6"/>
+      <g>
+        <text x="742" y="238" font-size="9.5" font-weight="700" fill="#e96a35">兑换差价（A）</text>
+        <text x="742" y="252" font-size="9" fill="#5d6066">用户付</text>
+        <path d="M742 258H841" stroke="#e96a35" stroke-width="0.6" stroke-dasharray="2 2"/>
+        <text x="742" y="270" font-size="9" fill="#1c1d1f">记：充值单上的差价</text>
+      </g>
+    </g>
+    <g>
+      <rect x="857.8" y="223" width="115" height="52" rx="6" fill="#ffffff" stroke="#e96a35" stroke-width="1.6"/>
+      <g>
+        <text x="865.8" y="238" font-size="9.5" font-weight="700" fill="#e96a35">消费分成</text>
+        <text x="865.8" y="252" font-size="9" fill="#5d6066">vendor 按合同付</text>
+        <path d="M865.8 258H964.8" stroke="#e96a35" stroke-width="0.6" stroke-dasharray="2 2"/>
+        <text x="865.8" y="270" font-size="9" fill="#1c1d1f">先记应收，按账单确认</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="317" font-size="10.5" font-weight="700" fill="#1c1d1f">营销成本</text>
+    <path d="M24 343H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="115" y="287" width="115" height="52" rx="6" fill="#eeeeeb"/>
+      <g>
+        <text x="123" y="302" font-size="9.5" font-weight="700" fill="#1c1d1f">推荐奖励</text>
+        <text x="123" y="316" font-size="9" fill="#5d6066">给 KOL、老用户</text>
+        <path d="M123 322H222" stroke="#b9b6ad" stroke-width="0.6" stroke-dasharray="2 2"/>
+        <text x="123" y="334" font-size="9" fill="#1c1d1f">记：奖励单，营销费用</text>
+      </g>
+    </g>
+    <text x="296.3" y="317" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <text x="420.1" y="317" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <g>
+      <rect x="486.4" y="287" width="115" height="52" rx="6" fill="#eeeeeb"/>
+      <g>
+        <text x="494.4" y="302" font-size="9.5" font-weight="700" fill="#1c1d1f">开卡奖励</text>
+        <text x="494.4" y="316" font-size="9" fill="#5d6066">给新用户</text>
+        <path d="M494.4 322H593.4" stroke="#b9b6ad" stroke-width="0.6" stroke-dasharray="2 2"/>
+        <text x="494.4" y="334" font-size="9" fill="#1c1d1f">记：奖励单，营销费用</text>
+      </g>
+    </g>
+    <text x="667.7" y="317" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <text x="791.5" y="317" text-anchor="middle" font-size="9.5" fill="#5d6066">—</text>
+    <g>
+      <rect x="857.8" y="287" width="115" height="52" rx="6" fill="#eeeeeb"/>
+      <g>
+        <text x="865.8" y="302" font-size="9.5" font-weight="700" fill="#1c1d1f">返现、消费奖励</text>
+        <text x="865.8" y="316" font-size="9" fill="#5d6066">给用户和 KOL</text>
+        <path d="M865.8 322H964.8" stroke="#b9b6ad" stroke-width="0.6" stroke-dasharray="2 2"/>
+        <text x="865.8" y="334" font-size="9" fill="#1c1d1f">记：奖励单，退款冲回</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="374" font-size="10.5" font-weight="700" fill="#1c1d1f">主要流失</text>
+    <path d="M24 393H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="115" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="123" y="374" font-size="9.5" fill="#1c1d1f">来了不申请</text>
+    </g>
+    <g>
+      <rect x="238.8" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="246.8" y="374" font-size="9.5" fill="#1c1d1f">资料不全放弃</text>
+    </g>
+    <g>
+      <rect x="362.6" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="370.6" y="374" font-size="9.5" fill="#1c1d1f">KYC 被拒</text>
+    </g>
+    <g>
+      <rect x="486.4" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="494.4" y="374" font-size="9.5" fill="#1c1d1f">vendor 开卡失败</text>
+    </g>
+    <g>
+      <rect x="610.2" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="618.2" y="374" font-size="9.5" fill="#1c1d1f">开了不激活</text>
+    </g>
+    <g>
+      <rect x="734" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="742" y="374" font-size="9.5" fill="#1c1d1f">激活了不充值</text>
+    </g>
+    <g>
+      <rect x="857.8" y="351" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="865.8" y="374" font-size="9.5" fill="#1c1d1f">沉睡、销卡</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="424" font-size="10.5" font-weight="700" fill="#1c1d1f">系统抓手</text>
+    <path d="M24 443H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="115" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="123" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">邀请码绑定</text>
+        <text x="123" y="431" font-size="9" fill="#5d6066">推荐关系</text>
+      </g>
+    </g>
+    <g>
+      <rect x="238.8" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="246.8" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">列出能开的卡，</text>
+        <text x="246.8" y="431" font-size="9" fill="#5d6066">推荐一张</text>
+      </g>
+    </g>
+    <g>
+      <rect x="362.6" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="370.6" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">复用主业务的</text>
+        <text x="370.6" y="431" font-size="9" fill="#5d6066">KYC 资料</text>
+      </g>
+    </g>
+    <g>
+      <rect x="486.4" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="494.4" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">vendor 故障时</text>
+        <text x="494.4" y="431" font-size="9" fill="#5d6066">引导重新选卡</text>
+      </g>
+    </g>
+    <g>
+      <rect x="610.2" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="618.2" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">提醒、</text>
+        <text x="618.2" y="431" font-size="9" fill="#5d6066">开卡奖励</text>
+      </g>
+    </g>
+    <g>
+      <rect x="734" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="742" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">从平台账户</text>
+        <text x="742" y="431" font-size="9" fill="#5d6066">一键充值</text>
+      </g>
+    </g>
+    <g>
+      <rect x="857.8" y="401" width="115" height="38" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <g>
+        <text x="865.8" y="417" font-size="9.5" font-weight="400" fill="#1c1d1f">返现；风控</text>
+        <text x="865.8" y="431" font-size="9" fill="#5d6066">只拦有问题的</text>
+      </g>
+    </g>
+  </g>
+  <rect x="24" y="456" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="475" font-size="10.5" fill="#1c1d1f">最该盯的是开卡数和消费金额；状态机是漏斗的刻度，卡列表、营销、风控都为提高转化、压低成本</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="507">图例：</text>
+    <rect x="60" y="496" width="26" height="15" rx="3" fill="#ffffff" stroke="#e96a35" stroke-width="1.6"/>
+    <text x="92" y="507">收入</text>
+    <rect x="130" y="496" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="162" y="507">营销成本</text>
+    <text x="226" y="507">格内虚线以下 = 平台怎么记</text>
+    <text x="372" y="507">「平台记的状态」：上行是哪个对象，下行是走到这一级时的状态</text>
+    <text x="690" y="507">「—」= 这一级没有这一项</text>
+    <rect x="828" y="496" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.2"/>
+    <text x="860" y="507">粗框 = 核心指标</text>
+  </g>
+</svg>

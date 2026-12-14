@@ -1,0 +1,262 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 552" role="img" aria-label="平台的状态一步步推进" font-size="11" width="1110" height="552" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1110" height="552" fill="#ffffff"/>
+  <defs>
+    <marker id="s-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="s-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">平台的状态一步步推进；每一步都等 vendor 的回执或事件</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 申请虚拟卡，被分给 vendor V（V 公司），充 100 USDT 后刷卡买 100 美元的咖啡；资金模式 A（预充值法币），为简化不计兑换费和汇差</text>
+  <rect x="100" y="62" width="490" height="22" rx="6" fill="#eeeeeb"/>
+  <text x="345" y="77" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">开卡</text>
+  <rect x="596" y="62" width="490" height="22" rx="6" fill="#eeeeeb"/>
+  <text x="841" y="77" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">用卡</text>
+  <g>
+    <circle cx="110" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="110" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="122" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">申请卡</text>
+  </g>
+  <g>
+    <circle cx="234" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="234" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="246" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">KYC</text>
+  </g>
+  <g>
+    <circle cx="358" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="358" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="370" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">开卡</text>
+  </g>
+  <g>
+    <circle cx="482" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="482" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="494" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">激活、设 PIN</text>
+  </g>
+  <g>
+    <circle cx="606" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="606" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="618" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">充值</text>
+  </g>
+  <g>
+    <circle cx="730" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="730" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">6</text>
+    <text x="742" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">刷卡（授权）</text>
+  </g>
+  <g>
+    <circle cx="854" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="854" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">7</text>
+    <text x="866" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">入账</text>
+  </g>
+  <g>
+    <circle cx="978" cy="104" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="978" y="107.4" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">8</text>
+    <text x="990" y="108" font-size="10.5" font-weight="700" fill="#1c1d1f">返现</text>
+  </g>
+  <g>
+    <rect x="24" y="124" width="1068" height="34" rx="8" fill="#eeeeeb" fill-opacity="0.5" stroke="none" stroke-width="0"/>
+    <text x="32" y="145" font-size="10" font-weight="700" fill="#5d6066">用户</text>
+  </g>
+  <g>
+    <rect x="24" y="186" width="1068" height="124" rx="8" fill="#eeeeeb" fill-opacity="0.9" stroke="#b9b6ad" stroke-width="2.5"/>
+    <g>
+      <text x="32" y="246" font-size="11" font-weight="700" fill="#1c1d1f">平台</text>
+      <text x="32" y="261" font-size="9.5" fill="#5d6066">交易所</text>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="338" width="1068" height="34" rx="8" fill="#eeeeeb" fill-opacity="0.5" stroke="none" stroke-width="0"/>
+    <text x="32" y="359" font-size="10" font-weight="700" fill="#5d6066">卡 vendor</text>
+  </g>
+  <g>
+    <rect x="100" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="108" y="144.5" font-size="9.5" fill="#1c1d1f">选卡，提交申请</text>
+  </g>
+  <g>
+    <rect x="224" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="232" y="144.5" font-size="9.5" fill="#1c1d1f">补充资料</text>
+  </g>
+  <g>
+    <rect x="348" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="356" y="144.5" font-size="9.5" fill="#1c1d1f">收到开卡通知</text>
+  </g>
+  <g>
+    <rect x="472" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="480" y="144.5" font-size="9.5" fill="#1c1d1f">激活，设 PIN</text>
+  </g>
+  <g>
+    <rect x="596" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="604" y="144.5" font-size="9.5" fill="#1c1d1f">充 100 USDT</text>
+  </g>
+  <g>
+    <rect x="720" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="728" y="144.5" font-size="9.5" fill="#1c1d1f">刷卡 100 美元，直达 V</text>
+  </g>
+  <g>
+    <rect x="844" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="852" y="144.5" font-size="9.5" fill="#1c1d1f">看到交易完成</text>
+  </g>
+  <g>
+    <rect x="968" y="129" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="976" y="144.5" font-size="9.5" fill="#1c1d1f">收到返现</text>
+  </g>
+  <g>
+    <rect x="100" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="108" y="209" font-size="9" fill="#5d6066">Bob 选了 V 的卡</text>
+    <text x="108" y="223" font-size="9" fill="#5d6066">先建申请单</text>
+    <text x="108" y="237" font-size="9" fill="#5d6066">再冻结开卡费</text>
+    <text x="108" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单（新建）</text>
+    <rect x="106" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="159" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">待 KYC</text>
+  </g>
+  <g>
+    <rect x="224" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="232" y="209" font-size="9" fill="#5d6066">推资料给 V，等审核结果</text>
+    <text x="232" y="223" font-size="9" fill="#5d6066">通过：申请单完结，建卡</text>
+    <text x="232" y="237" font-size="9" fill="#5d6066">被拒见下方虚线框</text>
+    <text x="232" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单：审核中</text>
+    <rect x="230" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="283" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">KYC 通过</text>
+  </g>
+  <g>
+    <rect x="348" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="356" y="209" font-size="9" fill="#5d6066">发开卡指令，收到卡 ID</text>
+    <text x="356" y="223" font-size="9" fill="#5d6066">开卡费由冻结转扣款</text>
+    <text x="356" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">卡（新建）：开卡中</text>
+    <rect x="354" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="407" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">已开卡待激活</text>
+  </g>
+  <g>
+    <rect x="472" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="480" y="209" font-size="9" fill="#5d6066">发激活指令</text>
+    <text x="480" y="223" font-size="9" fill="#5d6066">等 V 的回执</text>
+    <text x="480" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">卡</text>
+    <rect x="478" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="531" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">已激活可用</text>
+  </g>
+  <g>
+    <rect x="596" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="604" y="209" font-size="9" fill="#5d6066">冻结 100 USDT</text>
+    <text x="604" y="223" font-size="9" fill="#5d6066">V 从备付金划美元进卡</text>
+    <text x="604" y="237" font-size="9" fill="#5d6066">确认后扣 U，记充值交易</text>
+    <text x="604" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">充值单：处理中</text>
+    <rect x="602" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="655" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">已完成</text>
+  </g>
+  <g>
+    <rect x="720" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="728" y="209" font-size="9" fill="#5d6066">收到授权事件，新建交易</text>
+    <text x="728" y="223" font-size="9" fill="#5d6066">消费 · 咖啡店 · 100 美元</text>
+    <text x="728" y="237" font-size="9" fill="#5d6066">卡资产实时向 V 查</text>
+    <text x="728" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">交易（消费）</text>
+    <rect x="726" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="779" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">已授权</text>
+  </g>
+  <g>
+    <rect x="844" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="852" y="209" font-size="9" fill="#5d6066">收到入账事件</text>
+    <text x="852" y="223" font-size="9" fill="#5d6066">按交易 ID 匹配原交易</text>
+    <text x="852" y="237" font-size="9" fill="#5d6066">记一笔应收消费分成</text>
+    <text x="852" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">交易（消费）</text>
+    <rect x="850" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="903" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">已入账</text>
+  </g>
+  <g>
+    <rect x="968" y="192" width="118" height="112" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.75"/>
+    <text x="976" y="209" font-size="9" fill="#5d6066">观察期内无退款</text>
+    <text x="976" y="223" font-size="9" fill="#5d6066">让 V 从备付金划进卡</text>
+    <text x="976" y="237" font-size="9" fill="#5d6066">确认后记返现交易</text>
+    <text x="976" y="253" font-size="9.5" font-weight="700" fill="#1c1d1f">奖励单：待发放</text>
+    <rect x="974" y="260" width="106" height="30" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="1027" y="280" text-anchor="middle" font-size="12" font-weight="700" fill="#1c1d1f">已到账</text>
+  </g>
+  <g>
+    <rect x="100" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="108" y="358.5" font-size="9.5" fill="#5d6066">—（不参与）</text>
+  </g>
+  <g>
+    <rect x="224" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="232" y="358.5" font-size="9.5" fill="#1c1d1f">审核，回传结果</text>
+  </g>
+  <g>
+    <rect x="348" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="356" y="358.5" font-size="9.5" fill="#1c1d1f">发卡，返回卡 ID</text>
+  </g>
+  <g>
+    <rect x="472" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="480" y="358.5" font-size="9.5" fill="#1c1d1f">激活，回执</text>
+  </g>
+  <g>
+    <rect x="596" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="604" y="358.5" font-size="9.5" fill="#1c1d1f">确认到账</text>
+  </g>
+  <g>
+    <rect x="720" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="728" y="358.5" font-size="9.5" fill="#1c1d1f">批准，推授权事件</text>
+  </g>
+  <g>
+    <rect x="844" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="852" y="358.5" font-size="9.5" fill="#1c1d1f">清算，推入账事件</text>
+  </g>
+  <g>
+    <rect x="968" y="343" width="118" height="24" rx="5" fill="#ffffff" fill-opacity="0.7" stroke="#b9b6ad" stroke-width="0.6"/>
+    <text x="976" y="358.5" font-size="9.5" fill="#1c1d1f">从备付金划进卡，回执</text>
+  </g>
+  <g>
+    <path d="M159 161V183" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M283 161V183" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M269 313V335" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M297 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M407 183V161" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M393 313V335" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M421 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M531 161V183" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M517 313V335" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M545 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M655 161V183" fill="none" stroke="#e96a35" stroke-width="1.8" marker-end="url(#s-am)"/>
+    <path d="M641 313V335" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M669 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M779 183V161" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M779 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M903 183V161" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M903 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <g>
+    <path d="M1027 183V161" fill="none" stroke="#e96a35" stroke-width="1.8" marker-end="url(#s-am)"/>
+    <path d="M1013 313V335" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <path d="M1041 335V313" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+  </g>
+  <rect x="224" y="392" width="490" height="48" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.25" stroke-dasharray="4 3"/>
+  <text x="236" y="411" font-size="10.5" font-weight="700" fill="#1c1d1f">② 的另一种结果：KYC 被拒 → 申请单「已拒绝」，卡不会建出来</text>
+  <text x="236" y="429" font-size="9.5" fill="#1c1d1f">资料不清、证件过期：补件后可重新提交。命中制裁、高风险地区：uid 加入黑名单，以后不再受理申请</text>
+  <rect x="24" y="454" width="1068" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="473" font-size="10.5" fill="#1c1d1f">平台要管五组状态：申请单、卡、充值单、交易、奖励单。卡本身的动作在 vendor 完成，平台按 vendor 的回执或事件推进状态</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="514">图例：</text>
+    <path d="M60 511H88" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#s-ai)"/>
+    <text x="94" y="514">指令和事件</text>
+    <path d="M156 511H184" stroke="#e96a35" stroke-width="1.8" marker-end="url(#s-am)"/>
+    <text x="190" y="514">钱</text>
+    <rect x="212" y="502" width="36" height="18" rx="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="254" y="514">这一步之后的状态；上方粗体是哪个对象，冒号后是这一步经过的中间状态</text>
+    <circle cx="596" cy="510.5" r="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="596" y="513.9" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="609" y="514">步骤顺序</text>
+    <rect x="668" y="504" width="22" height="14" rx="3" fill="none" stroke="#b9b6ad" stroke-width="2.5"/>
+    <text x="696" y="514">加粗泳道 = 本文站的位置</text>
+    <text x="60" y="536">灰色小字 = 平台在这一步做的事；用户和 vendor 两条泳道只写触发这一步的动作；「—」= 这一步不参与；虚线框 = 异常分支</text>
+  </g>
+</svg>

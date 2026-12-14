@@ -1,0 +1,196 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" role="img" aria-label="充值：先冻 U，V 把钱划进卡里并确认后才扣 U；失败就解冻" font-size="11" width="1000" height="900" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="900" fill="#ffffff"/>
+  <defs>
+    <marker id="r9-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="r9-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="r9-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">充值：先冻 U，V 把钱划进卡里并确认后才扣 U；失败就解冻</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 充值 100 美元，付 100.5 USDT（示意，0.5 是兑换差价）；资金模式 A；圆圈编号 = 业务顺序，粗框 = 平台记下的状态</text>
+  <g>
+    <rect x="50" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="120" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">用户 App</text>
+    <text x="120" y="102" text-anchor="middle" font-size="9" fill="#5d6066">Bob</text>
+    <path d="M120 110V606" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="310" y="70" width="140" height="40" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+    <text x="380" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">平台 · 用卡域</text>
+    <text x="380" y="102" text-anchor="middle" font-size="9" fill="#5d6066">交易所</text>
+    <path d="M380 110V606" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="550" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="620" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">主业务</text>
+    <text x="620" y="102" text-anchor="middle" font-size="9" fill="#5d6066">用户资产、行情</text>
+    <path d="M620 110V606" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="790" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="860" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">卡 vendor V</text>
+    <text x="860" y="102" text-anchor="middle" font-size="9" fill="#5d6066">系统边界外</text>
+    <path d="M860 110V606" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <path d="M24 126H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="117" width="66" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="130" font-size="10" font-weight="700" fill="#1c1d1f">报价和提交</text>
+  </g>
+  <g>
+    <path d="M124 154H376" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+    <circle cx="201.45" cy="145" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="201.45" y="148.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="212.45" y="149" font-size="9.5" fill="#1c1d1f">充 100 美元，要报价</text>
+  </g>
+  <g>
+    <path d="M384 154H616" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+    <text x="450.78999999999996" y="149" font-size="9.5" fill="#1c1d1f">锁价（主业务.quote）</text>
+  </g>
+  <g>
+    <rect x="396" y="164" width="330" height="22" rx="6" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="406" y="180" font-size="9.5" font-weight="400" fill="#1c1d1f">报价：100.5 USDT，含兑换差价 0.5（示意）；quoteId 一定时间内有效</text>
+  </g>
+  <g>
+    <path d="M124 214H376" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+    <circle cx="178.64999999999998" cy="205" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="178.64999999999998" y="208.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="189.64999999999998" y="209" font-size="9.5" fill="#1c1d1f">确认充值，带 quoteId、幂等键</text>
+  </g>
+  <g>
+    <rect x="300.39" y="227" width="159.21999999999997" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <circle cx="316.39" cy="238" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="316.39" y="241.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="328.39" y="241.5" font-size="9.5" font-weight="700" fill="#1c1d1f">充值单（新建）：PENDING</text>
+  </g>
+  <g>
+    <path d="M384 268H616" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#r9-am)"/>
+    <circle cx="406.23" cy="259" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="406.23" y="262.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="417.23" y="263" font-size="9.5" fill="#1c1d1f">冻结 100.5 USDT（幂等键 = 充值单号）</text>
+  </g>
+  <g>
+    <rect x="318.70000000000005" y="279" width="122.59999999999997" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="328.70000000000005" y="293.5" font-size="9.5" font-weight="700" fill="#1c1d1f">充值单：PROCESSING</text>
+  </g>
+  <g>
+    <rect x="640" y="206" width="336" height="38" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="650" y="222" font-size="9.5" font-weight="700" fill="#1c1d1f">④ 冻结失败（余额不足）</text>
+    <text x="650" y="237" font-size="9" font-weight="400" fill="#5d6066">充值单 FAILED，返回 INSUFFICIENT_BALANCE；不调 V</text>
+  </g>
+  <g>
+    <path d="M24 306H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="297" width="56" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="310" font-size="10" font-weight="700" fill="#1c1d1f">划入卡里</text>
+  </g>
+  <g>
+    <path d="M384 336H856" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#r9-am)"/>
+    <circle cx="469.80000000000007" cy="327" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="469.80000000000007" y="330.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="480.80000000000007" y="331" font-size="9.5" fill="#1c1d1f">从平台在 V 的备付金划 100 美元到 Bob 的卡，请求号 = 充值单号</text>
+  </g>
+  <g>
+    <path d="M856 370H384" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#r9-ai)"/>
+    <circle cx="545.61" cy="361" r="7" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.2"/>
+    <text x="545.61" y="364.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">6</text>
+    <text x="556.61" y="365" font-size="9.5" fill="#1c1d1f">V 确认已划入（同步返回或回调）</text>
+  </g>
+  <g>
+    <path d="M24 404H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="395" width="68.4" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="408" font-size="10" font-weight="700" fill="#1c1d1f">扣 U、记账</text>
+  </g>
+  <g>
+    <path d="M384 434H616" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#r9-am)"/>
+    <circle cx="400.72" cy="425" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="400.72" y="428.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">7</text>
+    <text x="411.72" y="429" font-size="9.5" fill="#1c1d1f">扣掉冻结的 100.5 USDT（deductFrozen）</text>
+  </g>
+  <g>
+    <rect x="321.93" y="451" width="116.13999999999997" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="331.93" y="465.5" font-size="9.5" font-weight="700" fill="#1c1d1f">充值单：SUCCEEDED</text>
+  </g>
+  <g>
+    <rect x="456" y="476" width="400" height="38" rx="6" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="466" y="492" font-size="9.5" font-weight="400" fill="#1c1d1f">同一个本地事务：写一笔 TOPUP 交易（source = PLATFORM）</text>
+    <text x="466" y="507" font-size="9" font-weight="400" fill="#5d6066">发 TOPUP_SUCCEEDED → 账务记兑换差价 0.5 USDT</text>
+  </g>
+  <g>
+    <path d="M376 536H124" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+    <circle cx="213.04" cy="527" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="213.04" y="530.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">8</text>
+    <text x="224.04" y="531" font-size="9.5" fill="#1c1d1f">卡上 +100 美元</text>
+  </g>
+  <g>
+    <rect x="470" y="546" width="506" height="52" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="480" y="562" font-size="9.5" font-weight="700" fill="#1c1d1f">⑥ 的另外两种结果</text>
+    <text x="480" y="577" font-size="9" font-weight="400" fill="#5d6066">V 明确失败：充值单 FAILED，解冻 100.5 USDT（主业务.unfreeze）</text>
+    <text x="480" y="592" font-size="9" font-weight="400" fill="#5d6066">超时：保持 PROCESSING，补偿任务拿充值单号去 V 查，查到再按成功或失败处理</text>
+  </g>
+  <rect x="24" y="634" width="952" height="166" rx="8" fill="#eeeeeb" fill-opacity="0.45"/>
+  <text x="36" y="654" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">充值单的状态（转出由 vendor 直接完成，平台不建单，见 5.1）</text>
+  <circle cx="50" cy="694" r="6" fill="#1c1d1f"/>
+  <path d="M57 694H121" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+  <text x="44" y="716" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">先建单（③）</text>
+  <g>
+    <rect x="124" y="674" width="132" height="40" rx="20" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="190" y="692" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">PENDING</text>
+    <text x="190" y="706" text-anchor="middle" font-size="8.5" fill="#5d6066">待发起</text>
+  </g>
+  <g>
+    <rect x="334" y="674" width="132" height="40" rx="20" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="400" y="692" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">PROCESSING</text>
+    <text x="400" y="706" text-anchor="middle" font-size="8.5" fill="#5d6066">处理中</text>
+  </g>
+  <g>
+    <rect x="574" y="674" width="132" height="40" rx="20" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="640" y="692" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">SUCCEEDED</text>
+    <text x="640" y="706" text-anchor="middle" font-size="8.5" fill="#5d6066">已完成</text>
+  </g>
+  <g>
+    <rect x="574" y="746" width="132" height="40" rx="20" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="640" y="764" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">FAILED</text>
+    <text x="640" y="778" text-anchor="middle" font-size="8.5" fill="#5d6066">失败</text>
+  </g>
+  <path d="M258 694H331" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+  <text x="295" y="686" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">冻结 U 成功（④）</text>
+  <path d="M468 694H571" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+  <text x="520" y="686" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">V 确认（⑥）</text>
+  <path d="M430 716V766H571" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+  <text x="440" y="760" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">V 明确失败</text>
+  <path d="M190 716V778H571" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+  <text x="198" y="772" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">冻结 U 失败（④）</text>
+  <path d="M370 716C340 746 392 752 386 718" fill="none" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#r9-ak)"/>
+  <text x="344" y="744" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">超时：留在这里，补偿查询</text>
+  <text x="718" y="692" font-size="9" fill="#e96a35" text-anchor="start" font-weight="700">扣 U，用户付款完成</text>
+  <text x="718" y="706" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">写 TOPUP 交易</text>
+  <text x="718" y="770" font-size="9" fill="#e96a35" text-anchor="start" font-weight="700">解冻 U，用户不花钱</text>
+  <rect x="24" y="830" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="849" font-size="10.5" fill="#1c1d1f">先建充值单再冻 U；只有 V 确认钱进了卡，才真正扣 U。V 没确认之前，充值单停在「处理中」，靠查询定结果</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="881">图例：</text>
+    <path d="M60 878H88" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r9-ak)"/>
+    <text x="94" y="881">同步调用</text>
+    <path d="M150 878H178" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#r9-ai)"/>
+    <text x="184" y="881">vendor 回执</text>
+    <path d="M252 878H280" stroke="#e96a35" stroke-width="1.3" marker-end="url(#r9-am)"/>
+    <text x="286" y="881">动钱的调用</text>
+    <rect x="354" y="870" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="386" y="881">平台记下的状态</text>
+    <rect x="474" y="870" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="506" y="881">平台内部处理</text>
+    <rect x="584" y="870" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="616" y="881">异常分支</text>
+    <rect x="670" y="870" width="30" height="15" rx="7.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="706" y="881">状态</text>
+    <rect x="740" y="870" width="30" height="15" rx="7.5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="776" y="881">终态</text>
+    <text x="810" y="881" fill="#e96a35" font-weight="700">橙字</text>
+    <text x="836" y="881">= 用户的 U 怎么处理</text>
+  </g>
+</svg>

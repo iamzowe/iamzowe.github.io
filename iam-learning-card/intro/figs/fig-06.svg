@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 419" role="img" aria-label="撤销和冲正不动钱，退款和拒付让钱倒着走" font-size="10" width="760" height="419" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="419" fill="#ffffff"/>
+  <defs>
+    <marker id="ty-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <linearGradient id="ty-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">撤销和冲正不动钱，退款和拒付让钱倒着走</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">每种交易用到的环节不同；右栏橙色箭头 = 结算时钱的方向；「例」是 Bob 的例子</text>
+  <g>
+    <path d="M16 102V72a14 14 0 0 1 14 -14H730a14 14 0 0 1 14 14V102z" fill="#eeeeeb" fill-opacity="0.45"/>
+    <rect x="16" y="160" width="728" height="58" fill="#eeeeeb" fill-opacity="0.25"/>
+    <rect x="16" y="276" width="728" height="58" fill="#eeeeeb" fill-opacity="0.25"/>
+    <line x1="176" y1="58" x2="176" y2="392" stroke="#e1dfd9" stroke-width="1"/>
+    <line x1="352" y1="58" x2="352" y2="392" stroke="#e1dfd9" stroke-width="1"/>
+    <line x1="528" y1="58" x2="528" y2="392" stroke="#e1dfd9" stroke-width="1"/>
+  </g>
+  <g>
+    <text x="32" y="84" font-size="11" font-weight="700" fill="#1c1d1f">交易类型</text>
+    <text x="264" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">授权（实时报文）</text>
+    <text x="440" y="84" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">清算（批量文件）</text>
+    <text x="636" y="72" text-anchor="middle" fill="#5d6066">结算时资金方向</text>
+    <g>
+      <rect x="550" y="80" width="60" height="20" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="548" y="78" width="60" height="20" rx="10" fill="url(#ty-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="578" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行</text>
+    <g>
+      <rect x="666" y="80" width="60" height="20" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="664" y="78" width="60" height="20" rx="10" fill="url(#ty-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="694" y="92" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收单行</text>
+  </g>
+  <g>
+    <text x="32" y="121" font-size="11.5" font-weight="700" fill="#1c1d1f">消费</text>
+    <text x="32" y="136" fill="#5d6066">刷卡、网购</text>
+    <text x="32" y="150" fill="#5d6066">例：Bob 的 100 美元咖啡</text>
+    <text x="264" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">请求授权，冻结额度</text>
+    <text x="264" y="142" text-anchor="middle" fill="#5d6066">单信息交易授权即清算</text>
+    <text x="440" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">提交消费记录</text>
+    <text x="440" y="142" text-anchor="middle" fill="#5d6066">发卡行据此入账</text>
+    <circle cx="578" cy="123" r="3.5" fill="#e96a35"/>
+    <path d="M578 123H691" stroke="#e96a35" stroke-width="2" fill="none" marker-end="url(#ty-money)"/>
+    <text x="636" y="142" text-anchor="middle" fill="#5d6066">按实际金额付款</text>
+  </g>
+  <g>
+    <text x="32" y="179" font-size="11.5" font-weight="700" fill="#1c1d1f">预授权 + 完成</text>
+    <text x="32" y="194" fill="#5d6066">酒店、租车、加油</text>
+    <text x="32" y="208" fill="#5d6066">例：冻结 300，实付 260</text>
+    <text x="264" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">先冻结预估金额</text>
+    <text x="264" y="200" text-anchor="middle" fill="#5d6066">完成时再报实际金额</text>
+    <text x="440" y="185" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">按完成金额清算</text>
+    <text x="440" y="200" text-anchor="middle" fill="#5d6066">可在规定比例内高于冻结</text>
+    <circle cx="578" cy="181" r="3.5" fill="#e96a35"/>
+    <path d="M578 181H691" stroke="#e96a35" stroke-width="2" fill="none" marker-end="url(#ty-money)"/>
+    <text x="636" y="200" text-anchor="middle" fill="#5d6066">按 260 付款，不是 300</text>
+  </g>
+  <g>
+    <text x="32" y="237" font-size="11.5" font-weight="700" fill="#1c1d1f">撤销 / 冲正</text>
+    <text x="32" y="252" fill="#5d6066">清算前取消</text>
+    <text x="32" y="266" fill="#5d6066">例：多点 2 杯、网络卡住</text>
+    <text x="264" y="243" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发撤销或冲正报文</text>
+    <text x="264" y="258" text-anchor="middle" fill="#5d6066">释放冻结的额度</text>
+    <text x="440" y="243" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">不进入清算</text>
+    <text x="440" y="258" text-anchor="middle" fill="#5d6066">交易到此结束</text>
+    <rect x="596" y="237" width="80" height="20" rx="10" fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="636" y="251" text-anchor="middle" font-size="11" font-weight="700" fill="#5d6066">不动钱</text>
+  </g>
+  <g>
+    <text x="32" y="295" font-size="11.5" font-weight="700" fill="#1c1d1f">退款</text>
+    <text x="32" y="310" fill="#5d6066">清算后退货</text>
+    <text x="32" y="324" fill="#5d6066">例：次日退 1 杯，5 美元</text>
+    <text x="264" y="301" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">2020 年起卡组织要求</text>
+    <text x="264" y="316" text-anchor="middle" fill="#5d6066">退款也要发授权报文</text>
+    <text x="440" y="301" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">提交退款（贷记）记录</text>
+    <text x="440" y="316" text-anchor="middle" fill="#5d6066">作为一笔新交易清算</text>
+    <circle cx="694" cy="297" r="3.5" fill="#e96a35"/>
+    <path d="M694 297H581" stroke="#e96a35" stroke-width="2" fill="none" marker-end="url(#ty-money)"/>
+    <text x="636" y="316" text-anchor="middle" fill="#5d6066">5 美元退回发卡行</text>
+  </g>
+  <g>
+    <text x="32" y="353" font-size="11.5" font-weight="700" fill="#1c1d1f">拒付</text>
+    <text x="32" y="368" fill="#5d6066">持卡人发起争议</text>
+    <text x="32" y="382" fill="#5d6066">例：账单上有陌生消费</text>
+    <text x="264" y="359" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">不走授权</text>
+    <text x="264" y="374" text-anchor="middle" fill="#5d6066">走卡组织争议系统</text>
+    <text x="440" y="359" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行提交拒付</text>
+    <text x="440" y="374" text-anchor="middle" fill="#5d6066">商户可抗辩，再到仲裁</text>
+    <circle cx="694" cy="355" r="3.5" fill="#e96a35"/>
+    <path d="M694 355H581" stroke="#e96a35" stroke-width="2" fill="none" marker-end="url(#ty-money)"/>
+    <text x="636" y="374" text-anchor="middle" fill="#5d6066">先倒扣，抗辩成功再退回</text>
+  </g>
+  <rect x="16" y="58" width="728" height="334" rx="14" fill="none" stroke="#e1dfd9" stroke-width="1.25"/>
+  <text x="24" y="410" font-size="10.5" fill="#5d6066">持卡人看到的：撤销和冲正是冻结消失，退款是多一笔入账，拒付是先挂账、等结果</text>
+</svg>

@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 628" role="img" aria-label="Bob 的分录" font-size="11" width="1000" height="628" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="628" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">平台账本只记平台自己的钱：A 模式下 Bob 刷卡授权那一步没有分录</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：资金模式 A，vendor V；汇率按 1 USDT = 1 美元，金额为示意；每一行左边借、右边贷，同一步里按币种借贷合计相等</text>
+  <rect x="24" y="82" width="672" height="24" rx="4" fill="#eeeeeb"/>
+  <text x="34" y="98" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">业务动作</text>
+  <text x="268" y="98" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">借</text>
+  <text x="486" y="98" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">贷</text>
+  <g>
+    <rect x="24" y="118" width="672" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="135" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">① 财务给 V 备付金 10,000 美元</text>
+    <text x="50" y="150" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">主业务的资金调拨记，卡业务不记（8.2）</text>
+    <g>
+      <g>
+        <text x="268" y="139" font-size="9.5" fill="#1c1d1f" font-weight="400">在 vendor 的备付金</text>
+        <text x="464" y="139" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">10,000 USD</text>
+      </g>
+      <g>
+        <text x="486" y="139" font-size="9.5" fill="#1c1d1f" font-weight="400">银行存款</text>
+        <text x="682" y="139" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">10,000 USD</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="174.33333333333331" width="672" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="191.33333333333331" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">② Bob 开卡，付开卡费 5 USDT</text>
+    <text x="50" y="206.33333333333331" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">开卡成功、扣款成功才记（4.3）</text>
+    <g>
+      <g>
+        <text x="268" y="195.33333333333331" font-size="9.5" fill="#1c1d1f" font-weight="400">主业务往来</text>
+        <text x="464" y="195.33333333333331" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">5 USDT</text>
+      </g>
+      <g>
+        <text x="486" y="195.33333333333331" font-size="9.5" fill="#e96a35" font-weight="700">开卡费收入</text>
+        <text x="682" y="195.33333333333331" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">5 USDT</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="230.66666666666663" width="672" height="69" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="247.66666666666663" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">③ Bob 充值 100 美元，付 100.5 USDT</text>
+    <text x="50" y="262.66666666666663" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">U 一组、美元一组，各自借贷平衡</text>
+    <g>
+      <g>
+        <text x="268" y="251.66666666666663" font-size="9.5" fill="#1c1d1f" font-weight="400">主业务往来</text>
+        <text x="464" y="251.66666666666663" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">100.5 USDT</text>
+      </g>
+      <g>
+        <text x="486" y="251.66666666666663" font-size="9.5" fill="#1c1d1f" font-weight="400">兑换头寸</text>
+        <text x="682" y="251.66666666666663" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">100 USDT</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <text x="486" y="268.66666666666663" font-size="9.5" fill="#e96a35" font-weight="700">兑换差价收入</text>
+        <text x="682" y="268.66666666666663" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">0.5 USDT</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <text x="268" y="285.66666666666663" font-size="9.5" fill="#1c1d1f" font-weight="400">兑换头寸</text>
+        <text x="464" y="285.66666666666663" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">100 USD</text>
+      </g>
+      <g>
+        <text x="486" y="285.66666666666663" font-size="9.5" fill="#1c1d1f" font-weight="400">在 vendor 的备付金</text>
+        <text x="682" y="285.66666666666663" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">100 USD</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="315.99999999999994" width="672" height="34" rx="6" fill="#eeeeeb" stroke="none" stroke-width="1"/>
+    <text x="34" y="332.99999999999994" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">④ Bob 刷卡 100 美元，V 授权</text>
+    <text x="268" y="336.99999999999994" font-size="9.5" fill="#5d6066" text-anchor="start" font-weight="400">无分录：卡余额在 V，平台账本不记</text>
+  </g>
+  <g>
+    <rect x="24" y="366.33333333333326" width="672" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="383.33333333333326" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">⑤ 交易入账 100 美元</text>
+    <text x="50" y="398.33333333333326" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">按合同规则预估分成，等月账单</text>
+    <g>
+      <g>
+        <text x="268" y="387.33333333333326" font-size="9.5" fill="#1c1d1f" font-weight="400">应收消费分成</text>
+        <text x="464" y="387.33333333333326" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0.5 USD</text>
+      </g>
+      <g>
+        <text x="486" y="387.33333333333326" font-size="9.5" fill="#1c1d1f" font-weight="400">待确认分成收入</text>
+        <text x="682" y="387.33333333333326" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0.5 USD</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="422.6666666666666" width="672" height="40" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="439.6666666666666" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">⑥ 观察期后返现 1 美元进卡</text>
+    <text x="50" y="454.6666666666666" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">从备付金划进 Bob 的卡，记营销费用</text>
+    <g>
+      <g>
+        <text x="268" y="443.6666666666666" font-size="9.5" fill="#e96a35" font-weight="700">营销费用</text>
+        <text x="464" y="443.6666666666666" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">1 USD</text>
+      </g>
+      <g>
+        <text x="486" y="443.6666666666666" font-size="9.5" fill="#1c1d1f" font-weight="400">在 vendor 的备付金</text>
+        <text x="682" y="443.6666666666666" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">1 USD</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <rect x="24" y="478.9999999999999" width="672" height="69" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="34" y="495.9999999999999" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">⑦ 月底 V 账单：分成 0.48 美元</text>
+    <text x="50" y="510.9999999999999" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">确认收入 / 分成抵进备付金</text>
+    <g>
+      <g>
+        <text x="268" y="499.9999999999999" font-size="9.5" fill="#1c1d1f" font-weight="400">待确认分成收入</text>
+        <text x="464" y="499.9999999999999" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0.5 USD</text>
+      </g>
+      <g>
+        <text x="486" y="499.9999999999999" font-size="9.5" fill="#1c1d1f" font-weight="400">应收消费分成</text>
+        <text x="682" y="499.9999999999999" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0.02 USD</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <text x="486" y="516.9999999999999" font-size="9.5" fill="#e96a35" font-weight="700">消费分成收入</text>
+        <text x="682" y="516.9999999999999" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">0.48 USD</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <text x="268" y="533.9999999999999" font-size="9.5" fill="#1c1d1f" font-weight="400">在 vendor 的备付金</text>
+        <text x="464" y="533.9999999999999" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0.48 USD</text>
+      </g>
+      <g>
+        <text x="486" y="533.9999999999999" font-size="9.5" fill="#1c1d1f" font-weight="400">应收消费分成</text>
+        <text x="682" y="533.9999999999999" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0.48 USD</text>
+      </g>
+    </g>
+  </g>
+  <g>
+    <path d="M256 124V152" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M474 124V152" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  </g>
+  <g>
+    <path d="M256 180.33333333333331V208.33333333333331" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M474 180.33333333333331V208.33333333333331" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  </g>
+  <g>
+    <path d="M256 236.66666666666663V293.66666666666663" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M474 236.66666666666663V293.66666666666663" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  </g>
+  <g>
+    <path d="M256 372.33333333333326V400.33333333333326" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M474 372.33333333333326V400.33333333333326" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  </g>
+  <g>
+    <path d="M256 428.6666666666666V456.6666666666666" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M474 428.6666666666666V456.6666666666666" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  </g>
+  <g>
+    <path d="M256 484.9999999999999V541.9999999999999" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+    <path d="M474 484.9999999999999V541.9999999999999" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  </g>
+  <rect x="716" y="82" width="260" height="236" rx="8" fill="#eeeeeb" fill-opacity="0.7"/>
+  <text x="728" y="100" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">平台账本里：七步走完后的余额</text>
+  <g>
+    <text x="728" y="122" font-size="9.5" fill="#1c1d1f" font-weight="400">银行存款</text>
+    <text x="964" y="122" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">−10,000 USD</text>
+  </g>
+  <g>
+    <text x="728" y="141" font-size="9.5" fill="#1c1d1f" font-weight="400">在 vendor 的备付金</text>
+    <text x="964" y="141" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">9,899.48 USD</text>
+  </g>
+  <g>
+    <text x="728" y="160" font-size="9.5" fill="#1c1d1f" font-weight="400">主业务往来</text>
+    <text x="964" y="160" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">105.5 USDT</text>
+  </g>
+  <g>
+    <text x="728" y="179" font-size="9.5" fill="#1c1d1f" font-weight="400">兑换头寸</text>
+    <text x="964" y="179" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">+100 USD / −100 USDT</text>
+  </g>
+  <g>
+    <text x="728" y="198" font-size="9.5" fill="#1c1d1f" font-weight="400">应收消费分成</text>
+    <text x="964" y="198" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0</text>
+  </g>
+  <g>
+    <text x="728" y="217" font-size="9.5" fill="#1c1d1f" font-weight="400">待确认分成收入</text>
+    <text x="964" y="217" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">0</text>
+  </g>
+  <g>
+    <text x="728" y="236" font-size="9.5" fill="#e96a35" font-weight="700">开卡费收入</text>
+    <text x="964" y="236" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">5 USDT</text>
+  </g>
+  <g>
+    <text x="728" y="255" font-size="9.5" fill="#e96a35" font-weight="700">兑换差价收入</text>
+    <text x="964" y="255" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">0.5 USDT</text>
+  </g>
+  <g>
+    <text x="728" y="274" font-size="9.5" fill="#e96a35" font-weight="700">消费分成收入</text>
+    <text x="964" y="274" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">0.48 USD</text>
+  </g>
+  <g>
+    <text x="728" y="293" font-size="9.5" fill="#e96a35" font-weight="700">营销费用</text>
+    <text x="964" y="293" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">1 USD</text>
+  </g>
+  <rect x="716" y="332" width="260" height="118" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="728" y="352" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">平台账本外：在 V 那里</text>
+  <text x="728" y="372" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">Bob 的卡余额</text>
+  <text x="728" y="390" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">充值后 100 美元 → 入账后 0 → 返现后 1</text>
+  <text x="728" y="410" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">平台没有「用户卡余额」科目，</text>
+  <text x="728" y="426" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">卡资产实时向 V 查（原则二）</text>
+  <rect x="716" y="462" width="260" height="86" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="728" y="482" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">B 模式的差别</text>
+  <text x="728" y="500" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">④ 授权：只在主业务冻结 U，也无分录</text>
+  <text x="728" y="516" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">⑤ 入账：扣 U，记主业务往来 / 兑换头寸，</text>
+  <text x="728" y="532" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">　 V 从备付金结算；扣不够记应收用户欠款</text>
+  <rect x="24" y="560" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="579" font-size="10.5" fill="#1c1d1f">Bob 卡上的 100 美元始终在 V 那里；平台账本记的是自己的钱：备付金少了 100 美元，从主业务收进 100.5 USDT，其中 0.5 是收入</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="611">图例：</text>
+    <text x="60" y="611" fill="#e96a35" font-weight="700">橙色</text>
+    <text x="86" y="611">= 收入、费用科目</text>
+    <rect x="190" y="600" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="222" y="611">灰底行 = 没有分录的一步</text>
+    <rect x="370" y="600" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="402" y="611">虚线框 = 平台账本之外</text>
+    <text x="540" y="611">①～⑦ = 业务发生的先后</text>
+  </g>
+</svg>

@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 598" role="img" aria-label="奖励单状态机和 Bob 的返现过程" font-size="11" width="1000" height="598" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="598" fill="#ffffff"/>
+  <defs>
+    <marker id="s13-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">奖励单：入账后先进观察期；到期再查一次风控才发，退款就取消或冲回</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">开卡奖励、推荐奖励、返现、KOL 消费奖励都用这张单；括号里是谁触发；返现发到卡上，拉动消费；推荐、KOL 奖励发到平台账户</text>
+  <circle cx="36" cy="150" r="6" fill="#1c1d1f"/>
+  <path d="M43 150H117" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="24" y="96" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">交易入账（含首刷），命中规则（营销）</text>
+  <text x="24" y="110" font-size="9.5" fill="#e96a35" text-anchor="start" font-weight="700">按规则算定金额，不超上限（6.2）</text>
+  <path d="M40 116V140" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+  <g>
+    <rect x="120" y="128" width="120" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="180" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">待发放</text>
+    <text x="180" y="163" text-anchor="middle" font-size="8.5" fill="#5d6066">PENDING · 观察期内</text>
+  </g>
+  <g>
+    <rect x="370" y="128" width="120" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="430" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发放中</text>
+    <text x="430" y="163" text-anchor="middle" font-size="8.5" fill="#5d6066">ISSUING</text>
+  </g>
+  <g>
+    <rect x="620" y="128" width="120" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="680" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已到账</text>
+    <text x="680" y="163" text-anchor="middle" font-size="8.5" fill="#5d6066">ISSUED</text>
+  </g>
+  <g>
+    <rect x="830" y="128" width="120" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="890" y="149" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已冲回</text>
+    <text x="890" y="163" text-anchor="middle" font-size="8.5" fill="#5d6066">CLAWED_BACK</text>
+  </g>
+  <g>
+    <rect x="120" y="268" width="120" height="44" rx="22" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="180" y="289" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">风控暂缓</text>
+    <text x="180" y="303" text-anchor="middle" font-size="8.5" fill="#5d6066">ON_HOLD</text>
+  </g>
+  <g>
+    <rect x="370" y="268" width="120" height="44" rx="22" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="430" y="289" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已取消</text>
+    <text x="430" y="303" text-anchor="middle" font-size="8.5" fill="#5d6066">CANCELLED</text>
+  </g>
+  <path d="M242 150H367" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="305" y="124" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">观察期结束，</text>
+  <text x="305" y="138" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">再查风控通过（平台）</text>
+  <path d="M492 150H617" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="555" y="124" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">到账成功</text>
+  <text x="555" y="138" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">（vendor 或主业务）</text>
+  <path d="M742 150H827" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="785" y="124" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">到账后才退款</text>
+  <text x="785" y="138" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">（用卡域事件）</text>
+  <path d="M408 126C408 86 452 86 446 124" fill="none" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#s13-ak)"/>
+  <text x="430" y="84" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">失败或超时：同一单号重试</text>
+  <text x="680" y="190" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">记营销费用</text>
+  <text x="680" y="204" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">多数单子停在这里</text>
+  <text x="890" y="190" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">从平台账户扣回；</text>
+  <text x="890" y="204" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">扣不回记欠款（8.4）</text>
+  <text x="890" y="218" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">扣回的冲减营销费用</text>
+  <path d="M162 174V265" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="154" y="224" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="400">风控暂缓（风控）</text>
+  <path d="M198 266V175" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="206" y="206" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">复核通过</text>
+  <text x="206" y="220" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">（风控）</text>
+  <path d="M230 170L400 266" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="438" y="214" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">观察期内退款、</text>
+  <text x="438" y="228" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">风控取消（用卡域事件、风控）</text>
+  <path d="M242 290H367" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s13-ak)"/>
+  <text x="305" y="306" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">复核不通过（风控）</text>
+  <text x="430" y="330" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">不发钱</text>
+  <text x="180" y="330" font-size="9.5" fill="#5d6066" text-anchor="middle" font-weight="400">等人工复核（7.1）</text>
+  <rect x="24" y="374" width="256.4" height="18" rx="4" fill="#eeeeeb"/>
+  <text x="32" y="387" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">例：Bob 的 1 美元返现（资金模式 A，数字为示意）</text>
+  <g>
+    <rect x="24" y="400" width="148" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="38" cy="417" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="38" y="420.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="50" y="421" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">消费入账</text>
+    <text x="34" y="440" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">用卡域发 TXN_POSTED：</text>
+    <text x="34" y="455" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">PURCHASE 100 美元</text>
+    <path d="M174 433H182.8" fill="none" stroke="#1c1d1f" stroke-width="1.1" marker-end="url(#s13-ak)"/>
+  </g>
+  <g>
+    <rect x="184.8" y="400" width="148" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="198.8" cy="417" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="198.8" y="420.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="210.8" y="421" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">命中返现规则</text>
+    <text x="194.8" y="440" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">风控 checkReward：PASS</text>
+    <text x="194.8" y="455" font-size="9" fill="#e96a35" text-anchor="start" font-weight="700">建单：1 美元</text>
+    <path d="M334.8 433H343.6" fill="none" stroke="#1c1d1f" stroke-width="1.1" marker-end="url(#s13-ak)"/>
+  </g>
+  <g>
+    <rect x="345.6" y="400" width="148" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="359.6" cy="417" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="359.6" y="420.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="371.6" y="421" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">建单：待发放</text>
+    <text x="355.6" y="440" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">release_at =</text>
+    <text x="355.6" y="455" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">建单时间 + 观察期</text>
+    <path d="M495.6 433H504.40000000000003" fill="none" stroke="#1c1d1f" stroke-width="1.1" marker-end="url(#s13-ak)"/>
+  </g>
+  <g>
+    <rect x="506.40000000000003" y="400" width="148" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="520.4000000000001" cy="417" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="520.4000000000001" y="420.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="532.4000000000001" y="421" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">观察期结束</text>
+    <text x="516.4000000000001" y="440" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">定时任务再查一次风控</text>
+    <text x="516.4000000000001" y="455" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">仍是 PASS</text>
+    <path d="M656.4000000000001 433H665.2" fill="none" stroke="#1c1d1f" stroke-width="1.1" marker-end="url(#s13-ak)"/>
+  </g>
+  <g>
+    <rect x="667.2" y="400" width="148" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="681.2" cy="417" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="681.2" y="420.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="693.2" y="421" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">发放</text>
+    <text x="677.2" y="440" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">vendor 从备付金给 Bob</text>
+    <text x="677.2" y="455" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">的卡划进 1 美元：已到账</text>
+    <path d="M817.2 433H826" fill="none" stroke="#1c1d1f" stroke-width="1.1" marker-end="url(#s13-ak)"/>
+  </g>
+  <g>
+    <rect x="828" y="400" width="148" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="842" cy="417" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="842" y="420.5" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">6</text>
+    <text x="854" y="421" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">发 REWARD_ISSUED</text>
+    <text x="838" y="440" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">用卡域记一条 REWARD 交易</text>
+    <text x="838" y="455" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">账务记营销费用</text>
+  </g>
+  <rect x="24" y="476" width="952" height="38" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="36" y="492" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">假如 Bob 退款 100 美元：</text>
+  <text x="36" y="507" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">在观察期内 → 奖励单「已取消」；已到账后才退 → 「已冲回」，从 Bob 的平台账户扣回 1 美元等值的 U；部分退款按比例调小或部分冲回（6.3）</text>
+  <rect x="24" y="530" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="549" font-size="10.5" fill="#1c1d1f">先观察、后发钱：观察期挡住大部分退款和薅羊毛，发之前还能取消；发出去的才需要冲回</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="581">图例：</text>
+    <rect x="60" y="569" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="102" y="581">状态</text>
+    <rect x="140" y="569" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="182" y="581">终态</text>
+    <circle cx="226" cy="577.5" r="5" fill="#1c1d1f"/>
+    <text x="236" y="581">起点</text>
+    <text x="280" y="581">箭头 = 状态转换，旁边写触发事件，括号里是谁触发</text>
+    <text x="560" y="581" fill="#e96a35" font-weight="700">橙色</text>
+    <text x="586" y="581">= 钱怎么处理</text>
+    <rect x="700" y="570" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="732" y="581">异常分支</text>
+    <circle cx="800" cy="577.5" r="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="800" y="580.5" text-anchor="middle" font-size="8" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="812" y="581">例子的步骤顺序</text>
+  </g>
+</svg>

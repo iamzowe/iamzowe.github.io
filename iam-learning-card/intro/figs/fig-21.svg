@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 557" role="img" aria-label="传统卡 vs U 卡：卡网络一侧相同，差异集中在发卡和资金" font-size="11" width="760" height="557" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="557" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="f4-neutral" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">传统卡 vs U 卡：卡网络一侧相同，差异集中在发卡和资金</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">11 个维度：3 项相同、2 项部分不同、6 项不同。越靠近商户越相同，越靠近用户越不同</text>
+  <g>
+    <g fill="none" stroke="#b9b6ad" stroke-width="1.25">
+      <line x1="144" x2="172" y1="77" y2="77"/>
+      <line x1="292" x2="320" y1="77" y2="77"/>
+      <line x1="440" x2="468" y1="77" y2="77"/>
+      <line x1="588" x2="616" y1="77" y2="77"/>
+    </g>
+    <g>
+      <rect x="26" y="65" width="120" height="28" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="24" y="63" width="120" height="28" rx="10" fill="url(#f4-neutral)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="174" y="65" width="120" height="28" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="172" y="63" width="120" height="28" rx="10" fill="url(#f4-neutral)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="322" y="65" width="120" height="28" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="320" y="63" width="120" height="28" rx="10" fill="url(#f4-neutral)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="470" y="65" width="120" height="28" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="468" y="63" width="120" height="28" rx="10" fill="url(#f4-neutral)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="618" y="65" width="120" height="28" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="616" y="63" width="120" height="28" rx="10" fill="url(#f4-neutral)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="84" y="81" text-anchor="middle" font-size="11" fill="#1c1d1f">商户</text>
+    <text x="232" y="81" text-anchor="middle" font-size="11" fill="#1c1d1f">收单行</text>
+    <text x="380" y="81" text-anchor="middle" font-size="11" fill="#1c1d1f">卡组织</text>
+    <text x="528" y="81" text-anchor="middle" font-size="11" fill="#1c1d1f">发卡机构</text>
+    <text x="676" y="81" text-anchor="middle" font-size="11" fill="#1c1d1f">用户资产</text>
+    <path d="M24 99v5H440v-5M232 104v5" fill="none" stroke="#b9b6ad" stroke-width="1.25"/>
+    <path d="M468 99v5H588v-5M528 104v5" fill="none" stroke="#b9b6ad" stroke-width="1.25"/>
+    <path d="M616 99v5H736v-5M676 104v5" fill="none" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="232" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">U 卡原样复用</text>
+    <text x="528" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">分工变了</text>
+    <text x="676" y="123" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">差异集中</text>
+  </g>
+  <g>
+    <path d="M16 159V143a10 10 0 0 1 10 -10h708a10 10 0 0 1 10 10V159z" fill="#eeeeeb" fill-opacity="0.9"/>
+    <text x="32" y="150" font-weight="700" fill="#1c1d1f">维度</text>
+    <text x="140" y="150" font-weight="700" fill="#1c1d1f">传统卡</text>
+    <text x="384" y="150" font-weight="700" fill="#1c1d1f">U 卡</text>
+    <text x="692" y="150" text-anchor="middle" font-weight="700" fill="#1c1d1f">异同</text>
+  </g>
+  <g>
+    <g>
+      <rect x="16" y="159" width="728" height="24" fill="#b9b6ad" fill-opacity="0.28"/>
+      <line x1="16" y1="159" x2="744" y2="159" stroke="#b9b6ad" stroke-width="1.5"/>
+    </g>
+    <text x="32" y="175" font-size="11" font-weight="700" fill="#1c1d1f">商户与卡网络：基本相同</text>
+    <text x="728" y="175" text-anchor="end" font-size="10" fill="#5d6066">3 项相同</text>
+    <rect x="16" y="183" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="16" y="210" width="728" height="27" fill="#eeeeeb" fill-opacity="0.25"/>
+    <rect x="16" y="237" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="656" y="187.5" width="72" height="18" rx="11" fill="#13a313" fill-opacity="0.18" stroke="#13a313" stroke-width="1.25" stroke-dasharray="none"/>
+    <rect x="656" y="214.5" width="72" height="18" rx="11" fill="#13a313" fill-opacity="0.18" stroke="#13a313" stroke-width="1.25" stroke-dasharray="none"/>
+    <rect x="656" y="241.5" width="72" height="18" rx="11" fill="#13a313" fill-opacity="0.18" stroke="#13a313" stroke-width="1.25" stroke-dasharray="none"/>
+    <text x="32" y="200.5" font-size="11.5" font-weight="700" fill="#1c1d1f">商户收到什么</text>
+    <text x="140" y="200.5" font-size="10" fill="#1c1d1f">法币</text>
+    <text x="384" y="200.5" font-size="10" fill="#1c1d1f">法币，商户感知不到是 U 卡</text>
+    <text x="692" y="200" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">相同</text>
+    <text x="32" y="227.5" font-size="11.5" font-weight="700" fill="#1c1d1f">卡组织和报文</text>
+    <text x="140" y="227.5" font-size="10" fill="#1c1d1f">VISA、Mastercard；0100、清算文件</text>
+    <text x="384" y="227.5" font-size="10" fill="#1c1d1f">完全相同</text>
+    <text x="692" y="227" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">相同</text>
+    <text x="32" y="254.5" font-size="11.5" font-weight="700" fill="#1c1d1f">清算结算节奏</text>
+    <text x="140" y="254.5" font-size="10" fill="#1c1d1f">T 日清算，T+1 发卡方付钱</text>
+    <text x="384" y="254.5" font-size="10" fill="#1c1d1f">相同：T 日清算，T+1 结算</text>
+    <text x="692" y="254" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">相同</text>
+  </g>
+  <g>
+    <g>
+      <rect x="16" y="264" width="728" height="24" fill="#b9b6ad" fill-opacity="0.28"/>
+      <line x1="16" y1="264" x2="744" y2="264" stroke="#b9b6ad" stroke-width="1.5"/>
+    </g>
+    <text x="32" y="280" font-size="11" font-weight="700" fill="#1c1d1f">发卡与授权：分工变了</text>
+    <text x="728" y="280" text-anchor="end" font-size="10" fill="#5d6066">2 项不同 · 1 项部分不同</text>
+    <rect x="16" y="288" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="16" y="315" width="728" height="27" fill="#eeeeeb" fill-opacity="0.25"/>
+    <rect x="16" y="342" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="656" y="292.5" width="72" height="18" rx="11" fill="#d03c3c" fill-opacity="0.18" stroke="#d03c3c" stroke-width="1.25" stroke-dasharray="none"/>
+    <rect x="656" y="319.5" width="72" height="18" rx="11" fill="#f2ad18" fill-opacity="0.18" stroke="#f2ad18" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <rect x="656" y="346.5" width="72" height="18" rx="11" fill="#d03c3c" fill-opacity="0.18" stroke="#d03c3c" stroke-width="1.25" stroke-dasharray="none"/>
+    <text x="32" y="305.5" font-size="11.5" font-weight="700" fill="#1c1d1f">谁发卡</text>
+    <text x="140" y="305.5" font-size="10" fill="#1c1d1f">银行一家包办</text>
+    <text x="384" y="305.5" font-size="10" fill="#1c1d1f">BIN Sponsor 持牌，项目方运营</text>
+    <text x="692" y="305" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">不同</text>
+    <text x="32" y="332.5" font-size="11.5" font-weight="700" fill="#1c1d1f">开户审核</text>
+    <text x="140" y="332.5" font-size="10" fill="#1c1d1f">银行做 KYC，查征信</text>
+    <text x="384" y="332.5" font-size="10" fill="#1c1d1f">项目方做 KYC，不查征信</text>
+    <text x="692" y="332" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">部分不同</text>
+    <text x="32" y="359.5" font-size="11.5" font-weight="700" fill="#1c1d1f">每笔批不批</text>
+    <text x="140" y="359.5" font-size="10" fill="#1c1d1f">发卡行自己决定</text>
+    <text x="384" y="359.5" font-size="10" fill="#1c1d1f">发卡机构先风控，资金由平台实时决定（JIT）</text>
+    <text x="692" y="359" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">不同</text>
+  </g>
+  <g>
+    <g>
+      <rect x="16" y="369" width="728" height="24" fill="#b9b6ad" fill-opacity="0.28"/>
+      <line x1="16" y1="369" x2="744" y2="369" stroke="#b9b6ad" stroke-width="1.5"/>
+    </g>
+    <text x="32" y="385" font-size="11" font-weight="700" fill="#1c1d1f">资金与风险：差异集中在这里</text>
+    <text x="728" y="385" text-anchor="end" font-size="10" fill="#5d6066">4 项不同 · 1 项部分不同</text>
+    <rect x="16" y="393" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="16" y="420" width="728" height="27" fill="#eeeeeb" fill-opacity="0.25"/>
+    <rect x="16" y="447" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="16" y="474" width="728" height="27" fill="#eeeeeb" fill-opacity="0.25"/>
+    <rect x="16" y="501" width="728" height="27" fill="none" fill-opacity="1"/>
+    <rect x="656" y="397.5" width="72" height="18" rx="11" fill="#d03c3c" fill-opacity="0.18" stroke="#d03c3c" stroke-width="1.25" stroke-dasharray="none"/>
+    <rect x="656" y="424.5" width="72" height="18" rx="11" fill="#d03c3c" fill-opacity="0.18" stroke="#d03c3c" stroke-width="1.25" stroke-dasharray="none"/>
+    <rect x="656" y="451.5" width="72" height="18" rx="11" fill="#d03c3c" fill-opacity="0.18" stroke="#d03c3c" stroke-width="1.25" stroke-dasharray="none"/>
+    <rect x="656" y="478.5" width="72" height="18" rx="11" fill="#f2ad18" fill-opacity="0.18" stroke="#f2ad18" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <rect x="656" y="505.5" width="72" height="18" rx="11" fill="#d03c3c" fill-opacity="0.18" stroke="#d03c3c" stroke-width="1.25" stroke-dasharray="none"/>
+    <text x="32" y="410.5" font-size="11.5" font-weight="700" fill="#1c1d1f">钱从哪来</text>
+    <text x="140" y="410.5" font-size="10" fill="#1c1d1f">存款，或银行给的授信</text>
+    <text x="384" y="410.5" font-size="10" fill="#1c1d1f">U：预充值、实时扣款或抵押借款</text>
+    <text x="692" y="410" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">不同</text>
+    <text x="32" y="437.5" font-size="11.5" font-weight="700" fill="#1c1d1f">谁先垫钱</text>
+    <text x="140" y="437.5" font-size="10" fill="#1c1d1f">信用卡由发卡行垫</text>
+    <text x="384" y="437.5" font-size="10" fill="#1c1d1f">平台备付金、借贷池等</text>
+    <text x="692" y="437" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">不同</text>
+    <text x="32" y="464.5" font-size="11.5" font-weight="700" fill="#1c1d1f">用户资产在哪</text>
+    <text x="140" y="464.5" font-size="10" fill="#1c1d1f">银行账户</text>
+    <text x="384" y="464.5" font-size="10" fill="#1c1d1f">平台托管、自己钱包或抵押金库</text>
+    <text x="692" y="464" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">不同</text>
+    <text x="32" y="491.5" font-size="11.5" font-weight="700" fill="#1c1d1f">退款与拒付</text>
+    <text x="140" y="491.5" font-size="10" fill="#1c1d1f">退回原账户</text>
+    <text x="384" y="491.5" font-size="10" fill="#1c1d1f">流程相同；退 U 按哪天汇率易起争议</text>
+    <text x="692" y="491" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">部分不同</text>
+    <text x="32" y="518.5" font-size="11.5" font-weight="700" fill="#1c1d1f">监管框架</text>
+    <text x="140" y="518.5" font-size="10" fill="#1c1d1f">银行与支付监管</text>
+    <text x="384" y="518.5" font-size="10" fill="#1c1d1f">另加稳定币与加密资产监管</text>
+    <text x="692" y="518" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">不同</text>
+  </g>
+  <rect x="16" y="133" width="728" height="395" rx="10" fill="none" stroke="#e1dfd9" stroke-width="1.25"/>
+  <text x="24" y="547" font-size="10.5" fill="#5d6066">对 Bob 来说，在咖啡店刷卡的那一下两张卡毫无区别，区别都在他看不到的地方</text>
+</svg>

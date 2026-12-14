@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 798" role="img" aria-label="主要表 ER 图" font-size="11" width="1000" height="798" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="798" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">主要表按五个域分组：卡是开卡和用卡的连接点，交易是用卡和营销、账务的连接点</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">资金模式 A、B 的表都画在一起，只在一种模式用到的标（仅 A）（仅 B）；框里第二行是关键字段；uid 指向主业务的用户，各表都有，不画</text>
+  <g>
+    <rect x="24" y="70" width="490" height="258" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="88" font-size="10.5" font-weight="700" fill="#1c1d1f">开卡域</text>
+    <text x="77" y="88" font-size="9" fill="#5d6066">第四部分</text>
+  </g>
+  <g>
+    <rect x="514" y="70" width="462" height="258" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="526" y="88" font-size="10.5" font-weight="700" fill="#1c1d1f">用卡域</text>
+    <text x="567" y="88" font-size="9" fill="#5d6066">第五部分</text>
+  </g>
+  <g>
+    <rect x="24" y="374" width="396" height="162" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="392" font-size="10.5" font-weight="700" fill="#1c1d1f">营销域</text>
+    <text x="77" y="392" font-size="9" fill="#5d6066">第六部分</text>
+  </g>
+  <g>
+    <rect x="424" y="374" width="176" height="162" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="436" y="392" font-size="10.5" font-weight="700" fill="#1c1d1f">风控合规域</text>
+  </g>
+  <text x="440" y="428" font-size="9" fill="#5d6066">规则和命中记录在主业务的</text>
+  <text x="440" y="444" font-size="9" fill="#5d6066">风控引擎里，U 卡不建表</text>
+  <text x="440" y="470" font-size="8.5" fill="#5d6066">命中后调别的域的接口落地：</text>
+  <text x="440" y="484" font-size="8.5" fill="#5d6066">暂缓或取消奖励、冻卡、加黑名单</text>
+  <g>
+    <rect x="604" y="374" width="372" height="162" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="616" y="392" font-size="10.5" font-weight="700" fill="#1c1d1f">接入层</text>
+    <text x="657" y="392" font-size="9" fill="#5d6066">第三部分</text>
+  </g>
+  <text x="510" y="392" font-size="9" fill="#5d6066">第七部分</text>
+  <g>
+    <rect x="24" y="558" width="952" height="162" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="576" font-size="10.5" font-weight="700" fill="#1c1d1f">账务域</text>
+    <text x="77" y="576" font-size="9" fill="#5d6066">第八部分</text>
+  </g>
+  <g>
+    <path d="M186 123L196 123" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="196" cy="123" r="2.6" fill="#1c1d1f"/>
+  </g>
+  <g>
+    <path d="M113 142L113 178" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="113" cy="178" r="2.6" fill="#1c1d1f"/>
+    <text x="116" y="162" font-size="8" fill="#5d6066" text-anchor="start">card_code</text>
+  </g>
+  <g>
+    <path d="M269 142L269 190" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="269" cy="190" r="2.6" fill="#1c1d1f"/>
+    <text x="275" y="162" font-size="8" fill="#5d6066" text-anchor="start">application_no</text>
+  </g>
+  <g>
+    <path d="M269 228L269 270" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="269" cy="270" r="2.6" fill="#1c1d1f"/>
+    <text x="265" y="264" font-size="8" fill="#5d6066" text-anchor="end">user_card_no</text>
+  </g>
+  <text x="356" y="156" font-size="8" fill="#5d6066">按 uid、邮箱、IP 拦截，不关联卡定义</text>
+  <path d="M342 209H606" fill="none" stroke="#1c1d1f" stroke-width="2.2"/>
+  <circle cx="606" cy="209" r="3.2" fill="#1c1d1f"/>
+  <rect x="394" y="192" width="104" height="14" rx="3" fill="#ffffff"/>
+  <text x="446" y="202" font-size="8.5" font-weight="700" fill="#1c1d1f" text-anchor="middle">user_card_no</text>
+  <text x="446" y="226" font-size="8" fill="#5d6066" text-anchor="middle">用卡域各表都挂在卡上</text>
+  <g>
+    <path d="M597 142V180H626V190" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="626" cy="190" r="2.6" fill="#1c1d1f"/>
+    <text x="601" y="160" font-size="8" fill="#5d6066" text-anchor="start">biz_no</text>
+  </g>
+  <g>
+    <path d="M752 209L822 209" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="822" cy="209" r="2.6" fill="#1c1d1f"/>
+    <text x="787" y="204" font-size="8" fill="#5d6066" text-anchor="middle">授权 ID</text>
+  </g>
+  <path d="M712 228c0 26 34 26 34 0" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+  <circle cx="746" cy="228" r="2.6" fill="#1c1d1f"/>
+  <text x="754" y="250" font-size="8" fill="#5d6066">origin_txn_no：退款 → 原交易</text>
+  <text x="826" y="156" font-size="8" fill="#5d6066">按 uid 设置，不挂卡</text>
+  <g>
+    <path d="M113 442L113 488" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="113" cy="488" r="2.6" fill="#1c1d1f"/>
+    <text x="109" y="470" font-size="8" fill="#5d6066" text-anchor="end">inviter_id</text>
+  </g>
+  <g>
+    <path d="M270 442V466H160V488" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="160" cy="488" r="2.6" fill="#1c1d1f"/>
+    <text x="274" y="462" font-size="8" fill="#5d6066" text-anchor="start">rule_code</text>
+  </g>
+  <path d="M679 228V354H31V507H40" fill="none" stroke="#2b7bd6" stroke-width="1.3" stroke-dasharray="4 3"/>
+  <circle cx="40" cy="507" r="2.6" fill="#2b7bd6"/>
+  <rect x="150" y="346" width="238" height="15" rx="3" fill="#ffffff"/>
+  <text x="154" y="357" font-size="8.5" fill="#2b7bd6">交易已入账 → 奖励单（trigger_ref = txn_no）</text>
+  <text x="624" y="456" font-size="8" fill="#5d6066">翻译后推进申请单、卡、交易</text>
+  <g>
+    <path d="M186 691L228 691" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="228" cy="691" r="2.6" fill="#1c1d1f"/>
+    <text x="207" y="686" font-size="8" fill="#5d6066" text-anchor="middle">batch_no</text>
+  </g>
+  <g>
+    <path d="M186 611L228 611" fill="none" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="228" cy="611" r="2.6" fill="#1c1d1f"/>
+    <text x="207" y="606" font-size="8" fill="#5d6066" text-anchor="middle">bill_no</text>
+  </g>
+  <text x="386" y="606" font-size="8" fill="#2b7bd6">vendor_txn_id → card_transaction</text>
+  <text x="386" y="620" font-size="8" fill="#5d6066">账单逐笔核对消费分成（8.1）</text>
+  <text x="386" y="686" font-size="8" fill="#2b7bd6">ref_no → 交易、充值单</text>
+  <text x="386" y="700" font-size="8" fill="#5d6066">日终对账（8.3）</text>
+  <text x="762" y="606" font-size="8" fill="#2b7bd6">biz_no → 交易、奖励单</text>
+  <text x="762" y="620" font-size="8" fill="#5d6066">（Stand-in、扣不够、冲回、败诉）</text>
+  <rect x="604" y="672" width="356" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="612" y="687" font-size="9" fill="#1c1d1f">科目和分录记在主业务的总账里，U 卡不建表（8.2）</text>
+  <text x="612" y="701" font-size="8" fill="#5d6066">划款归主业务的资金调拨，也不建表</text>
+  <g>
+    <rect x="40" y="104" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="48" y="119" font-size="9.5" font-weight="700" fill="#1c1d1f">card_definition</text>
+    <text x="48" y="133" font-size="8" fill="#5d6066">card_code</text>
+  </g>
+  <g>
+    <rect x="40" y="178" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="48" y="193" font-size="9.5" font-weight="700" fill="#1c1d1f">card_whitelist</text>
+    <text x="48" y="207" font-size="8" fill="#5d6066">card_code · identity</text>
+  </g>
+  <g>
+    <rect x="196" y="104" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="204" y="119" font-size="9.5" font-weight="700" fill="#1c1d1f">card_application</text>
+    <text x="204" y="133" font-size="8" fill="#5d6066">application_no · card_code</text>
+  </g>
+  <g>
+    <rect x="196" y="190" width="146" height="38" rx="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="204" y="205" font-size="9.5" font-weight="700" fill="#1c1d1f">user_card</text>
+    <text x="204" y="219" font-size="8" fill="#5d6066">user_card_no · application_no</text>
+  </g>
+  <g>
+    <rect x="352" y="104" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="360" y="119" font-size="9.5" font-weight="700" fill="#1c1d1f">card_blacklist</text>
+    <text x="360" y="133" font-size="8" fill="#5d6066">identity_type · value</text>
+  </g>
+  <g>
+    <rect x="196" y="270" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="204" y="285" font-size="9.5" font-weight="700" fill="#1c1d1f">card_operation</text>
+    <text x="204" y="299" font-size="8" fill="#5d6066">operation_no · user_card_no</text>
+  </g>
+  <g>
+    <rect x="524" y="104" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="532" y="119" font-size="9.5" font-weight="700" fill="#1c1d1f">card_topup</text>
+    <text x="532" y="133" font-size="8" fill="#5d6066">topup_no · user_card_no</text>
+  </g>
+  <g>
+    <rect x="606" y="190" width="146" height="38" rx="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="614" y="205" font-size="9.5" font-weight="700" fill="#1c1d1f">card_transaction</text>
+    <text x="614" y="219" font-size="8" fill="#5d6066">txn_no · vendor_txn_id</text>
+  </g>
+  <g>
+    <rect x="822" y="190" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="830" y="205" font-size="9.5" font-weight="700" fill="#1c1d1f">card_auth_hold</text>
+    <text x="830" y="219" font-size="8" fill="#5d6066">vendor_auth_id（仅 B）</text>
+  </g>
+  <g>
+    <rect x="822" y="104" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="830" y="119" font-size="9.5" font-weight="700" fill="#1c1d1f">card_asset_auth</text>
+    <text x="830" y="133" font-size="8" fill="#5d6066">uid · currency（仅 B）</text>
+  </g>
+  <g>
+    <rect x="40" y="404" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="48" y="419" font-size="9.5" font-weight="700" fill="#1c1d1f">referral</text>
+    <text x="48" y="433" font-size="8" fill="#5d6066">invitee_uid · inviter_id</text>
+  </g>
+  <g>
+    <rect x="250" y="404" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="258" y="419" font-size="9.5" font-weight="700" fill="#1c1d1f">reward_rule</text>
+    <text x="258" y="433" font-size="8" fill="#5d6066">rule_code · rule_version</text>
+  </g>
+  <g>
+    <rect x="40" y="488" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="48" y="503" font-size="9.5" font-weight="700" fill="#1c1d1f">reward_order</text>
+    <text x="48" y="517" font-size="8" fill="#5d6066">trigger_ref · rule_code</text>
+  </g>
+  <g>
+    <rect x="620" y="404" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="628" y="419" font-size="9.5" font-weight="700" fill="#1c1d1f">vendor_event_inbox</text>
+    <text x="628" y="433" font-size="8" fill="#5d6066">vendor_name · event_id</text>
+  </g>
+  <g>
+    <rect x="40" y="592" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="48" y="607" font-size="9.5" font-weight="700" fill="#1c1d1f">vendor_bill</text>
+    <text x="48" y="621" font-size="8" fill="#5d6066">vendor_name · period</text>
+  </g>
+  <g>
+    <rect x="228" y="592" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="236" y="607" font-size="9.5" font-weight="700" fill="#1c1d1f">vendor_bill_line</text>
+    <text x="236" y="621" font-size="8" fill="#5d6066">bill_no · vendor_txn_id</text>
+  </g>
+  <g>
+    <rect x="604" y="592" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="612" y="607" font-size="9.5" font-weight="700" fill="#1c1d1f">user_debt</text>
+    <text x="612" y="621" font-size="8" fill="#5d6066">biz_type · biz_no</text>
+  </g>
+  <g>
+    <rect x="40" y="672" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="48" y="687" font-size="9.5" font-weight="700" fill="#1c1d1f">recon_batch</text>
+    <text x="48" y="701" font-size="8" fill="#5d6066">batch_no · recon_type</text>
+  </g>
+  <g>
+    <rect x="228" y="672" width="146" height="38" rx="5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="236" y="687" font-size="9.5" font-weight="700" fill="#1c1d1f">recon_diff</text>
+    <text x="236" y="701" font-size="8" fill="#5d6066">batch_no · ref_no</text>
+  </g>
+  <rect x="24" y="730" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="749" font-size="10.5" fill="#1c1d1f">开卡域的表都挂在申请单和卡上，用卡域的表都挂在卡和交易上；营销、账务靠交易号和单号接进来，风控只改别的域</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="781">图例：</text>
+    <rect x="60" y="770" width="30" height="15" rx="3" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="96" y="781">表</text>
+    <rect x="120" y="770" width="30" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="156" y="781">连接点</text>
+    <path d="M210 778H238" stroke="#1c1d1f" stroke-width="1.1"/>
+    <circle cx="238" cy="778" r="2.6" fill="#1c1d1f"/>
+    <text x="246" y="781">一对多，圆点在「多」的一端，线旁是关联字段</text>
+    <path d="M490 778H518" stroke="#2b7bd6" stroke-width="1.3" stroke-dasharray="4 3"/>
+    <text x="526" y="781">蓝色 = 跨域，按单号或事件关联</text>
+    <rect x="690" y="770" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="722" y="781">灰底 = 域</text>
+    <rect x="786" y="770" width="30" height="15" rx="3" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="822" y="781">虚线框 = 不建表</text>
+  </g>
+</svg>

@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 373" role="img" aria-label="消费、退款、拒付：差别都在 U 卡平台这一层，发卡机构往后和传统卡一样" font-size="11" width="760" height="373" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="373" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="f43-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="f43-g-hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e96a35" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">消费、退款、拒付：差别都在 U 卡平台这一层，发卡机构往后和传统卡一样</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 的 100 美元咖啡，之后咖啡店退 5 美元；橙框 = U 卡和传统卡不同的地方</text>
+  <g font-size="11" font-weight="700" text-anchor="middle" fill="#5d6066">
+    <text x="214" y="77">消费：100 美元咖啡</text>
+    <text x="378" y="77">退款：咖啡店退 5 美元</text>
+    <text x="542" y="77">拒付：提出争议</text>
+    <text x="684" y="77">发卡机构往后</text>
+  </g>
+  <g>
+    <rect x="16" y="89" width="728" height="70" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+    <rect x="16" y="169" width="728" height="70" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+    <rect x="16" y="249" width="728" height="70" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+  </g>
+  <g>
+    <text x="32" y="121" font-size="11.5" font-weight="700" fill="#1c1d1f">传统信用卡</text>
+    <text x="32" y="136" font-size="10" fill="#5d6066">招行</text>
+    <g text-anchor="middle">
+      <g>
+        <rect x="142" y="100" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="140" y="97" width="148" height="54" rx="10" fill="url(#f43-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+      </g>
+      <text x="214" y="113" font-weight="700" fill="#1c1d1f">招行垫付</text>
+      <text x="214" y="128" font-size="10" fill="#5d6066">下月 Bob 还 100 美元</text>
+      <text x="214" y="142" font-size="10" fill="#5d6066">其间是免息期</text>
+      <g>
+        <rect x="306" y="100" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="304" y="97" width="148" height="54" rx="10" fill="url(#f43-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+      </g>
+      <text x="378" y="113" font-weight="700" fill="#1c1d1f">多一笔入账</text>
+      <text x="378" y="128" font-size="10" fill="#5d6066">5 美元单独走清算</text>
+      <text x="378" y="142" font-size="10" fill="#5d6066">几天后才看到钱</text>
+      <g>
+        <rect x="470" y="100" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="468" y="97" width="148" height="54" rx="10" fill="url(#f43-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+      </g>
+      <text x="542" y="113" font-weight="700" fill="#1c1d1f">向招行提争议</text>
+      <text x="542" y="128" font-size="10" fill="#5d6066">争议期间可暂不付</text>
+      <text x="542" y="142" font-size="10" fill="#5d6066">美国等地区</text>
+    </g>
+  </g>
+  <g>
+    <text x="32" y="201" font-size="11.5" font-weight="700" fill="#1c1d1f">自有资金 U 卡</text>
+    <text x="32" y="216" font-size="10" fill="#5d6066">A、B、C、D</text>
+    <g text-anchor="middle">
+      <g>
+        <rect x="142" y="180" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="140" y="177" width="148" height="54" rx="10" fill="url(#f43-g-hot)" stroke="#e96a35" stroke-width="2"/>
+      </g>
+      <text x="214" y="193" font-weight="700" fill="#1c1d1f">当场冻结或记减</text>
+      <text x="214" y="208" font-size="10" fill="#1c1d1f">B 冻 U，C 记减额度</text>
+      <text x="214" y="222" font-size="10" fill="#1c1d1f">A、D 扣法币余额</text>
+      <g>
+        <rect x="306" y="180" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="304" y="177" width="148" height="54" rx="10" fill="url(#f43-g-hot)" stroke="#e96a35" stroke-width="2"/>
+      </g>
+      <text x="378" y="193" font-weight="700" fill="#1c1d1f">退回余额</text>
+      <text x="378" y="208" font-size="10" fill="#1c1d1f">B、C 按哪天汇率退 U？</text>
+      <text x="378" y="222" font-size="10" fill="#1c1d1f">A、D 退法币余额</text>
+      <g>
+        <rect x="470" y="180" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="468" y="177" width="148" height="54" rx="10" fill="url(#f43-g-hot)" stroke="#e96a35" stroke-width="2"/>
+      </g>
+      <text x="542" y="201" font-weight="700" fill="#1c1d1f">钱已被扣走</text>
+      <text x="542" y="216" font-size="10" fill="#1c1d1f">胜诉退回，或先临时贷记</text>
+    </g>
+  </g>
+  <g>
+    <text x="32" y="281" font-size="11.5" font-weight="700" fill="#1c1d1f">抵押借贷 U 卡</text>
+    <text x="32" y="296" font-size="10" fill="#5d6066">E</text>
+    <g text-anchor="middle">
+      <g>
+        <rect x="142" y="260" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="140" y="257" width="148" height="54" rx="10" fill="url(#f43-g-hot)" stroke="#e96a35" stroke-width="2"/>
+      </g>
+      <text x="214" y="281" font-weight="700" fill="#1c1d1f">借 100 美元</text>
+      <text x="214" y="296" font-size="10" fill="#1c1d1f">ETH 不动，记一笔借款</text>
+      <g>
+        <rect x="306" y="260" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="304" y="257" width="148" height="54" rx="10" fill="url(#f43-g-hot)" stroke="#e96a35" stroke-width="2"/>
+      </g>
+      <text x="378" y="281" font-weight="700" fill="#1c1d1f">冲减借款</text>
+      <text x="378" y="296" font-size="10" fill="#1c1d1f">减 5 美元，利息未必退</text>
+      <g>
+        <rect x="470" y="260" width="148" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+        <rect x="468" y="257" width="148" height="54" rx="10" fill="url(#f43-g-hot)" stroke="#e96a35" stroke-width="2"/>
+      </g>
+      <text x="542" y="281" font-weight="700" fill="#1c1d1f">借款挂账</text>
+      <text x="542" y="296" font-size="10" fill="#1c1d1f">停息、清算看条款</text>
+    </g>
+  </g>
+  <g text-anchor="middle">
+    <rect x="634" y="98" width="104" height="218" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+    <rect x="632" y="95" width="104" height="218" rx="10" fill="url(#f43-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="684" y="187" font-weight="700" fill="#1c1d1f">三类相同</text>
+    <text x="684" y="203" font-size="10" fill="#5d6066">商户、收单、</text>
+    <text x="684" y="217" font-size="10" fill="#5d6066">卡组织这一段</text>
+    <text x="684" y="231" font-size="10" fill="#5d6066">U 卡原样复用</text>
+  </g>
+  <text x="24" y="345" font-size="10.5" fill="#5d6066">Bob 找的是平台而不是银行：平台的客服和举证能力，决定他能不能拿回钱</text>
+  <text x="24" y="363" font-size="10.5" fill="#5d6066">U 卡模式：A 预充值法币 · B 托管型实时扣款 · C 自托管钱包链上扣款 · D 链上代币化法币 · E 抵押借贷</text>
+</svg>

@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 393" role="img" aria-label="钱在谁手里，用户就担谁的信用风险：B 最集中" font-size="11" width="760" height="393" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="393" fill="#ffffff"/>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">钱在谁手里，用户就担谁的信用风险：B 最集中</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">按资金结构做的定性判断；绿 = 低，黄 = 中，红 = 高；评分口径见附录六</text>
+  <g>
+    <path d="M16 92V73a10 10 0 0 1 10 -10H734a10 10 0 0 1 10 10V92z" fill="#eeeeeb"/>
+    <rect x="16" y="92" width="728" height="37" fill="#eeeeeb" fill-opacity="0.35"/>
+    <rect x="16" y="166" width="728" height="37" fill="#eeeeeb" fill-opacity="0.35"/>
+    <rect x="16" y="264" width="728" height="37" fill="#eeeeeb" fill-opacity="0.35"/>
+    <line x1="16" x2="744" y1="92" y2="92" stroke="#e1dfd9" stroke-width="1.25"/>
+    <line x1="16" x2="744" y1="240" y2="240" stroke="#e1dfd9" stroke-width="1.25"/>
+    <line x1="16" x2="744" y1="338" y2="338" stroke="#e1dfd9" stroke-width="1.25"/>
+    <line x1="180" x2="180" y1="63" y2="240" stroke="#e1dfd9" stroke-width="1"/>
+    <line x1="180" x2="180" y1="264" y2="364" stroke="#e1dfd9" stroke-width="1"/>
+    <rect x="16" y="63" width="728" height="301" rx="10" fill="none" stroke="#e1dfd9" stroke-width="1.25"/>
+  </g>
+  <g font-size="11" font-weight="700" text-anchor="middle">
+    <text x="226" y="81.5" fill="#1c1d1f">平台信用</text>
+    <text x="318" y="81.5" fill="#1c1d1f">垫资敞口</text>
+    <text x="410" y="81.5" fill="#1c1d1f">链上依赖</text>
+    <text x="502" y="81.5" fill="#1c1d1f">用户价格风险</text>
+    <text x="594" y="81.5" fill="#1c1d1f">退款争议</text>
+    <text x="686" y="81.5" fill="#1c1d1f">监管与停卡</text>
+  </g>
+  <g>
+    <text x="32" y="114.5" font-size="11.5" font-weight="700" fill="#1c1d1f">A 预充值法币</text>
+    <rect x="188" y="99.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="280" y="99.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="372" y="99.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="464" y="99.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="556" y="99.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="648" y="99.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <text x="226" y="114.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="318" y="114.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="410" y="114.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="502" y="114.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="594" y="114.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="686" y="114.5" text-anchor="middle" fill="#1c1d1f">中</text>
+  </g>
+  <g>
+    <rect x="20" y="130.5" width="720" height="34" rx="10" fill="none" stroke="#b9b6ad" stroke-width="2"/>
+    <text x="32" y="151.5" font-size="11.5" font-weight="700" fill="#1c1d1f">B 托管型实时扣款</text>
+    <rect x="188" y="136.5" width="76" height="22" rx="14" fill="#d03c3c" fill-opacity="0.28" stroke="#d03c3c" stroke-width="1.75"/>
+    <rect x="280" y="136.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="372" y="136.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="464" y="136.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="556" y="136.5" width="76" height="22" rx="14" fill="#d03c3c" fill-opacity="0.28" stroke="#d03c3c" stroke-width="1.75"/>
+    <rect x="648" y="136.5" width="76" height="22" rx="14" fill="#d03c3c" fill-opacity="0.28" stroke="#d03c3c" stroke-width="1.75"/>
+    <text x="226" y="151.5" text-anchor="middle" font-weight="700" fill="#1c1d1f">高</text>
+    <text x="318" y="151.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="410" y="151.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="502" y="151.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="594" y="151.5" text-anchor="middle" font-weight="700" fill="#1c1d1f">高</text>
+    <text x="686" y="151.5" text-anchor="middle" font-weight="700" fill="#1c1d1f">高</text>
+  </g>
+  <g>
+    <text x="32" y="188.5" font-size="11.5" font-weight="700" fill="#1c1d1f">C 自托管链上扣款</text>
+    <rect x="188" y="173.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="280" y="173.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="372" y="173.5" width="76" height="22" rx="14" fill="#d03c3c" fill-opacity="0.28" stroke="#d03c3c" stroke-width="1.75"/>
+    <rect x="464" y="173.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="556" y="173.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="648" y="173.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <text x="226" y="188.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="318" y="188.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="410" y="188.5" text-anchor="middle" font-weight="700" fill="#1c1d1f">高</text>
+    <text x="502" y="188.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="594" y="188.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="686" y="188.5" text-anchor="middle" fill="#1c1d1f">中</text>
+  </g>
+  <g>
+    <text x="32" y="225.5" font-size="11.5" font-weight="700" fill="#1c1d1f">D 链上代币化法币</text>
+    <rect x="188" y="210.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="280" y="210.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="372" y="210.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="464" y="210.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="556" y="210.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="648" y="210.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <text x="226" y="225.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="318" y="225.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="410" y="225.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="502" y="225.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="594" y="225.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="686" y="225.5" text-anchor="middle" fill="#1c1d1f">中</text>
+  </g>
+  <g>
+    <text x="32" y="256" font-size="11" font-weight="700" fill="#5d6066">叠加项（维度二 花谁的钱、维度三 发卡侧结算币种）：只评它新增的风险，“—” = 看所叠加的 A、B、C、D 那一行</text>
+  </g>
+  <g>
+    <text x="32" y="286.5" font-size="11.5" font-weight="700" fill="#1c1d1f">E 抵押借贷</text>
+    <rect x="188" y="271.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="280" y="271.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="372" y="271.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="464" y="271.5" width="76" height="22" rx="14" fill="#d03c3c" fill-opacity="0.28" stroke="#d03c3c" stroke-width="1.75"/>
+    <rect x="556" y="271.5" width="76" height="22" rx="14" fill="#13a313" fill-opacity="0.14" stroke="#13a313" stroke-width="1.25"/>
+    <rect x="648" y="271.5" width="76" height="22" rx="14" fill="#d03c3c" fill-opacity="0.28" stroke="#d03c3c" stroke-width="1.75"/>
+    <text x="226" y="286.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="318" y="286.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="410" y="286.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="502" y="286.5" text-anchor="middle" font-weight="700" fill="#1c1d1f">高</text>
+    <text x="594" y="286.5" text-anchor="middle" fill="#1c1d1f">低</text>
+    <text x="686" y="286.5" text-anchor="middle" font-weight="700" fill="#1c1d1f">高</text>
+  </g>
+  <g>
+    <text x="32" y="323.5" font-size="11.5" font-weight="700" fill="#1c1d1f">F 稳定币结算</text>
+    <rect x="188" y="308.5" width="76" height="22" rx="14" fill="none" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <rect x="280" y="308.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="372" y="308.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <rect x="464" y="308.5" width="76" height="22" rx="14" fill="none" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <rect x="556" y="308.5" width="76" height="22" rx="14" fill="none" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <rect x="648" y="308.5" width="76" height="22" rx="14" fill="#f2ad18" fill-opacity="0.21000000000000002" stroke="#f2ad18" stroke-width="1.25"/>
+    <text x="226" y="323.5" text-anchor="middle" fill="#5d6066">—</text>
+    <text x="318" y="323.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="410" y="323.5" text-anchor="middle" fill="#1c1d1f">中</text>
+    <text x="502" y="323.5" text-anchor="middle" fill="#5d6066">—</text>
+    <text x="594" y="323.5" text-anchor="middle" fill="#5d6066">—</text>
+    <text x="686" y="323.5" text-anchor="middle" fill="#1c1d1f">中</text>
+  </g>
+  <g font-size="10" text-anchor="middle">
+    <text x="32" y="355" text-anchor="start" font-size="11.5" font-weight="700" fill="#1c1d1f">每列看点</text>
+    <text x="226" y="355" fill="#5d6066">A、C 并列最低</text>
+    <text x="318" y="355" fill="#5d6066">B、C 看换汇</text>
+    <text x="410" y="355" fill="#5d6066">C 依赖链上执行</text>
+    <text x="502" y="355" fill="#5d6066">E 可能被清算</text>
+    <text x="594" y="355" fill="#5d6066">B 最突出</text>
+    <text x="686" y="355" fill="#5d6066">B、E 最高</text>
+  </g>
+  <text x="24" y="383" font-size="10.5" fill="#5d6066">B 资产集中在平台，风险最集中；A、C 平台信用风险最低，但 C 链上依赖最高、垫资也不为零</text>
+</svg>

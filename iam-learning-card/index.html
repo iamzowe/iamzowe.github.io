@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>从刷卡到刷 U：U 卡系列文章</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#f3f2ef;--text:#1f1f1d;--muted:#6b6a66;--line:#e2e0db;--accent:#c4552b;--link:#2b5fb4}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b1a;--panel:#232321;--text:#e9e8e4;--muted:#a3a19b;--line:#3a3936;--accent:#e07a4f;--link:#8fb4f0}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+main{max-width:760px;margin:0 auto;padding:56px 24px 64px}
+h1{font-size:28px;line-height:1.35;margin:0 0 12px}
+.lead{color:var(--muted);margin:0 0 36px}
+.card{display:block;border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin:0 0 16px;background:var(--panel);color:inherit;text-decoration:none}
+.card:hover{border-color:var(--accent)}
+.card:hover h2{color:var(--link)}
+.tag{font-size:13px;color:var(--accent);font-weight:600;letter-spacing:.04em}
+.card h2{font-size:19px;line-height:1.45;margin:4px 0 6px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.order{margin:28px 0 0;font-size:15px}
+footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
+footer a{color:var(--link)}
+</style>
+</head>
+<body>
+<main>
+<h1>从刷卡到刷 U：U 卡系列文章</h1>
+<p class="lead">三篇文章从同一笔 100 美元出发：先讲清卡怎么转、钱怎么走，再讲平台要搭哪些系统、这门生意怎么运营。</p>
+
+<a class="card" href="intro/index.html">
+<div class="tag">入门篇</div>
+<h2>从刷卡到刷 U：传统卡与 U 卡的信息流和资金流</h2>
+<p>传统银行卡的参与方、信息流和资金流；U 卡在这套体系上改了哪一段、钱放在哪、谁在担风险。</p>
+</a>
+
+<a class="card" href="tech/index.html">
+<div class="tag">技术篇</div>
+<h2>刷 U 的背后：U 卡平台的技术方案</h2>
+<p>站在平台的位置，讲要搭哪些系统：业务拆解、总体架构，以及开卡、用卡、营销、风控、账务各域的详细设计。</p>
+</a>
+
+<a class="card" href="ops/index.html">
+<div class="tag">运营篇</div>
+<h2>刷 U 的生意：U 卡平台怎么运营</h2>
+<p>账怎么算、上线前要定什么、拉新和拉消费怎么做，以及成本风险、用户和 vendor、统筹复盘。</p>
+</a>
+
+<p class="order">建议先读入门篇打底，再按需要读技术篇或运营篇。</p>
+
+<footer>正文和插图采用 CC BY-NC-ND 4.0 许可协议，见 <a href="LICENSE">LICENSE</a>。</footer>
+</main>
+</body>
+</html>

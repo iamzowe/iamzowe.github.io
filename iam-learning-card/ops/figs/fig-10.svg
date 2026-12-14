@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 528" role="img" aria-label="用户分层和召回" font-size="11" width="1000" height="528" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="528" fill="#ffffff"/>
+  <defs>
+    <marker id="o7-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">卡上还有余额的沉睡用户最值得召回：钱已经在卡上，差的只是一个理由</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">新卡指还没刷第一笔的卡（未激活、未充值、未首刷），其余三层按最近一笔消费入账的时间分；以预充值卡为例，「卡上有余额」指用户充进卡里还没花完的钱；天数为示意</text>
+  <rect x="486" y="116" width="264" height="196" rx="10" fill="#eeeeeb" fill-opacity="0.7"/>
+  <text x="498" y="134" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">沉睡：30～90 天没有消费</text>
+  <g>
+    <rect x="24" y="174" width="150" height="92" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="36" y="196" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">新卡</text>
+    <text x="36" y="212" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">未激活、未充值、未首刷</text>
+  </g>
+  <g>
+    <rect x="250" y="174" width="160" height="92" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="262" y="196" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">活跃</text>
+    <text x="262" y="212" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">近 30 天有消费入账</text>
+  </g>
+  <g>
+    <rect x="498" y="144" width="240" height="70" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="510" y="166" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">卡上有余额</text>
+    <text x="510" y="182" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">钱已经在卡上，召回最便宜</text>
+  </g>
+  <g>
+    <rect x="498" y="228" width="240" height="70" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="510" y="250" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">卡上没余额</text>
+    <text x="510" y="266" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">召回要花钱，算得过来才做</text>
+  </g>
+  <g>
+    <rect x="826" y="174" width="150" height="92" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="838" y="196" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">流失</text>
+    <text x="838" y="212" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">90 天以上没消费，或已销卡</text>
+  </g>
+  <path d="M176 204H247" fill="none" stroke="#1c1d1f" stroke-width="1.4" marker-end="url(#o7-ak)"/>
+  <text x="212" y="196" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">首刷</text>
+  <g>
+    <path d="M99 172V93Q99 86 106 86H527Q534 86 534 93V113" fill="none" stroke="#1c1d1f" stroke-width="1.4" marker-end="url(#o7-ak)"/>
+    <text x="316.5" y="79" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">满 30 天还没首刷，转入沉睡；没满 30 天的按新卡唤醒继续触达</text>
+  </g>
+  <path d="M412 200H483" fill="none" stroke="#1c1d1f" stroke-width="1.4" marker-end="url(#o7-ak)"/>
+  <text x="448" y="192" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">30 天没消费</text>
+  <path d="M484 240H413" fill="none" stroke="#1c1d1f" stroke-width="1.4" marker-end="url(#o7-ak)"/>
+  <text x="448" y="258" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">召回成功</text>
+  <path d="M752 220H823" fill="none" stroke="#1c1d1f" stroke-width="1.4" marker-end="url(#o7-ak)"/>
+  <text x="788" y="212" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">超过 90 天</text>
+  <path d="M901 268V326H330V269" fill="none" stroke="#1c1d1f" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#o7-ak)"/>
+  <text x="598" y="322" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">偶尔能拉回来，不硬追</text>
+  <text x="24" y="338" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">各层做什么</text>
+  <g>
+    <rect x="24" y="346" width="150" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="34" y="366" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">首刷、刷出习惯</text>
+    <text x="34" y="384" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">前 7 天每次触达给一个场景</text>
+    <text x="34" y="399" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">开卡奖励挂在首刷上</text>
+    <text x="34" y="414" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">【4.2 新卡激活和首刷】</text>
+  </g>
+  <g>
+    <rect x="250" y="346" width="160" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="260" y="366" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">刷得更多</text>
+    <text x="260" y="384" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">返现进卡、返现阶梯</text>
+    <text x="260" y="399" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">类目活动、长期扣款绑卡</text>
+    <text x="260" y="414" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">【4.5 权益体系】</text>
+  </g>
+  <g>
+    <rect x="486" y="346" width="128" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="496" y="366" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">有余额：提醒就行</text>
+    <text x="496" y="384" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">「卡上还有 X 美元」</text>
+    <text x="496" y="399" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">配一个马上能用的场景</text>
+    <text x="496" y="414" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">成本几乎为零</text>
+  </g>
+  <g>
+    <rect x="622" y="346" width="128" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="632" y="366" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">没余额：给个理由</text>
+    <text x="632" y="384" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">限时返现、类目加返</text>
+    <text x="632" y="399" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">成本 ≤ 每月贡献 × 再活跃</text>
+    <text x="632" y="414" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">月数 × 安全系数</text>
+    <text x="632" y="429" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">【4.3 留存、召回和销卡】</text>
+  </g>
+  <g>
+    <rect x="826" y="346" width="150" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="836" y="366" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">低成本试一次</text>
+    <text x="836" y="384" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">不硬追；已销卡的不追</text>
+    <text x="836" y="399" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">大促时顺带推一次，</text>
+    <text x="836" y="414" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">没反应就不再打扰</text>
+  </g>
+  <rect x="24" y="460" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="479" font-size="10.5" fill="#1c1d1f">召回先找卡上有余额的沉睡用户；没余额的按【第一部分 先算账】的账算召回成本，流失的不硬追</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="511">图例：</text>
+    <rect x="60" y="499" width="26" height="17" rx="4" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="94" y="511">深色边框 = 最值得召回</text>
+    <rect x="196" y="499" width="26" height="17" rx="4" fill="#eeeeeb" fill-opacity="0.7"/>
+    <text x="230" y="511">浅底 = 沉睡层</text>
+    <path d="M314 508H340" stroke="#1c1d1f" stroke-width="1.4" marker-end="url(#o7-ak)"/>
+    <text x="348" y="511">卡在层之间的流转，含召回成功</text>
+    <path d="M520 508H546" stroke="#1c1d1f" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#o7-ak)"/>
+    <text x="554" y="511">虚线 = 偶尔发生</text>
+  </g>
+</svg>

@@ -1,0 +1,204 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 916" role="img" aria-label="开卡全程：平台调度，vendor 审核和发卡，卡号和 PIN 不经过平台" font-size="11" width="1000" height="916" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="916" fill="#ffffff"/>
+  <defs>
+    <marker id="q-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="q-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="q-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">开卡全程：平台调度，vendor 审核和发卡，卡号和 PIN 不经过平台</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 申请一张虚拟卡，被分给 vendor V；资金模式 A、B 相同；圆圈编号 = 消息顺序，粗框 = 平台记下的状态</text>
+  <g>
+    <rect x="50" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="120" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">用户 App</text>
+    <text x="120" y="102" text-anchor="middle" font-size="9" fill="#5d6066">Bob</text>
+    <path d="M120 110V830" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="310" y="70" width="140" height="40" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+    <text x="380" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">平台 · 开卡域</text>
+    <text x="380" y="102" text-anchor="middle" font-size="9" fill="#5d6066">交易所</text>
+    <path d="M380 110V830" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="550" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="620" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">主业务</text>
+    <text x="620" y="102" text-anchor="middle" font-size="9" fill="#5d6066">账户、KYC 资料</text>
+    <path d="M620 110V830" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="790" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="860" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">卡 vendor V</text>
+    <text x="860" y="102" text-anchor="middle" font-size="9" fill="#5d6066">系统边界外</text>
+    <path d="M860 110V830" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <path d="M24 126H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="117" width="36" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="130" font-size="10" font-weight="700" fill="#1c1d1f">申请</text>
+  </g>
+  <g>
+    <path d="M124 152H376" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="202.02" cy="143" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="202.02" y="146.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="213.02" y="147" font-size="9.5" fill="#1c1d1f">选 V 的卡，提交申请</text>
+  </g>
+  <g>
+    <rect x="396" y="162" width="214" height="22" rx="6" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="406" y="178" font-size="9.5" font-weight="400" fill="#1c1d1f">服务端重新校验这张卡能不能开（4.1）</text>
+  </g>
+  <g>
+    <rect x="316.61" y="193" width="126.78000000000002" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="380" y="207.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单（新建）：待 KYC</text>
+  </g>
+  <g>
+    <path d="M384 242H616" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#q-am)"/>
+    <circle cx="423.52" cy="233" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="423.52" y="236.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="434.52" y="237" font-size="9.5" fill="#1c1d1f">冻结开卡费（幂等键 = 申请单号）</text>
+  </g>
+  <g>
+    <rect x="640" y="196" width="336" height="38" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="650" y="212" font-size="9.5" font-weight="700" fill="#1c1d1f">② 冻结失败（余额不足）</text>
+    <text x="650" y="227" font-size="9" font-weight="400" fill="#5d6066">申请单「已关闭」，App 提示余额不足</text>
+  </g>
+  <g>
+    <path d="M24 264H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="255" width="32.8" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="268" font-size="10" font-weight="700" fill="#1c1d1f">KYC</text>
+  </g>
+  <g>
+    <path d="M384 292H616" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="470.45" cy="283" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="470.45" y="286.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="481.45" y="287" font-size="9.5" fill="#1c1d1f">取 KYC 资料</text>
+  </g>
+  <g>
+    <path d="M376 322H124" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="167.25" cy="313" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="167.25" y="316.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="178.25" y="317" font-size="9.5" fill="#1c1d1f">向用户补要缺的资料（主业务没有的）</text>
+  </g>
+  <g>
+    <path d="M384 352H856" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="574.11" cy="343" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="574.11" y="346.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="585.11" y="347" font-size="9.5" fill="#1c1d1f">提交 KYC，带请求号</text>
+  </g>
+  <g>
+    <rect x="283.36" y="365" width="193.28000000000003" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="380" y="379.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单：提交中 → 审核中（V 受理后）</text>
+  </g>
+  <g>
+    <path d="M856 406H384" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#q-ai)"/>
+    <circle cx="583.61" cy="397" r="7" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.2"/>
+    <text x="583.61" y="400.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">6</text>
+    <text x="594.61" y="401" font-size="9.5" fill="#1c1d1f">KYC 结果：通过</text>
+  </g>
+  <g>
+    <rect x="264.36" y="419" width="231.28000000000003" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="380" y="433.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">申请单：KYC 通过（结束）；卡（新建）：开卡中</text>
+  </g>
+  <g>
+    <rect x="470" y="444" width="506" height="38" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="480" y="460" font-size="9.5" font-weight="700" fill="#1c1d1f">⑥ 的另一种结果：KYC 被拒</text>
+    <text x="480" y="475" font-size="9" font-weight="400" fill="#5d6066">申请单「已拒绝」，解冻开卡费；命中制裁、高风险的 uid 加入黑名单（4.1）</text>
+  </g>
+  <g>
+    <path d="M24 500H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="491" width="36" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="504" font-size="10" font-weight="700" fill="#1c1d1f">开卡</text>
+  </g>
+  <g>
+    <path d="M384 528H856" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="530.22" cy="519" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="530.22" y="522.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">7</text>
+    <text x="541.22" y="523" font-size="9.5" fill="#1c1d1f">开卡（卡操作 OPEN），请求号 = 操作号</text>
+  </g>
+  <g>
+    <path d="M856 570H384" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#q-ai)"/>
+    <circle cx="581.52" cy="561" r="7" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.2"/>
+    <text x="581.52" y="564.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">8</text>
+    <text x="592.52" y="565" font-size="9.5" fill="#1c1d1f">开卡结果：卡 ID</text>
+  </g>
+  <g>
+    <rect x="40" y="538" width="318" height="38" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="50" y="554" font-size="9.5" font-weight="700" fill="#1c1d1f">⑧ 的另一种结果：V 明确拒绝开卡</text>
+    <text x="50" y="569" font-size="9" font-weight="400" fill="#5d6066">卡「开卡失败」，解冻开卡费；用户可以重新申请</text>
+  </g>
+  <g>
+    <rect x="332" y="589" width="96" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="380" y="603.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">卡：已开卡待激活</text>
+  </g>
+  <g>
+    <path d="M384 636H616" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#q-am)"/>
+    <circle cx="455.25" cy="627" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="455.25" y="630.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">9</text>
+    <text x="466.25" y="631" font-size="9.5" fill="#1c1d1f">开卡费：冻结转扣款</text>
+  </g>
+  <g>
+    <path d="M376 664H124" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="229" cy="655" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="229" y="658.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1c1d1f">10</text>
+    <text x="240" y="659" font-size="9.5" fill="#1c1d1f">开卡成功</text>
+  </g>
+  <g>
+    <rect x="396" y="674" width="250" height="38" rx="6" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="406" y="690" font-size="9.5" font-weight="400" fill="#1c1d1f">发事件「卡已开出」；开卡奖励等首刷才建（6.3）</text>
+    <text x="406" y="705" font-size="9" font-weight="400" fill="#5d6066">扣费成功再发「开卡费已扣」→ 账务确认收入</text>
+  </g>
+  <g>
+    <path d="M24 714H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="705" width="78.40000000000002" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="718" font-size="10" font-weight="700" fill="#1c1d1f">激活和设 PIN</text>
+  </g>
+  <g>
+    <path d="M124 742H376" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="238.5" cy="733" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="238.5" y="736.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1c1d1f">11</text>
+    <text x="249.5" y="737" font-size="9.5" fill="#1c1d1f">激活</text>
+  </g>
+  <g>
+    <path d="M384 742H856" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <circle cx="572.02" cy="733" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="572.02" y="736.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1c1d1f">12</text>
+    <text x="583.02" y="737" font-size="9.5" fill="#1c1d1f">激活（卡操作，4.4）</text>
+  </g>
+  <g>
+    <path d="M856 772H384" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#q-ai)"/>
+    <circle cx="589.5" cy="763" r="7" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.2"/>
+    <text x="589.5" y="766.2" text-anchor="middle" font-size="7.5" font-weight="700" fill="#1c1d1f">13</text>
+    <text x="600.5" y="767" font-size="9.5" fill="#1c1d1f">回执：已激活</text>
+  </g>
+  <g>
+    <rect x="336.75" y="785" width="86.5" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="380" y="799.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">卡：已激活可用</text>
+  </g>
+  <path d="M124 820H856" fill="none" stroke="#5d6066" stroke-width="1.3" stroke-dasharray="2 3" marker-end="url(#q-ak)" marker-start="url(#q-ak)"/>
+  <rect x="446" y="811" width="328" height="18" rx="4" fill="#ffffff"/>
+  <text x="610" y="824" text-anchor="middle" font-size="9.5" fill="#1c1d1f">⑭ 设 PIN：平台记卡操作，再向 V 要令牌或页面链接（4.5）</text>
+  <rect x="24" y="846" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="865" font-size="10.5" fill="#1c1d1f">平台负责调度和记状态：校验选卡、取资料、扣费、发指令；审核和发卡在 vendor；每个状态都等 vendor 的回执或回调才推进</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="897">图例：</text>
+    <path d="M60 894H88" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#q-ak)"/>
+    <text x="94" y="897">同步调用</text>
+    <path d="M150 894H178" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#q-ai)"/>
+    <text x="184" y="897">异步回调</text>
+    <path d="M240 894H268" stroke="#e96a35" stroke-width="1.3" marker-end="url(#q-am)"/>
+    <text x="274" y="897">动钱的调用</text>
+    <path d="M342 894H370" stroke="#5d6066" stroke-width="1.3" stroke-dasharray="2 3" marker-end="url(#q-ak)"/>
+    <text x="376" y="897">不经过平台</text>
+    <rect x="440" y="886" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="472" y="897">平台记下的状态</text>
+    <rect x="560" y="886" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="592" y="897">平台内部处理</text>
+    <rect x="670" y="886" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="702" y="897">异常分支</text>
+  </g>
+</svg>

@@ -1,0 +1,182 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 552" role="img" aria-label="维度二 E：不卖币，用抵押借来的钱消费" font-size="10" width="760" height="552" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="552" fill="#ffffff"/>
+  <defs>
+    <marker id="me-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <marker id="me-arrow-g" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#b9b6ad"/>
+    </marker>
+    <linearGradient id="me-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="me-g-hot" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e96a35" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">维度二 E：不卖币，用抵押借来的钱消费</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">维度二 = 花谁的钱（自己的，还是借来的）；代表产品：ether.fi Cash 借款模式（经 Aave 借入）、Nexo Card 信用模式</text>
+  <text x="24" y="61" font-size="10.5" fill="#5d6066">假设 1 U = 1 美元，不计手续费</text>
+  <g stroke="#e1dfd9" stroke-width="1">
+    <line x1="24" y1="98" x2="736" y2="98"/>
+    <line x1="24" y1="424" x2="736" y2="424"/>
+    <line x1="271.5" y1="78" x2="271.5" y2="424" stroke-dasharray="3 4"/>
+    <line x1="426.5" y1="78" x2="426.5" y2="424" stroke-dasharray="3 4"/>
+    <line x1="581.5" y1="78" x2="581.5" y2="424" stroke-dasharray="3 4"/>
+  </g>
+  <g font-size="11" font-weight="700" text-anchor="middle" fill="#1c1d1f">
+    <text x="194" y="91">事先</text>
+    <text x="349" y="91">刷卡 · 授权</text>
+    <text x="504" y="91">结算</text>
+    <text x="659" y="91">结算之后</text>
+  </g>
+  <g font-size="11.5" font-weight="700" fill="#1c1d1f">
+    <text x="24" y="134">Bob（用户）</text>
+    <text x="24" y="198">平台 · 借贷池</text>
+    <text x="24" y="268">发卡机构</text>
+    <text x="24" y="332">VISA</text>
+    <text x="24" y="396">收单 · 商户</text>
+  </g>
+  <g>
+    <g>
+      <rect x="126" y="114" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="124" y="112" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="194" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">存入 ETH 作抵押</text>
+    <text x="194" y="141" text-anchor="middle" font-size="10" fill="#5d6066">价值 1,000 美元</text>
+  </g>
+  <g>
+    <g>
+      <rect x="126" y="178" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="124" y="176" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="194" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">锁定 ETH</text>
+    <text x="194" y="205" text-anchor="middle" font-size="10" fill="#5d6066">抵押金库</text>
+  </g>
+  <g>
+    <g>
+      <rect x="281" y="178" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="279" y="176" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="349" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">核对额度</text>
+    <text x="349" y="205" text-anchor="middle" font-size="10" fill="#5d6066">抵押品 × 借款比例</text>
+  </g>
+  <g>
+    <g>
+      <rect x="281" y="114" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="279" y="112" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="349" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">欠下 100 美元</text>
+    <text x="349" y="141" text-anchor="middle" font-size="10" fill="#5d6066">按浮动利率计息</text>
+  </g>
+  <g fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3">
+    <path d="M349 175V152" marker-end="url(#me-arrow-g)"/>
+  </g>
+  <text x="357" y="166" font-size="10" fill="#5d6066">记为借款</text>
+  <g>
+    <g>
+      <rect x="436" y="178" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="176" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="504" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">借贷池借出</text>
+    <text x="504" y="205" text-anchor="middle" font-size="10" fill="#5d6066">如 Aave（ether.fi）或平台</text>
+  </g>
+  <g>
+    <g>
+      <rect x="436" y="248" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="246" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="504" y="261" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">付出 100 美元</text>
+    <text x="504" y="275" text-anchor="middle" font-size="10" fill="#5d6066">用借来的钱结算</text>
+  </g>
+  <g>
+    <g>
+      <rect x="436" y="312" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="310" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="504" y="325" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">VISA 结算</text>
+    <text x="504" y="339" text-anchor="middle" font-size="10" fill="#5d6066">经结算账户划转</text>
+  </g>
+  <g>
+    <g>
+      <rect x="436" y="376" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="434" y="374" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="504" y="389" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收到 100 美元</text>
+    <text x="504" y="403" text-anchor="middle" font-size="10" fill="#5d6066">经收单行</text>
+  </g>
+  <g>
+    <g>
+      <rect x="591" y="114" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="589" y="112" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="659" y="127" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">还 100 美元</text>
+    <text x="659" y="141" text-anchor="middle" font-size="10" fill="#5d6066">ETH 一枚没少</text>
+  </g>
+  <g>
+    <g>
+      <rect x="591" y="178" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="589" y="176" width="140" height="36" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="659" y="191" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收回借款</text>
+    <text x="659" y="205" text-anchor="middle" font-size="10" fill="#5d6066">大跌时清算抵押品</text>
+  </g>
+  <g>
+    <path d="M194 149V174" fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#me-arrow-g)"/>
+    <path d="M504 213V244" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#me-arrow)"/>
+    <path d="M504 283V308" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#me-arrow)"/>
+    <path d="M504 347V372" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#me-arrow)"/>
+    <path d="M659 149V174" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#me-arrow)"/>
+  </g>
+  <g>
+    <circle cx="179" cy="162" r="7.5" fill="#b9b6ad" fill-opacity="0.14" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="179" y="165.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="203" y="166" font-size="11" font-weight="700" fill="#1c1d1f">ETH</text>
+    <circle cx="489" cy="229" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="489" y="232.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="513" y="226.5" font-size="11" font-weight="700" fill="#1c1d1f">100 美元</text>
+    <text x="513" y="239.5" font-size="10" fill="#5d6066">借入的稳定币</text>
+    <circle cx="489" cy="296" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="489" y="299.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="513" y="300" font-size="11" font-weight="700" fill="#1c1d1f">100 美元</text>
+    <circle cx="489" cy="360" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="489" y="363.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="513" y="364" font-size="11" font-weight="700" fill="#1c1d1f">100 美元</text>
+    <circle cx="644" cy="162" r="7.5" fill="#e96a35" fill-opacity="0.16" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="644" y="165.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="668" y="166" font-size="11" font-weight="700" fill="#1c1d1f">还款</text>
+  </g>
+  <g>
+    <g>
+      <rect x="26" y="442" width="228" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="24" y="440" width="228" height="54" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="38" y="456" font-size="10" fill="#5d6066">资产控制权</text>
+    <text x="38" y="473" font-size="11" font-weight="700" fill="#1c1d1f">ETH 锁在金库</text>
+    <text x="38" y="487" font-size="10" fill="#5d6066">Bob 不能随意转出</text>
+    <g>
+      <rect x="268" y="442" width="228" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="266" y="440" width="228" height="54" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="280" y="456" font-size="10" fill="#5d6066">资金可用性</text>
+    <text x="280" y="473" font-size="11" font-weight="700" fill="#1c1d1f">ETH 不直接结算</text>
+    <text x="280" y="487" font-size="10" fill="#5d6066">结算用的是借来的钱</text>
+    <g>
+      <rect x="510" y="442" width="228" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="508" y="440" width="228" height="54" rx="10" fill="url(#me-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="522" y="456" font-size="10" fill="#5d6066">垫资敞口</text>
+    <text x="522" y="473" font-size="11" font-weight="700" fill="#1c1d1f">出借人或平台</text>
+    <text x="522" y="487" font-size="10" fill="#5d6066">抵押品覆盖，跌价风险归 Bob</text>
+  </g>
+  <text x="24" y="516" font-size="10.5" fill="#5d6066">额度 = 抵押品 × 借款比例；ETH 一直锁在金库，花的是借来的钱，ETH 下跌的风险由 Bob 承担</text>
+  <g font-size="10.5" fill="#5d6066">
+    <line x1="24" y1="538" x2="52" y2="538" stroke="#e96a35" stroke-width="2"/>
+    <text x="60" y="542" fill="#5d6066">资金转移</text>
+    <line x1="140" y1="538" x2="168" y2="538" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="176" y="542" fill="#5d6066">锁定、额度、债权（不动钱）</text>
+    <text x="350" y="542" fill="#5d6066">圆圈数字 = 发生顺序</text>
+  </g>
+</svg>

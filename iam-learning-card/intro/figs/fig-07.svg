@@ -1,0 +1,177 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 601" role="img" aria-label="单信息：一条 0200 报文同时完成授权和清算，发卡行当场扣账" font-size="10" width="760" height="601" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="601" fill="#ffffff"/>
+  <defs>
+    <marker id="sm-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#2b7bd6"/>
+    </marker>
+    <marker id="sm-arrow-m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <linearGradient id="sm-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="sm-g-money" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e96a35" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">单信息：一条 0200 报文同时完成授权和清算，发卡行当场扣账</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 改用借记卡、输密码买 100 美元咖啡；五列与图 04 相同；蓝色虚线 = 信息（报文、报表），橙色实线 = 钱</text>
+  <g stroke="#b9b6ad" stroke-width="1">
+    <path d="M112 92V104M112 122V394M112 412V538M246 92V104M246 122V394M246 412V538M380 92V104M380 122V538" fill="none"/>
+    <line x1="514" x2="514" y1="92" y2="538"/>
+    <line x1="648" x2="648" y1="92" y2="538"/>
+  </g>
+  <g>
+    <g>
+      <rect x="20" y="104" width="720" height="280" rx="10" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M20 122V114a10 10 0 0 1 10 -10H292V115L285 122z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+    <g>
+      <rect x="20" y="394" width="720" height="128" rx="10" fill="#eeeeeb" fill-opacity="0.25" stroke="#b9b6ad" stroke-width="1"/>
+      <path d="M20 412V404a10 10 0 0 1 10 -10H310V405L303 412z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    </g>
+  </g>
+  <g font-size="11" font-weight="700" fill="#1c1d1f">
+    <text x="30" y="117">① 授权即清算 · 实时，一条 0200 / 0210 报文</text>
+    <text x="30" y="407">② 日终及之后 · 只有对账和净额结算，没有请款文件</text>
+  </g>
+  <g>
+    <rect x="331" y="105" width="110" height="16" rx="8" fill="url(#sm-g-money)" stroke="#e96a35" stroke-width="1"/>
+    <text x="386" y="117" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">Bob 的账户这一步就扣</text>
+  </g>
+  <g>
+    <g>
+      <rect x="60" y="60" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="58" y="58" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="194" y="60" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="192" y="58" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="328" y="60" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="326" y="58" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="462" y="60" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="460" y="58" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="596" y="60" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="594" y="58" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="112" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">持卡人</text>
+    <text x="112" y="86" text-anchor="middle" font-size="10" fill="#5d6066">Bob · 借记卡</text>
+    <text x="246" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">商户</text>
+    <text x="246" y="86" text-anchor="middle" font-size="10" fill="#5d6066">咖啡店 POS</text>
+    <text x="380" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收单行</text>
+    <text x="380" y="86" text-anchor="middle" font-size="10" fill="#5d6066">建行</text>
+    <text x="514" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
+    <text x="514" y="86" text-anchor="middle" font-size="10" fill="#5d6066">VISA 或借记网络</text>
+    <text x="648" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行</text>
+    <text x="648" y="86" text-anchor="middle" font-size="10" fill="#5d6066">招行</text>
+  </g>
+  <g>
+    <g>
+      <rect x="60" y="540" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="58" y="538" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="194" y="540" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="192" y="538" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="328" y="540" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="326" y="538" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="462" y="540" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="460" y="538" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <g>
+      <rect x="596" y="540" width="108" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="594" y="538" width="108" height="34" rx="10" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="112" y="559" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">持卡人</text>
+    <text x="246" y="559" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">商户</text>
+    <text x="380" y="559" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收单行</text>
+    <text x="514" y="559" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
+    <text x="648" y="559" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行</text>
+  </g>
+  <g>
+    <path d="M112 140H244" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M246 166H378" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M380 192H512" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M514 218H646" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M648 286H516" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M514 312H382" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M380 338H248" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+  </g>
+  <g>
+    <path d="M648 244H674V262H651" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#sm-arrow-m)"/>
+  </g>
+  <g>
+    <path d="M246 364H114" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+  </g>
+  <g>
+    <path d="M514 432H382" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+    <path d="M514 456H646" fill="none" stroke="#2b7bd6" stroke-width="1.25" stroke-dasharray="4 3" marker-end="url(#sm-arrow)"/>
+  </g>
+  <g>
+    <path d="M648 482H517" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#sm-arrow-m)"/>
+    <path d="M514 482H383" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#sm-arrow-m)"/>
+    <path d="M380 506H249" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#sm-arrow-m)"/>
+  </g>
+  <g>
+    <circle cx="98" cy="140" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="232" cy="166" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="366" cy="192" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="500" cy="218" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="634" cy="244" r="8" fill="url(#sm-g-money)" stroke="#e96a35" stroke-width="1.25"/>
+    <circle cx="662" cy="286" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="528" cy="312" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="394" cy="338" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="260" cy="364" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="528" cy="432" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="500" cy="456" r="8" fill="url(#sm-g-n)" stroke="#b9b6ad" stroke-width="1"/>
+    <circle cx="662" cy="482" r="8" fill="url(#sm-g-money)" stroke="#e96a35" stroke-width="1.25"/>
+    <circle cx="394" cy="506" r="8" fill="url(#sm-g-money)" stroke="#e96a35" stroke-width="1.25"/>
+  </g>
+  <g font-size="9.5" font-weight="700" text-anchor="middle" fill="#1c1d1f">
+    <text x="98" y="143.5">1</text>
+    <text x="232" y="169.5">2</text>
+    <text x="366" y="195.5">3</text>
+    <text x="500" y="221.5">4</text>
+    <text x="634" y="247.5">5</text>
+    <text x="662" y="289.5">6</text>
+    <text x="528" y="315.5">7</text>
+    <text x="394" y="341.5">8</text>
+    <text x="260" y="367.5">9</text>
+    <text x="528" y="435.5">10</text>
+    <text x="500" y="459.5">11</text>
+    <text x="662" y="485.5">12</text>
+    <text x="394" y="509.5">13</text>
+  </g>
+  <g text-anchor="middle" fill="#1c1d1f">
+    <text x="179" y="133">插卡、输 PIN</text>
+    <text x="313" y="159">卡号+金额+PIN 密文</text>
+    <text x="447" y="185">0200 金融交易请求</text>
+    <text x="581" y="211">0200 金融交易请求</text>
+    <text x="618" y="241" text-anchor="end">校验 PIN、余额</text>
+    <text x="581" y="279">0210 批准 + 授权码</text>
+    <text x="447" y="305">0210 应答</text>
+    <text x="313" y="331">批准</text>
+    <text x="447" y="425">对账报表 + 净额</text>
+    <text x="581" y="449">对账报表 + 净额</text>
+    <text x="179" y="357">小票：交易成功</text>
+    <text x="447" y="475" font-size="9.5" fill="#5d6066">经 VISA 结算账户转付</text>
+  </g>
+  <g text-anchor="middle" font-weight="700" fill="#1c1d1f">
+    <text x="618" y="256" text-anchor="end">直接扣账 100 美元</text>
+    <text x="581" y="475">付净额（已扣交换费）</text>
+    <text x="313" y="499">扣手续费后打款</text>
+  </g>
+  <text x="24" y="592" font-size="10.5" fill="#5d6066">和图 04 对照：授权报文和清算文件合成一条 0200 / 0210；钱在授权时就扣，日终只剩净额结算</text>
+</svg>

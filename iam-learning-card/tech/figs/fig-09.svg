@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 586" role="img" aria-label="卡状态机" font-size="11" width="1000" height="586" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="586" fill="#ffffff"/>
+  <defs>
+    <marker id="s7-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">卡：冻结按来源记，谁冻的谁来解；状态变化都以 vendor 回执为准</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">KYC 通过就建卡，从开卡中开始（图 07）；括号里是谁发起；资金模式 A、B 相同，只有销卡前的处理不同</text>
+  <circle cx="30" cy="120" r="6" fill="#1c1d1f"/>
+  <path d="M37 120H47" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="24" y="86" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">KYC 通过时建卡（图 07），同时记一条 OPEN 卡操作，请求号 = 操作号</text>
+  <g>
+    <rect x="50" y="97" width="140" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="120" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">开卡中</text>
+  </g>
+  <g>
+    <rect x="570" y="97" width="140" height="46" rx="23" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="640" y="124" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">开卡失败</text>
+  </g>
+  <path d="M192 120H567" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="380" y="110" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">V 明确拒绝开卡（vendor）</text>
+  <text x="720" y="116" font-size="9.5" fill="#e96a35" text-anchor="start" font-weight="700">开卡费：解冻</text>
+  <text x="720" y="131" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">用户可以重新申请</text>
+  <path d="M120 145V214" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="128" y="192" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">V 返回卡 ID（vendor）</text>
+  <path d="M164 144L330 215" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="236" y="172" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">开出就已激活（vendor）</text>
+  <g>
+    <rect x="50" y="217" width="140" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="120" y="244" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已开卡待激活</text>
+  </g>
+  <g>
+    <rect x="310" y="217" width="140" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="380" y="244" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已激活可用</text>
+  </g>
+  <g>
+    <rect x="570" y="217" width="140" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="640" y="244" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已冻结</text>
+  </g>
+  <g>
+    <rect x="280" y="377" width="200" height="46" rx="23" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="380" y="404" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">已销卡</text>
+  </g>
+  <path d="M192 240H307" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="250" y="218" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">激活（用户发起，V 回执）</text>
+  <path d="M452 230H567" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="510" y="218" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">记一条 FREEZE 操作</text>
+  <text x="510" y="204" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">冻结（用户、客服、风控、账务、vendor）</text>
+  <path d="M568 250H453" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="510" y="268" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">最后一条生效的冻结被解除</text>
+  <text x="510" y="282" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">平台才调 V 解冻</text>
+  <path d="M670 215C670 170 710 170 702 213" fill="none" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#s7-ak)"/>
+  <text x="660" y="176" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">再冻一次 / 解掉其中一条</text>
+  <path d="M120 265V400H277" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <path d="M380 265V374" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <path d="M640 265V400H483" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#s7-ak)"/>
+  <text x="388" y="346" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">销卡（用户、客服、风控、vendor），V 回执后生效</text>
+  <text x="380" y="442" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">A 模式：用户自己销卡要先转出余额，客服、风控销卡由 vendor 把余额退给用户；B 模式直接销</text>
+  <text x="380" y="456" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">vendor 拒绝销卡（比如还有没结清的交易）时，卡保持原状态</text>
+  <rect x="790" y="150" width="186" height="242" rx="8" fill="#eeeeeb" fill-opacity="0.7"/>
+  <text x="802" y="170" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">生效的冻结：一张卡可以有多条</text>
+  <rect x="800" y="180" width="166" height="20" rx="4" fill="#ffffff"/>
+  <text x="810" y="194" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="700">来源</text>
+  <text x="874" y="194" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="700">谁能解</text>
+  <g>
+    <text x="810" y="218" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">用户</text>
+    <text x="874" y="218" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">用户自己</text>
+  </g>
+  <g>
+    <text x="810" y="238" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">客服</text>
+    <text x="874" y="238" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">客服</text>
+  </g>
+  <g>
+    <text x="810" y="258" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">风控</text>
+    <text x="874" y="258" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">风控</text>
+  </g>
+  <g>
+    <text x="810" y="278" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">账务</text>
+    <text x="874" y="278" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">欠款还清时</text>
+  </g>
+  <g>
+    <text x="810" y="298" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">vendor</text>
+    <text x="874" y="298" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">只能等 vendor 解</text>
+  </g>
+  <path d="M800 316H966" stroke="#b9b6ad" stroke-width="0.7"/>
+  <text x="802" y="334" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">任一条生效 = 卡「已冻结」</text>
+  <text x="802" y="352" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">用户解不了风控、vendor 冻的</text>
+  <text x="802" y="368" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">全部解除，才调 V 解冻</text>
+  <rect x="790" y="406" width="186" height="82" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="802" y="426" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">例：Bob 的卡</text>
+  <text x="802" y="444" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">风控冻了一次，Bob 又冻一次；</text>
+  <text x="802" y="460" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">Bob 解掉自己那条，卡仍是</text>
+  <text x="802" y="476" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">「已冻结」，等风控也解除</text>
+  <rect x="24" y="520" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="539" font-size="10.5" fill="#1c1d1f">开出卡时开卡费才由冻结转扣款；冻结不是一个开关，而是按来源记的一组 FREEZE 卡操作；每一次状态变化都等 vendor 的回执才算数（4.4）</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="569">图例：</text>
+    <rect x="60" y="557" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="102" y="569">状态</text>
+    <rect x="140" y="557" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="182" y="569">终态</text>
+    <circle cx="226" cy="565.5" r="5" fill="#1c1d1f"/>
+    <text x="236" y="569">起点</text>
+    <text x="280" y="569">箭头 = 状态转换，旁边写触发事件，括号里是谁发起</text>
+    <rect x="560" y="558" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="592" y="569">冻结的规则</text>
+    <text x="690" y="569" fill="#e96a35" font-weight="700">橙色</text>
+    <text x="716" y="569">= 开卡费怎么处理</text>
+  </g>
+</svg>

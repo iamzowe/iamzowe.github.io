@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 534" role="img" aria-label="Bob 开卡后前 30 天的触达" font-size="11" width="1000" height="534" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="534" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">前 7 天决定一张卡活不活：每次触达都给一个马上能刷的场景</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 开卡后的前 30 天；以预充值卡为例（U 先充进卡里）；天数为示意，观察期按 14 天画；时间轴前 7 天放大</text>
+  <rect x="90" y="70" width="550" height="312" rx="8" fill="#eeeeeb" fill-opacity="0.55"/>
+  <text x="98" y="88" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">前 7 天：首刷窗口</text>
+  <path d="M640 70V384" stroke="#1c1d1f" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="646" y="88" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">第 7 天</text>
+  <path d="M100 136H970" stroke="#b9b6ad" stroke-width="1.2"/>
+  <g>
+    <circle cx="150" cy="136" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="150" y="124" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">第 0 天</text>
+  </g>
+  <g>
+    <circle cx="220" cy="136" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="220" y="124" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">第 1 天</text>
+  </g>
+  <g>
+    <circle cx="290" cy="136" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="290" y="124" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">第 2 天</text>
+  </g>
+  <g>
+    <circle cx="500" cy="136" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="500" y="124" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">第 3～7 天</text>
+  </g>
+  <g>
+    <circle cx="737.3913043478261" cy="136" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="737.3913043478261" y="124" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">观察期满</text>
+  </g>
+  <g>
+    <circle cx="960" cy="136" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="960" y="124" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">第 30 天</text>
+  </g>
+  <text x="24" y="202" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">Bob</text>
+  <text x="24" y="216" font-size="9.5" fill="#5d6066" text-anchor="start" font-weight="400">的状态</text>
+  <text x="24" y="326" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">平台</text>
+  <text x="24" y="340" font-size="9.5" fill="#5d6066" text-anchor="start" font-weight="400">做什么</text>
+  <g>
+    <path d="M150 141L150 158" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="91" y="158" width="118" height="62" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="100" y="178" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">开卡、激活</text>
+    </g>
+    <path d="M150 220V282" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="91" y="282" width="118" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="100" y="302" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">引导设 PIN、</text>
+      <text x="100" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">加进 Apple Pay</text>
+    </g>
+  </g>
+  <g>
+    <path d="M220 141L290 158" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="231" y="158" width="118" height="62" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="240" y="178" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">还没充值</text>
+    </g>
+    <path d="M290 220V282" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="231" y="282" width="118" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="240" y="302" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">推「订阅续费可以</text>
+      <text x="240" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">直接用卡付」，</text>
+      <text x="240" y="330" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">带一键充值</text>
+    </g>
+  </g>
+  <g>
+    <path d="M290 141L430 158" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="371" y="158" width="118" height="62" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="380" y="178" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">充 300 美元，</text>
+      <text x="380" y="192" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">首刷一笔订阅</text>
+    </g>
+    <path d="M430 220V282" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="371" y="282" width="118" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="380" y="302" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">推「开卡奖励将在</text>
+      <text x="380" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">观察期后到账」</text>
+    </g>
+  </g>
+  <g>
+    <path d="M500 141L570 158" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="511" y="158" width="118" height="62" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="520" y="178" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">又刷了几笔</text>
+    </g>
+    <path d="M570 220V282" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="511" y="282" width="118" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="520" y="302" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">不打扰</text>
+    </g>
+  </g>
+  <g>
+    <path d="M737.3913043478261 141L765 158" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="706" y="158" width="118" height="62" rx="6" fill="#ffffff" stroke="#e96a35" stroke-width="1.6"/>
+      <text x="715" y="178" font-size="9.5" fill="#e96a35" text-anchor="start" font-weight="700">开卡奖励、</text>
+      <text x="715" y="192" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">返现进卡</text>
+    </g>
+    <path d="M765 220V282" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="706" y="282" width="118" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="715" y="302" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">推「返现已进卡，</text>
+      <text x="715" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">下一笔接着用」</text>
+    </g>
+  </g>
+  <g>
+    <path d="M960 141L905 158" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="846" y="158" width="118" height="62" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="855" y="178" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">当月刷满</text>
+      <text x="855" y="192" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">300 美元</text>
+    </g>
+    <path d="M905 220V282" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <g>
+      <rect x="846" y="282" width="118" height="92" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+      <text x="855" y="302" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">发月度消费和</text>
+      <text x="855" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">返现汇总</text>
+    </g>
+  </g>
+  <rect x="90" y="396" width="850" height="48" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+  <text x="102" y="415" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">另一种情况：到第 7 天还没刷第一笔</text>
+  <text x="102" y="432" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">最后推一次限时返现；还没刷的按新卡唤醒继续触达，满 30 天转沉睡召回。第 1～6 天每次触达都给一个场景，不是「快来用卡」</text>
+  <rect x="24" y="466" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="485" font-size="10.5" fill="#1c1d1f">首刷越早，之后越可能一直刷；开卡奖励挂在首刷上，返现进卡让下一笔接着刷【4.2 新卡激活和首刷】【4.5 权益体系】</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="517">图例：</text>
+    <rect x="60" y="506" width="26" height="16" rx="3" fill="#eeeeeb" fill-opacity="0.55"/>
+    <text x="94" y="517">前 7 天</text>
+    <path d="M150 514H176" stroke="#1c1d1f" stroke-width="2" stroke-dasharray="6 4"/>
+    <text x="184" y="517">第 7 天的分界线</text>
+    <rect x="284" y="506" width="26" height="16" rx="3" fill="#ffffff" stroke="#e96a35" stroke-width="1.6"/>
+    <text x="318" y="517">橙色 = 钱进卡</text>
+    <rect x="410" y="506" width="26" height="16" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2" stroke-dasharray="4 3"/>
+    <text x="444" y="517">虚线框 = 另一种情况</text>
+    <circle cx="566" cy="514" r="5" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.5"/>
+    <text x="578" y="517">时间点</text>
+  </g>
+</svg>

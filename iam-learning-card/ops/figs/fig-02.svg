@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 424" role="img" aria-label="U 卡的产业链和一笔消费怎么分钱" font-size="11" width="1000" height="424" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="424" fill="#ffffff"/>
+  <defs>
+    <marker id="v1-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="v1-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">Bob 刷 100 美元，商户付的 2.50 里平台分到 0.5；充值时平台还收 0.5 兑换差价</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">商户扣率的拆法和入门篇同一笔数；发卡侧 1.80 怎么分按合同定，这里是示意；单位：美元</text>
+  <text x="24" y="113" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">钱怎么走</text>
+  <g>
+    <rect x="112" y="86" width="120" height="46" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="172" y="106" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">Bob</text>
+    <text x="172" y="122" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">充 100.5 U</text>
+  </g>
+  <path d="M234 109L296 109" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#v1-ak)"/>
+  <g>
+    <rect x="298" y="86" width="150" height="46" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="373" y="106" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台</text>
+    <text x="373" y="122" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">换成 100 美元进卡</text>
+  </g>
+  <path d="M450 109L512 109" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#v1-ak)"/>
+  <g>
+    <rect x="514" y="86" width="130" height="46" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="579" y="106" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">Bob 的卡</text>
+    <text x="579" y="122" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">刷 100 美元</text>
+  </g>
+  <path d="M646 109L708 109" stroke="#1c1d1f" stroke-width="1.2" marker-end="url(#v1-ak)"/>
+  <g>
+    <rect x="710" y="86" width="130" height="46" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="775" y="106" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">商户</text>
+    <text x="775" y="122" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">实收 97.50</text>
+  </g>
+  <g>
+    <rect x="856" y="86" width="120" height="46" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="916" y="106" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">商户扣率</text>
+    <text x="916" y="122" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">2.50，见下</text>
+  </g>
+  <path d="M373 134V158" stroke="#e96a35" stroke-width="1.2" marker-end="url(#v1-am)"/>
+  <text x="373" y="172" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">兑换差价 0.50（0.5%）归平台</text>
+  <text x="24" y="219" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">2.50 怎么分</text>
+  <g>
+    <rect x="150" y="200" width="125.39999999999999" height="30" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="212.7" y="219" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.57</text>
+    <text x="212.7" y="245" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">收单方</text>
+  </g>
+  <g>
+    <rect x="275.4" y="200" width="28.6" height="30" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="289.7" y="219" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.13</text>
+    <text x="289.7" y="245" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">卡组织</text>
+  </g>
+  <g>
+    <rect x="304" y="200" width="396" height="30" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="502" y="219" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">1.80</text>
+    <text x="502" y="245" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">交换费 → 发卡侧</text>
+  </g>
+  <path d="M304 252L150 286M700 252L546 286" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <text x="24" y="307" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">1.80 怎么分</text>
+  <g>
+    <rect x="150" y="288" width="110" height="30" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="205" y="307" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.50</text>
+    <text x="205" y="333" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">发卡行（BIN 方）</text>
+  </g>
+  <g>
+    <rect x="260" y="288" width="176" height="30" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="348" y="307" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.80</text>
+    <text x="348" y="333" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">vendor</text>
+  </g>
+  <g>
+    <rect x="436" y="288" width="110" height="30" fill="#e96a35" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="491" y="307" font-size="10" fill="#ffffff" text-anchor="middle" font-weight="700">0.50</text>
+    <text x="491" y="333" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台：消费分成</text>
+  </g>
+  <rect x="740" y="190" width="236" height="136" rx="10" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+  <text x="754" y="212" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">平台每 100 美元消费</text>
+  <text x="754" y="236" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">兑换差价</text>
+  <text x="962" y="236" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="700">+0.50</text>
+  <text x="754" y="256" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">消费分成</text>
+  <text x="962" y="256" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="700">+0.50</text>
+  <text x="754" y="276" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">返现（常规 0.5%）</text>
+  <text x="962" y="276" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="700">−0.50</text>
+  <path d="M754 286H962" stroke="#b9b6ad" stroke-width="0.8"/>
+  <text x="754" y="304" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">净挣：每月贡献【1.3 单卡经济账】</text>
+  <text x="962" y="304" font-size="9.5" fill="#1c1d1f" text-anchor="end" font-weight="700">+0.50</text>
+  <text x="754" y="320" font-size="8.5" fill="#5d6066" text-anchor="start" font-weight="400">开卡费、奖励、投放另算【1.3 单卡经济账】</text>
+  <rect x="24" y="358" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="377" font-size="10.5" fill="#1c1d1f">平台不发卡，挣的是两头：充值时的兑换差价，和交换费里分到的那一份；返现从这两份里出</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="407">图例：</text>
+    <rect x="60" y="396" width="26" height="16" fill="#e96a35"/>
+    <text x="94" y="407">平台拿到的钱</text>
+    <rect x="186" y="396" width="26" height="16" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="220" y="407">往下一层再分</text>
+    <rect x="316" y="396" width="26" height="16" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.9"/>
+    <text x="350" y="407">其他参与者拿到的钱</text>
+    <rect x="470" y="396" width="26" height="16" rx="4" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="504" y="407">深色边框 = 平台</text>
+  </g>
+</svg>

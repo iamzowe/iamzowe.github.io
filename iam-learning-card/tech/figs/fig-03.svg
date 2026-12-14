@@ -1,0 +1,225 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 702" role="img" aria-label="四层五域：业务层直接调用 vendor 和主业务，只有异步事件走事件总线" font-size="11" width="1000" height="702" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="702" fill="#ffffff"/>
+  <defs>
+    <marker id="m-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="m-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">四层五域：业务层直接调用 vendor 和主业务，只有异步事件走事件总线</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">参考架构，不对应任何一家的实现；资金模式 A、B 共用这一套，只在 B 出现的标「仅 B」；带 * 的对象有状态机</text>
+  <rect x="24" y="64" width="952" height="440" rx="14" fill="none" stroke="#1c1d1f" stroke-width="1.25"/>
+  <text x="36" y="82" font-size="10.5" font-weight="700" fill="#1c1d1f">平台（项目方）</text>
+  <text x="36" y="119" font-size="10.5" font-weight="700" fill="#1c1d1f" text-anchor="start">前台</text>
+  <text x="36" y="204" font-size="10.5" font-weight="700" fill="#1c1d1f" text-anchor="start">业务层</text>
+  <text x="36" y="220" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">U 卡新建</text>
+  <text x="36" y="419" font-size="10.5" font-weight="700" fill="#1c1d1f" text-anchor="start">底层</text>
+  <rect x="112" y="96" width="416" height="38" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+  <text x="124" y="119" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">用户 App：开卡、充值、卡和交易、返现页面</text>
+  <rect x="544" y="96" width="418" height="38" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+  <text x="556" y="119" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">运营后台：营销、风控、财务各一组页面（按功能分，不按组织分）</text>
+  <g>
+    <rect x="112" y="150" width="162" height="118" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+    <text x="124" y="172" font-size="11.5" font-weight="700" fill="#1c1d1f" text-anchor="start">开卡</text>
+    <g>
+      <circle cx="127" cy="190" r="1.8" fill="#5d6066"/>
+      <text x="134" y="194" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">申请单*（含 KYC）</text>
+    </g>
+    <g>
+      <circle cx="127" cy="208" r="1.8" fill="#5d6066"/>
+      <text x="134" y="212" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">卡*</text>
+    </g>
+    <g>
+      <circle cx="127" cy="226" r="1.8" fill="#5d6066"/>
+      <text x="134" y="230" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">卡操作</text>
+    </g>
+  </g>
+  <g>
+    <rect x="284" y="150" width="162" height="118" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+    <text x="296" y="172" font-size="11.5" font-weight="700" fill="#1c1d1f" text-anchor="start">用卡</text>
+    <g>
+      <circle cx="299" cy="190" r="1.8" fill="#5d6066"/>
+      <text x="306" y="194" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">充值单*</text>
+    </g>
+    <g>
+      <circle cx="299" cy="208" r="1.8" fill="#5d6066"/>
+      <text x="306" y="212" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">交易*</text>
+    </g>
+    <g>
+      <circle cx="299" cy="226" r="1.8" fill="#5d6066"/>
+      <text x="306" y="230" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">实时授权（仅 B）</text>
+    </g>
+  </g>
+  <g>
+    <rect x="456" y="150" width="162" height="118" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+    <text x="468" y="172" font-size="11.5" font-weight="700" fill="#1c1d1f" text-anchor="start">营销</text>
+    <g>
+      <circle cx="471" cy="190" r="1.8" fill="#5d6066"/>
+      <text x="478" y="194" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">推荐关系</text>
+    </g>
+    <g>
+      <circle cx="471" cy="208" r="1.8" fill="#5d6066"/>
+      <text x="478" y="212" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">奖励规则</text>
+    </g>
+    <g>
+      <circle cx="471" cy="226" r="1.8" fill="#5d6066"/>
+      <text x="478" y="230" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">奖励单*</text>
+    </g>
+  </g>
+  <g>
+    <rect x="628" y="150" width="162" height="118" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+    <text x="640" y="172" font-size="11.5" font-weight="700" fill="#1c1d1f" text-anchor="start">风控合规</text>
+    <g>
+      <circle cx="643" cy="190" r="1.8" fill="#5d6066"/>
+      <text x="650" y="194" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">复用主业务风控引擎</text>
+    </g>
+    <g>
+      <circle cx="643" cy="208" r="1.8" fill="#5d6066"/>
+      <text x="650" y="212" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">盯收入、防薅奖励</text>
+    </g>
+    <g>
+      <circle cx="643" cy="226" r="1.8" fill="#5d6066"/>
+      <text x="650" y="230" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">卡合规：准入、制裁</text>
+    </g>
+    <g>
+      <circle cx="643" cy="244" r="1.8" fill="#5d6066"/>
+      <text x="650" y="248" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">不建自有表</text>
+    </g>
+  </g>
+  <g>
+    <rect x="800" y="150" width="162" height="118" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+    <text x="812" y="172" font-size="11.5" font-weight="700" fill="#1c1d1f" text-anchor="start">账务</text>
+    <g>
+      <circle cx="815" cy="190" r="1.8" fill="#5d6066"/>
+      <text x="822" y="194" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">收入和成本</text>
+    </g>
+    <g>
+      <circle cx="815" cy="208" r="1.8" fill="#5d6066"/>
+      <text x="822" y="212" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">平台账本（复用总账）</text>
+    </g>
+    <g>
+      <circle cx="815" cy="226" r="1.8" fill="#5d6066"/>
+      <text x="822" y="230" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">对账批次、差错单*</text>
+    </g>
+    <g>
+      <circle cx="815" cy="244" r="1.8" fill="#5d6066"/>
+      <text x="822" y="248" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">坏账：欠款单</text>
+    </g>
+  </g>
+  <path d="M300 271V337" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#m-ak)"/>
+  <text x="308" y="300" font-size="9" font-weight="400" fill="#1c1d1f" text-anchor="start">各域按需同步调用：</text>
+  <text x="308" y="313" font-size="9" font-weight="400" fill="#1c1d1f" text-anchor="start">开卡、KYC、卡操作、划拨资金</text>
+  <path d="M618 271V337" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m-ai)" marker-start="url(#m-ai)"/>
+  <text x="626" y="300" font-size="9" font-weight="400" fill="#1c1d1f" text-anchor="start">各域发布、订阅</text>
+  <text x="626" y="313" font-size="9" font-weight="400" fill="#1c1d1f" text-anchor="start">状态变化</text>
+  <path d="M760 271V337" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#m-ak)"/>
+  <text x="768" y="300" font-size="9" font-weight="400" fill="#1c1d1f" text-anchor="start">各域按需同步调用：</text>
+  <text x="768" y="313" font-size="9" font-weight="400" fill="#1c1d1f" text-anchor="start">扣 U、取 KYC 资料、发通知</text>
+  <rect x="112" y="340" width="380" height="150" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+  <text x="124" y="360" font-size="11" font-weight="700" fill="#1c1d1f" text-anchor="start">vendor 接入层（U 卡新建）</text>
+  <g>
+    <rect x="122" y="374" width="116" height="46" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="131" y="393" font-size="9.5" font-weight="700" fill="#1c1d1f" text-anchor="start">适配器</text>
+    <text x="131" y="409" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">每家 vendor 一个</text>
+  </g>
+  <g>
+    <rect x="244" y="374" width="116" height="46" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="253" y="393" font-size="9.5" font-weight="700" fill="#1c1d1f" text-anchor="start">回调网关</text>
+    <text x="253" y="409" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">验签，落库后应答</text>
+  </g>
+  <g>
+    <rect x="366" y="374" width="116" height="46" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="375" y="393" font-size="9.5" font-weight="700" fill="#1c1d1f" text-anchor="start">事件收件箱</text>
+    <text x="375" y="409" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">去重，保留原文</text>
+  </g>
+  <g>
+    <rect x="122" y="428" width="116" height="46" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="131" y="447" font-size="9.5" font-weight="700" fill="#1c1d1f" text-anchor="start">补偿拉取</text>
+    <text x="131" y="463" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">补漏推，查超时单</text>
+  </g>
+  <g>
+    <rect x="244" y="428" width="116" height="46" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="253" y="447" font-size="9.5" font-weight="700" fill="#1c1d1f" text-anchor="start">报表接入</text>
+    <text x="253" y="463" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">日报表、月账单</text>
+  </g>
+  <g>
+    <rect x="366" y="428" width="116" height="46" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1"/>
+    <text x="375" y="447" font-size="9.5" font-weight="700" fill="#1c1d1f" text-anchor="start">vendor 配置</text>
+    <text x="375" y="463" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">可用性、超时、授权时限</text>
+  </g>
+  <rect x="556" y="340" width="156" height="150" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+  <rect x="556" y="340" width="156" height="150" rx="7" fill="none" stroke="#2b7bd6" stroke-width="1.6"/>
+  <text x="568" y="360" font-size="11" font-weight="700" fill="#1c1d1f" text-anchor="start">事件总线</text>
+  <text x="568" y="380" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">只走异步事件：</text>
+  <text x="568" y="398" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">· vendor 推来的事件</text>
+  <text x="568" y="414" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">· 域之间的状态通知</text>
+  <text x="568" y="436" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">基础设施，不是业务中心</text>
+  <text x="568" y="452" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">交易怎么进来见 5.2</text>
+  <path d="M495 397H553" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m-ai)"/>
+  <text x="524" y="390" font-size="9" font-weight="400" fill="#5d6066" text-anchor="middle">事件进总线</text>
+  <rect x="728" y="340" width="234" height="150" rx="7" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+  <text x="740" y="360" font-size="11" font-weight="700" fill="#1c1d1f" text-anchor="start">复用主业务（不展开）</text>
+  <g>
+    <rect x="738" y="372" width="104" height="28" rx="6" fill="#ffffff" fill-opacity="0.75"/>
+    <text x="790" y="390" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="middle">用户账户</text>
+  </g>
+  <g>
+    <rect x="847" y="372" width="104" height="28" rx="6" fill="#ffffff" fill-opacity="0.75"/>
+    <text x="899" y="390" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="middle">KYC 资料</text>
+  </g>
+  <g>
+    <rect x="738" y="406" width="104" height="28" rx="6" fill="#ffffff" fill-opacity="0.75"/>
+    <text x="790" y="424" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="middle">资产和钱包</text>
+  </g>
+  <g>
+    <rect x="847" y="406" width="104" height="28" rx="6" fill="#ffffff" fill-opacity="0.75"/>
+    <text x="899" y="424" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="middle">通知</text>
+  </g>
+  <g>
+    <rect x="738" y="440" width="104" height="28" rx="6" fill="#ffffff" fill-opacity="0.75"/>
+    <text x="790" y="458" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="middle">设备指纹</text>
+  </g>
+  <g>
+    <rect x="847" y="440" width="104" height="28" rx="6" fill="#ffffff" fill-opacity="0.75"/>
+    <text x="899" y="458" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="middle">客服系统</text>
+  </g>
+  <text x="740" y="481" font-size="9" font-weight="400" fill="#5d6066" text-anchor="start">客服系统调业务层的接口查卡和交易</text>
+  <g>
+    <path d="M150 493V567" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#m-ak)"/>
+    <text x="157" y="540" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">① 接口调用</text>
+  </g>
+  <g>
+    <path d="M248 567V493" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m-ai)"/>
+    <text x="255" y="540" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">② 事件回调</text>
+  </g>
+  <g>
+    <path d="M346 493V567" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#m-ak)" marker-start="url(#m-ak)"/>
+    <text x="353" y="540" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">③ 实时授权（仅 B）</text>
+  </g>
+  <g>
+    <path d="M458 567V493" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m-ai)"/>
+    <text x="465" y="540" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">④ 报表、账单</text>
+  </g>
+  <rect x="112" y="570" width="404" height="36" rx="7" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="124" y="592" font-size="9.5" font-weight="400" fill="#1c1d1f" text-anchor="start">卡 vendor V、W……（系统边界外）：发卡、授权、清算结算、卡号</text>
+  <rect x="24" y="626" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="645" font-size="10.5" fill="#1c1d1f">要 vendor 或主业务做事，业务层直接同步调用；事件总线只承载异步事件，各域靠它得知别处的状态变化，不靠它下指令</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="675">图例：</text>
+    <rect x="60" y="664" width="26" height="15" rx="3" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.8"/>
+    <text x="92" y="675">U 卡新建</text>
+    <rect x="148" y="664" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="180" y="675">复用主业务</text>
+    <rect x="246" y="664" width="26" height="15" rx="3" fill="none" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="278" y="675">vendor（系统边界外）</text>
+    <path d="M384 672H412" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#m-ak)"/>
+    <text x="418" y="675">同步调用</text>
+    <path d="M472 672H500" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#m-ai)"/>
+    <text x="506" y="675">异步事件</text>
+    <text x="566" y="675">双头 = 两个方向都有</text>
+    <text x="680" y="675">①～④ = 平台和 vendor 之间的四个通道</text>
+    <text x="876" y="675">* = 有状态机</text>
+  </g>
+</svg>

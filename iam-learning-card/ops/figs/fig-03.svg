@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 446" role="img" aria-label="单卡经济账" font-size="11" width="1000" height="446" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="446" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">开卡那一下是亏的，靠每月的消费贡献回本：Bob 第 4 个月回本</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：预充值卡（U 先充进卡里）；Bob 经 KOL 邀请开卡，每月刷 300 美元；单位 USDT 等值，数字为示意</text>
+  <text x="24" y="84" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">一张卡的收支</text>
+  <path d="M56 226H560" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="50" y="229" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">0</text>
+  <g>
+    <text x="64" y="110" font-size="10" fill="#5d6066" text-anchor="start" font-weight="700">开卡时一次性</text>
+    <g>
+      <rect x="64" y="156" width="30" height="70" rx="2" fill="#e96a35" stroke="#e96a35" stroke-width="0.8"/>
+      <text x="79" y="151" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">+5</text>
+      <path d="M94 156H104" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <text x="79" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">开卡费</text>
+    </g>
+    <g>
+      <rect x="104" y="156" width="30" height="42" rx="2" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="119" y="210" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">−3</text>
+      <path d="M134 198H144" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <text x="119" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">推荐奖励</text>
+    </g>
+    <g>
+      <rect x="144" y="198" width="30" height="28" rx="2" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="159" y="238" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">−2</text>
+      <path d="M174 226H184" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <text x="159" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">开卡奖励</text>
+    </g>
+    <g>
+      <rect x="184" y="226" width="30" height="28" rx="2" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="199" y="266" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">−2</text>
+      <path d="M214 254H224" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <text x="199" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">投放</text>
+      <text x="199" y="360" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">分摊</text>
+    </g>
+    <g>
+      <rect x="224" y="254" width="30" height="56" rx="2" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="239" y="322" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">−4</text>
+      <text x="239" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">vendor</text>
+      <text x="239" y="360" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">开卡+KYC</text>
+    </g>
+    <g>
+      <path d="M254 310H270" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <rect x="270" y="226" width="30" height="84" rx="2" fill="#1c1d1f"/>
+      <text x="285" y="322" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">−6</text>
+      <text x="285" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">获客净成本</text>
+    </g>
+  </g>
+  <g>
+    <text x="346" y="110" font-size="10" fill="#5d6066" text-anchor="start" font-weight="700">之后每个月</text>
+    <g>
+      <rect x="346" y="205" width="30" height="21" rx="2" fill="#e96a35" stroke="#e96a35" stroke-width="0.8"/>
+      <text x="361" y="200" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">+1.5</text>
+      <path d="M376 205H386" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <text x="361" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">兑换差价</text>
+    </g>
+    <g>
+      <rect x="386" y="184" width="30" height="21" rx="2" fill="#e96a35" stroke="#e96a35" stroke-width="0.8"/>
+      <text x="401" y="179" font-size="9.5" fill="#e96a35" text-anchor="middle" font-weight="700">+1.5</text>
+      <path d="M416 184H426" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <text x="401" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">消费分成</text>
+    </g>
+    <g>
+      <rect x="426" y="184" width="30" height="21" rx="2" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="441" y="217" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">−1.5</text>
+      <text x="441" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">返现</text>
+    </g>
+    <g>
+      <path d="M456 205H472" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+      <rect x="472" y="205" width="30" height="21" rx="2" fill="#1c1d1f"/>
+      <text x="487" y="200" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">+1.5</text>
+      <text x="487" y="348" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">每月贡献</text>
+    </g>
+  </g>
+  <path d="M326 100V364" stroke="#b9b6ad" stroke-width="0.6" stroke-dasharray="3 3"/>
+  <text x="600" y="84" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">累计贡献（按月）</text>
+  <g>
+    <path d="M620 290H960" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="614" y="293" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">−6</text>
+  </g>
+  <g>
+    <path d="M620 236H960" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="614" y="239" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">0</text>
+  </g>
+  <g>
+    <path d="M620 182H960" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="614" y="185" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">+6</text>
+  </g>
+  <g>
+    <path d="M620 128H960" stroke="#e1dfd9" stroke-width="0.6"/>
+    <text x="614" y="131" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">+12</text>
+  </g>
+  <text x="620" y="340" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">开卡</text>
+  <text x="733.3333333333334" y="340" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">第 4 月</text>
+  <text x="960" y="340" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">第 12 月</text>
+  <path d="M620 290L648.3333333333334 276.5L676.6666666666666 263L705 249.5L733.3333333333334 249.5L761.6666666666666 249.5L790 249.5L818.3333333333334 249.5L846.6666666666666 249.5L875 249.5L903.3333333333333 249.5L931.6666666666667 249.5L960 249.5" fill="none" stroke="#5d6066" stroke-width="1.6" stroke-dasharray="5 3"/>
+  <path d="M620 290L648.3333333333334 276.5L676.6666666666666 263L705 249.5L733.3333333333334 236L761.6666666666666 222.5L790 209L818.3333333333334 195.5L846.6666666666666 182L875 168.5L903.3333333333333 155L931.6666666666667 141.5L960 128" fill="none" stroke="#e96a35" stroke-width="2.2"/>
+  <circle cx="733.3333333333334" cy="236" r="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+  <text x="739.3333333333334" y="226" font-size="9.5" fill="#e96a35" text-anchor="start" font-weight="700">第 4 月回本</text>
+  <text x="958" y="120" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="400">一直活跃：一年净挣 12</text>
+  <text x="958" y="265.5" font-size="9.5" fill="#5d6066" text-anchor="end" font-weight="400">只活跃 3 个月：净亏 1.5</text>
+  <rect x="24" y="380" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="399" font-size="10.5" fill="#1c1d1f">每刷 1 美元净挣 0.5%（差价 0.5% + 分成 0.5% − 返现 0.5%）；卡没有按月的固定成本，刷得越多挣得越多；留存决定能不能回本</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="429">图例：</text>
+    <rect x="60" y="418" width="22" height="15" rx="2" fill="#e96a35"/>
+    <text x="88" y="429">收入</text>
+    <rect x="126" y="418" width="22" height="15" rx="2" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="154" y="429">成本</text>
+    <rect x="192" y="418" width="22" height="15" rx="2" fill="#1c1d1f"/>
+    <text x="220" y="429">合计</text>
+    <path d="M262 426H286" stroke="#5d6066" stroke-width="0.8" stroke-dasharray="2 2"/>
+    <text x="292" y="429">虚线 = 累加到下一项的起点</text>
+    <path d="M460 426H490" stroke="#e96a35" stroke-width="2.2"/>
+    <text x="496" y="429">一直活跃</text>
+    <path d="M552 426H582" stroke="#5d6066" stroke-width="1.6" stroke-dasharray="5 3"/>
+    <text x="588" y="429">只活跃 3 个月就沉睡</text>
+  </g>
+</svg>

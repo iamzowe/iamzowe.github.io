@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 375" role="img" aria-label="Bob 的 100 美元咖啡：各方认为「完成」的时刻不同" font-size="11" width="760" height="375" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="375" fill="#ffffff"/>
+  <defs>
+    <marker id="bc-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#b9b6ad"/>
+    </marker>
+    <linearGradient id="bc-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="bc-g-money" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e96a35" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">Bob 的 100 美元咖啡：各方认为「完成」的时刻不同</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 刷招行发的 VISA 信用卡，建行收单；格子 = 这一方系统里的状态，✓ 加粗 = 对它来说已结束</text>
+  <g>
+    <rect x="106" y="95" width="132" height="251" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+  </g>
+  <g>
+    <text x="172" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">周一 20:00 刷卡</text>
+    <text x="298" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">周一夜间</text>
+    <text x="424" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">周二（T+1）</text>
+    <text x="550" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">周二～周四</text>
+    <text x="676" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">下月还款日</text>
+    <line x1="116" y1="84" x2="732" y2="84" stroke="#b9b6ad" stroke-width="1.25" marker-end="url(#bc-arrow)"/>
+    <circle cx="172" cy="84" r="4" fill="#b9b6ad"/>
+    <circle cx="298" cy="84" r="4" fill="#b9b6ad"/>
+    <circle cx="424" cy="84" r="4" fill="#b9b6ad"/>
+    <circle cx="550" cy="84" r="4" fill="#b9b6ad"/>
+    <circle cx="676" cy="84" r="4" fill="#b9b6ad"/>
+  </g>
+  <g>
+    <text x="28" y="116" font-size="11.5" font-weight="700" fill="#1c1d1f">VISA</text>
+    <text x="28" y="130" font-size="10" fill="#5d6066">卡组织</text>
+    <path d="M229 118H239" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M355 118H365" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <g>
+      <rect x="118" y="108" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="116" y="106" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="172" y="122" text-anchor="middle" fill="#1c1d1f">已路由</text>
+    <g>
+      <rect x="244" y="108" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="242" y="106" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="298" y="122" text-anchor="middle" fill="#1c1d1f">已清算</text>
+    <g>
+      <rect x="370" y="108" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="368" y="106" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="424" y="122" text-anchor="middle" font-weight="700" fill="#1c1d1f">✓ 已结算</text>
+  </g>
+  <g>
+    <text x="28" y="152" font-size="11.5" font-weight="700" fill="#1c1d1f">建行</text>
+    <text x="28" y="166" font-size="10" fill="#5d6066">收单行</text>
+    <path d="M229 154H239" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M355 154H365" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M481 154H491" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <g>
+      <rect x="118" y="144" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="116" y="142" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="172" y="158" text-anchor="middle" fill="#1c1d1f">已授权</text>
+    <g>
+      <rect x="244" y="144" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="242" y="142" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="298" y="158" text-anchor="middle" fill="#1c1d1f">已提交清算</text>
+    <g>
+      <rect x="370" y="144" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="368" y="142" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="424" y="158" text-anchor="middle" fill="#1c1d1f">已收款</text>
+    <g>
+      <rect x="496" y="144" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="494" y="142" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="550" y="158" text-anchor="middle" font-weight="700" fill="#1c1d1f">✓ 已付商户</text>
+  </g>
+  <g>
+    <text x="28" y="188" font-size="11.5" font-weight="700" fill="#1c1d1f">咖啡店</text>
+    <text x="28" y="202" font-size="10" fill="#5d6066">商户</text>
+    <path d="M229 190H239" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M355 190H491" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <g>
+      <rect x="118" y="180" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="116" y="178" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="172" y="194" text-anchor="middle" fill="#1c1d1f">交易成功</text>
+    <g>
+      <rect x="244" y="180" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="242" y="178" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="298" y="194" text-anchor="middle" fill="#1c1d1f">已批上送</text>
+    <g>
+      <rect x="496" y="180" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="494" y="178" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="550" y="194" text-anchor="middle" font-weight="700" fill="#1c1d1f">✓ 货款已到账</text>
+  </g>
+  <g>
+    <text x="28" y="224" font-size="11.5" font-weight="700" fill="#1c1d1f">招行</text>
+    <text x="28" y="238" font-size="10" fill="#5d6066">发卡行</text>
+    <path d="M229 226H239" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M355 226H365" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M481 226H617" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <g>
+      <rect x="118" y="216" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="116" y="214" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="172" y="230" text-anchor="middle" fill="#1c1d1f">已冻结额度</text>
+    <g>
+      <rect x="244" y="216" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="242" y="214" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="298" y="230" text-anchor="middle" fill="#1c1d1f">收到清算记录</text>
+    <g>
+      <rect x="370" y="216" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="368" y="214" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="424" y="230" text-anchor="middle" fill="#1c1d1f">已入账、已付款</text>
+    <g>
+      <rect x="622" y="216" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="620" y="214" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="676" y="230" text-anchor="middle" font-weight="700" fill="#1c1d1f">✓ 已收回垫款</text>
+  </g>
+  <g>
+    <text x="28" y="260" font-size="11.5" font-weight="700" fill="#1c1d1f">Bob</text>
+    <text x="28" y="274" font-size="10" fill="#5d6066">持卡人</text>
+    <path d="M229 262H365" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <path d="M481 262H617" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
+    <g>
+      <rect x="118" y="252" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="116" y="250" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="172" y="266" text-anchor="middle" fill="#1c1d1f">待入账 100</text>
+    <g>
+      <rect x="370" y="252" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="368" y="250" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="424" y="266" text-anchor="middle" fill="#1c1d1f">已入账</text>
+    <g>
+      <rect x="622" y="252" width="112" height="24" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="620" y="250" width="112" height="24" rx="10" fill="url(#bc-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="676" y="266" text-anchor="middle" font-weight="700" fill="#1c1d1f">✓ 已还款</text>
+  </g>
+  <line x1="24" y1="290" x2="736" y2="290" stroke="#e1dfd9" stroke-width="1.25"/>
+  <g>
+    <text x="28" y="317" font-size="11.5" font-weight="700" fill="#1c1d1f">钱在哪</text>
+    <text x="28" y="331" font-size="10" fill="#5d6066">实际划款</text>
+    <rect x="116" y="302" width="112" height="34" rx="10" fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="172" y="323" text-anchor="middle" fill="#5d6066">没动，只冻结</text>
+    <rect x="242" y="302" width="112" height="34" rx="10" fill="none" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="4 3"/>
+    <text x="298" y="323" text-anchor="middle" fill="#5d6066">仍然没动</text>
+    <g>
+      <rect x="370" y="304" width="112" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="368" y="302" width="112" height="34" rx="10" fill="url(#bc-g-money)" stroke="#e96a35" stroke-width="1.25"/>
+    </g>
+    <text x="424" y="316" text-anchor="middle" font-weight="700" fill="#1c1d1f">招行→VISA→建行</text>
+    <text x="424" y="330" text-anchor="middle" font-size="10" fill="#1c1d1f">98.20 美元</text>
+    <g>
+      <rect x="496" y="304" width="112" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="494" y="302" width="112" height="34" rx="10" fill="url(#bc-g-money)" stroke="#e96a35" stroke-width="1.25"/>
+    </g>
+    <text x="550" y="316" text-anchor="middle" font-weight="700" fill="#1c1d1f">建行 → 咖啡店</text>
+    <text x="550" y="330" text-anchor="middle" font-size="10" fill="#1c1d1f">97.50 美元</text>
+    <g>
+      <rect x="622" y="304" width="112" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="620" y="302" width="112" height="34" rx="10" fill="url(#bc-g-money)" stroke="#e96a35" stroke-width="1.25"/>
+    </g>
+    <text x="676" y="316" text-anchor="middle" font-weight="700" fill="#1c1d1f">Bob → 招行</text>
+    <text x="676" y="330" text-anchor="middle" font-size="10" fill="#1c1d1f">100 美元</text>
+  </g>
+  <text x="24" y="366" font-size="10.5" fill="#5d6066">刷卡那一刻五方都显示成功，钱却一分没动；VISA 周二就结束，招行要等 Bob 还款</text>
+</svg>

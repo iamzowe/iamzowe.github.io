@@ -1,0 +1,208 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 683" role="img" aria-label="上线前要定的事和运营的两场仗" font-size="11" width="1000" height="683" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="683" fill="#ffffff"/>
+  <defs>
+    <marker id="o3-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">上线前定好卡做给谁、在哪发、跟谁合作；上线后分两场仗：拉新把开卡数做上去，拉消费把卡变成持续刷的卡</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 经 KOL 邀请来到平台；以预充值卡为例（U 先充进卡里）；天数为示意</text>
+  <text x="24" y="95" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">上线前</text>
+  <rect x="112" y="66" width="864" height="50" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9" stroke-dasharray="4 3"/>
+  <text x="126" y="86" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">卡做给谁、在哪发、跟谁合作</text>
+  <text x="964" y="86" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">【第二部分 上线前要定的事】</text>
+  <text x="126" y="104" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">产品定位和定价 → 选区域 → 选 vendor 和卡组织 → 合规 → 上线的资金成本 → 上线流程（GTM）</text>
+  <path d="M461 118V143" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o3-ak)"/>
+  <text x="471" y="136" font-size="9.5" fill="#5d6066" text-anchor="start" font-weight="400">上线</text>
+  <text x="24" y="170" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">两场仗</text>
+  <g>
+    <path d="M112 147H434L448 172L434 197H112Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="276" y="170" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="700">拉新：把开卡数做上去</text>
+    <text x="276" y="187" font-size="9.5" fill="#5d6066" text-anchor="middle" font-weight="400">【第三部分 拉新】</text>
+  </g>
+  <g>
+    <path d="M474 147H796L810 172L796 197H474L488 172Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="646" y="170" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="700">拉消费：把卡变成持续刷的卡</text>
+    <text x="646" y="187" font-size="9.5" fill="#5d6066" text-anchor="middle" font-weight="400">【第四部分 拉消费】</text>
+  </g>
+  <path d="M812 172H829" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o3-ak)"/>
+  <rect x="832" y="138" width="144" height="68" rx="10" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+  <text x="904" y="162" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">北极星【1.5 三个核心指标】</text>
+  <text x="904" y="179" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">月消费总金额</text>
+  <text x="904" y="195" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">月消费卡数 × 每卡月消费</text>
+  <text x="24" y="297" font-size="10.5" font-weight="700" fill="#1c1d1f">运营阶段和</text>
+  <text x="24" y="312" font-size="10.5" font-weight="700" fill="#1c1d1f">用户走的路</text>
+  <text x="24" y="328" font-size="9" fill="#5d6066">灰字：Bob</text>
+  <g>
+    <rect x="112" y="284" width="184" height="43" rx="8" fill="#eeeeeb" fill-opacity="0.45" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="204" y="295" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">引流</text>
+  </g>
+  <g>
+    <rect x="347" y="284" width="184" height="43" rx="8" fill="#eeeeeb" fill-opacity="0.45" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="439" y="295" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">开卡转化</text>
+  </g>
+  <g>
+    <rect x="557" y="284" width="168" height="43" rx="8" fill="#eeeeeb" fill-opacity="0.45" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="641" y="295" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">首刷转化</text>
+  </g>
+  <g>
+    <rect x="752.5" y="284" width="84" height="43" rx="8" fill="#eeeeeb" fill-opacity="0.45" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="794.5" y="295" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">持续消费</text>
+  </g>
+  <g>
+    <rect x="864" y="284" width="112" height="43" rx="8" fill="#eeeeeb" fill-opacity="0.45" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="920" y="295" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="700">沉睡召回</text>
+  </g>
+  <path d="M186 312H221" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M290 312H352" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M421 312H456" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M525 312H562" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M607 312H618" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M663 312H674" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M719 312H771.5" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M816.5 312H869" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <path d="M914 312H925" stroke="#1c1d1f" stroke-width="0.9" fill="none" marker-end="url(#o3-ak)"/>
+  <g>
+    <rect x="120" y="301" width="64" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="152" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">看到入口</text>
+    <text x="152" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">第 0 天</text>
+  </g>
+  <g>
+    <rect x="224" y="301" width="64" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="256" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">申请</text>
+  </g>
+  <g>
+    <rect x="355" y="301" width="64" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="387" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">KYC</text>
+  </g>
+  <g>
+    <rect x="459" y="301" width="64" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="491" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">开卡</text>
+    <text x="491" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">第 0 天</text>
+  </g>
+  <g>
+    <rect x="565" y="301" width="40" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="585" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">激活</text>
+    <text x="585" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">第 0 天</text>
+  </g>
+  <g>
+    <rect x="621" y="301" width="40" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="641" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">首充</text>
+    <text x="641" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">第 2 天</text>
+  </g>
+  <g>
+    <rect x="677" y="301" width="40" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="697" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">首刷</text>
+    <text x="697" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">第 2 天</text>
+  </g>
+  <g>
+    <rect x="774.5" y="301" width="40" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="794.5" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">持续刷</text>
+    <text x="794.5" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">每月 300</text>
+  </g>
+  <g>
+    <rect x="872" y="301" width="40" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="892" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">沉睡</text>
+    <text x="892" y="340" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">第 6 个月</text>
+  </g>
+  <g>
+    <rect x="928" y="301" width="40" height="22" rx="11" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="948" y="316" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">召回</text>
+  </g>
+  <path d="M948 283V277Q948 271 942 271H800.5Q794.5 271 794.5 277V282" stroke="#1c1d1f" stroke-width="1" fill="none" stroke-dasharray="4 2.5" marker-end="url(#o3-ak)"/>
+  <text x="871.25" y="266" font-size="8.5" fill="#5d6066" text-anchor="middle" font-weight="400">召回成功，回到持续消费</text>
+  <path d="M24 354H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+  <g>
+    <text x="24" y="235" font-size="10.5" font-weight="700" fill="#1c1d1f">核心指标</text>
+    <path d="M24 252H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="114" y="214" width="332" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="124" y="227.5" font-size="9.5" fill="#1c1d1f">开卡数</text>
+      <text x="124" y="241.5" font-size="9.5" fill="#1c1d1f">每张卡的成本压在成本护栏（区域上限 × 30 天首刷率）以内</text>
+    </g>
+    <g>
+      <rect x="476" y="214" width="332" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="486" y="234.5" font-size="9.5" fill="#1c1d1f">月消费卡数、月消费总金额</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="379" font-size="10.5" font-weight="700" fill="#1c1d1f">从哪下手</text>
+    <path d="M24 396H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="114" y="358" width="415" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="124" y="371.5" font-size="9.5" fill="#1c1d1f">上线预热；站内、站外公域、私域三类渠道；</text>
+      <text x="124" y="385.5" font-size="9.5" fill="#1c1d1f">节点冲量；最后都要过申请和 KYC</text>
+    </g>
+    <g>
+      <rect x="559" y="358" width="415" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="569" y="371.5" font-size="9.5" fill="#1c1d1f">按卡生命周期分层：未激活、未充值、未首刷、</text>
+      <text x="569" y="385.5" font-size="9.5" fill="#1c1d1f">活跃、沉睡、流失</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="426" font-size="10.5" font-weight="700" fill="#1c1d1f">运营策略</text>
+    <path d="M24 450H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="114" y="398" width="415" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="124" y="418.5" font-size="9.5" fill="#1c1d1f">预热、业务联动、主业务会员打通、公域投放、</text>
+      <text x="124" y="432.5" font-size="9.5" fill="#1c1d1f">场景方联名、内容和社群、KOL 和好友激励、节点营销</text>
+    </g>
+    <g>
+      <rect x="559" y="398" width="415" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="569" y="418.5" font-size="9.5" fill="#1c1d1f">生命周期：新卡唤醒、首刷活动、沉睡召回、到期换卡、销卡挽回；</text>
+      <text x="569" y="432.5" font-size="9.5" fill="#1c1d1f">场景绑定；权益：返现、等级、任务、换主业务权益、充值生息</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="473" font-size="10.5" font-weight="700" fill="#1c1d1f">产研支持</text>
+    <path d="M24 490H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="114" y="452" width="415" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="124" y="472.5" font-size="9.5" fill="#1c1d1f">预约、站内入口、投放落地页、申请和 KYC</text>
+    </g>
+    <g>
+      <rect x="559" y="452" width="415" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.7"/>
+      <text x="569" y="472.5" font-size="9.5" fill="#1c1d1f">激活、首充、首刷触达、交易体验、返现和等级展示</text>
+    </g>
+  </g>
+  <text x="840" y="228" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">【第一部分 先算账】</text>
+  <text x="840" y="242" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">怎么挣钱、三个核心指标</text>
+  <text x="24" y="526" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">贯穿全程</text>
+  <g>
+    <rect x="112" y="507" width="282.6666666666667" height="46" rx="8" fill="#eeeeeb" fill-opacity="0.7"/>
+    <text x="124" y="526" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">成本和风险</text>
+    <text x="382.6666666666667" y="526" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">【第五部分 成本和风险】</text>
+    <text x="124" y="542" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">营销费用和补贴规则、防薅羊毛、坏账、vendor 费用</text>
+  </g>
+  <g>
+    <rect x="402.6666666666667" y="507" width="282.6666666666667" height="46" rx="8" fill="#eeeeeb" fill-opacity="0.7"/>
+    <text x="414.6666666666667" y="526" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">用户和 vendor</text>
+    <text x="673.3333333333334" y="526" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">【第六部分 用户和 vendor】</text>
+    <text x="414.6666666666667" y="542" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">客服、争议、合规问询、vendor 停服换卡</text>
+  </g>
+  <g>
+    <rect x="693.3333333333334" y="507" width="282.6666666666667" height="46" rx="8" fill="#eeeeeb" fill-opacity="0.7"/>
+    <text x="705.3333333333334" y="526" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">统筹和复盘</text>
+    <text x="964" y="526" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">【第七部分 统筹和复盘】</text>
+    <text x="705.3333333333334" y="542" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">几条线统一管；日、周、月看板</text>
+  </g>
+  <rect x="24" y="567" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="586" font-size="10.5" fill="#1c1d1f">拉新只冲开卡数，但每张卡的成本压在成本护栏以内；拉消费把卡变成持续刷的卡，最后都落到月消费总金额【第一部分 先算账】</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="622">图例：</text>
+    <path d="M60 611H90L96 619L90 627H60L66 619Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="104" y="622">一场仗，各有自己的核心指标</text>
+    <rect x="278" y="611" width="26" height="16" rx="4" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="312" y="622">深色边框 = 北极星</text>
+    <rect x="424" y="611" width="26" height="16" rx="4" fill="#eeeeeb" fill-opacity="0.7"/>
+    <text x="458" y="622">浅底长条 = 贯穿全程的工作</text>
+    <path d="M622 619H648" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#o3-ak)"/>
+    <text x="656" y="622">粗箭头 = 往北极星汇总</text>
+    <rect x="60" y="632" width="40" height="18" rx="9" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9"/>
+    <text x="108" y="644">用户走的一步（细箭头 = 走的方向，虚线 = 召回折回）</text>
+    <rect x="370" y="632" width="40" height="18" rx="6" fill="#eeeeeb" fill-opacity="0.45" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="418" y="644">运营阶段，框住用户走的几步；下面各行的策略不按阶段排，同时在跑</text>
+    <rect x="60" y="655" width="40" height="16" rx="4" fill="#ffffff" stroke="#1c1d1f" stroke-width="0.9" stroke-dasharray="4 3"/>
+    <text x="108" y="666">虚线框 = 上线前要定的事</text>
+  </g>
+</svg>

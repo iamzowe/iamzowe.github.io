@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" role="img" aria-label="上线前的六步和各方的分工" font-size="11" width="1000" height="540" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="540" fill="#ffffff"/>
+  <defs>
+    <marker id="l7-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">上线前的六步：区域和 vendor 定了才能报审，审批和开发可以并行，灰度跑通再全量</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">每一行是一方要做的事；空格表示这一步不用它出力；各步要多久按 vendor 和区域而定</text>
+  <g>
+    <path d="M116 72H250L260 92L250 112H116Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="184" y="96" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">① 定位和区域</text>
+  </g>
+  <g>
+    <path d="M260 72H394L404 92L394 112H260Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="328" y="96" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">② 选 vendor、签约</text>
+  </g>
+  <g>
+    <path d="M404 72H538L548 92L538 112H404Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="472" y="96" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">③ 合规审批</text>
+  </g>
+  <g>
+    <path d="M548 72H682L692 92L682 112H548Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="616" y="96" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">④ 开发联调</text>
+  </g>
+  <g>
+    <path d="M692 72H826L836 92L826 112H692Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="760" y="96" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑤ 内测灰度</text>
+  </g>
+  <g>
+    <path d="M836 72H972V112H836Z" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="904" y="96" font-size="10" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑥ 正式上线</text>
+  </g>
+  <text x="24" y="96" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">六步</text>
+  <g>
+    <text x="24" y="166" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">运营</text>
+    <path d="M24 200H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="116" y="128" width="136" height="68" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="124" y="159" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">定位、定价（2.1）</text>
+      <text x="124" y="172" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">区域优先级表（2.2）</text>
+    </g>
+    <g>
+      <rect x="260" y="128" width="136" height="68" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="268" y="152.5" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">提运营需求：来源</text>
+      <text x="268" y="165.5" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">标记、奖励规则、</text>
+      <text x="268" y="178.5" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">分层数据</text>
+    </g>
+    <g>
+      <rect x="404" y="128" width="136" height="68" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="412" y="159" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">营销物料、KOL</text>
+      <text x="412" y="172" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">名单、预热方案</text>
+    </g>
+    <g>
+      <rect x="548" y="128" width="136" height="68" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="556" y="159" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">客服话术、公告</text>
+      <text x="556" y="172" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">模板、看板口径</text>
+    </g>
+    <g>
+      <rect x="692" y="128" width="136" height="68" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="700" y="159" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">灰度名单、预热</text>
+      <text x="700" y="172" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">（3.2）</text>
+    </g>
+    <g>
+      <rect x="836" y="128" width="136" height="68" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="844" y="159" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">上线活动；</text>
+      <text x="844" y="172" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">日看看板</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="232" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">商务</text>
+    <path d="M24 256H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="260" y="204" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="268" y="225" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">比 vendor、谈分成</text>
+      <text x="268" y="238" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">和单价、签约（2.3）</text>
+    </g>
+    <g>
+      <rect x="836" y="204" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="844" y="225" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">和 vendor 约</text>
+      <text x="844" y="238" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">联合活动</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="288" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">合规</text>
+    <path d="M24 312H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="116" y="260" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="124" y="287.5" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">区域合规评估</text>
+    </g>
+    <g>
+      <rect x="404" y="260" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="412" y="281" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">用户协议、隐私、</text>
+      <text x="412" y="294" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">营销物料（2.4）</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="344" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">产研</text>
+    <path d="M24 368H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="260" y="316" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="268" y="337" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">技术可行性</text>
+      <text x="268" y="350" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">否决（技术篇 1.4）</text>
+    </g>
+    <g>
+      <rect x="548" y="316" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="556" y="337" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">开发、联调</text>
+      <text x="556" y="350" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">（技术篇）</text>
+    </g>
+    <g>
+      <rect x="692" y="316" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="700" y="343.5" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">内测，修问题</text>
+    </g>
+  </g>
+  <g>
+    <text x="24" y="400" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">vendor</text>
+    <path d="M24 424H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <g>
+      <rect x="404" y="372" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="412" y="393" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">卡产品、卡面</text>
+      <text x="412" y="406" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">报卡组织审批</text>
+    </g>
+    <g>
+      <rect x="548" y="372" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="556" y="393" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">给测试环境</text>
+      <text x="556" y="406" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">和 BIN</text>
+    </g>
+    <g>
+      <rect x="692" y="372" width="136" height="48" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+      <text x="700" y="399.5" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">开放灰度</text>
+    </g>
+  </g>
+  <path d="M406 434V442H682V434" fill="none" stroke="#1c1d1f" stroke-width="1"/>
+  <text x="544" y="458" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">③ ④ 可以并行：审批要等卡组织，别让开发干等</text>
+  <rect x="24" y="474" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="493" font-size="10.5" fill="#1c1d1f">运营从第一步就在：定位和区域由运营牵头，运营要的数据和规则在开发前提给产研，上线前清单见 2.6</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="523">图例：</text>
+    <path d="M60 512H88L96 520L88 528H60Z" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="104" y="523">上线前的一步，从左到右</text>
+    <rect x="250" y="512" width="30" height="16" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="288" y="523">深色边框 = 上线</text>
+    <rect x="392" y="512" width="30" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="0.8"/>
+    <text x="430" y="523">这一方在这一步要做的事</text>
+  </g>
+</svg>

@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 325" role="img" aria-label="三类卡的差别只在“钱从哪里来”" font-size="10" width="760" height="325" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="325" fill="#ffffff"/>
+  <defs>
+    <marker id="fs-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <linearGradient id="fs-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">三类卡的差别只在“钱从哪里来”</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 钱包里有三张卡，任选一张付那 100 美元咖啡；橙色箭头 = 钱</text>
+  <g>
+    <rect x="16" y="80" width="224" height="216" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+    <rect x="256" y="80" width="488" height="216" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+  </g>
+  <text x="24" y="72" font-size="11" font-weight="700" fill="#1c1d1f">不同：钱从哪里来</text>
+  <text x="264" y="72" font-size="11" font-weight="700" fill="#1c1d1f">相同：发卡行付钱之后</text>
+  <g fill="none" stroke="#e96a35" stroke-width="2" stroke-linejoin="round">
+    <path d="M227 118H248V174H284" marker-end="url(#fs-arrow)"/>
+    <path d="M227 188H284" marker-end="url(#fs-arrow)"/>
+    <path d="M227 258H248V202H284" marker-end="url(#fs-arrow)"/>
+    <path d="M427 188H476" marker-end="url(#fs-arrow)"/>
+  </g>
+  <text x="452" y="180" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">98.20</text>
+  <g>
+    <g>
+      <rect x="34" y="92" width="192" height="56" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="32" y="90" width="192" height="56" rx="10" fill="url(#fs-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="128" y="109" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">借记卡</text>
+    <text x="128" y="124" text-anchor="middle" font-size="10" fill="#1c1d1f">从 Bob 的存款里扣</text>
+    <text x="128" y="138" text-anchor="middle" font-size="10" fill="#5d6066">T+1 入账时就扣</text>
+  </g>
+  <g>
+    <g>
+      <rect x="34" y="162" width="192" height="56" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="32" y="160" width="192" height="56" rx="10" fill="url(#fs-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="128" y="179" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">信用卡</text>
+    <text x="128" y="194" text-anchor="middle" font-size="10" fill="#1c1d1f">招行先垫</text>
+    <text x="128" y="208" text-anchor="middle" font-size="10" fill="#5d6066">下月 Bob 再还</text>
+  </g>
+  <g>
+    <g>
+      <rect x="34" y="232" width="192" height="56" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="32" y="230" width="192" height="56" rx="10" fill="url(#fs-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="128" y="249" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">预付卡（礼品卡）</text>
+    <text x="128" y="264" text-anchor="middle" font-size="10" fill="#1c1d1f">Bob 预充的 200 美元</text>
+    <text x="128" y="278" text-anchor="middle" font-size="10" fill="#5d6066">早已交给发卡方</text>
+  </g>
+  <g>
+    <g>
+      <rect x="290" y="156" width="136" height="68" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="288" y="154" width="136" height="68" rx="10" fill="url(#fs-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="356" y="177" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行</text>
+    <text x="356" y="195" text-anchor="middle" font-size="10" fill="#1c1d1f">T+1 付出 98.20</text>
+    <text x="356" y="210" text-anchor="middle" font-size="10" fill="#5d6066">留下 1.80 交换费</text>
+  </g>
+  <g>
+    <g>
+      <rect x="482" y="156" width="248" height="68" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="480" y="154" width="248" height="68" rx="10" fill="url(#fs-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="604" y="177" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织 → 收单行 → 商户</text>
+    <text x="604" y="195" text-anchor="middle" font-size="10" fill="#1c1d1f">和图 08 的 T+1 结算完全一样</text>
+    <text x="604" y="210" text-anchor="middle" font-size="10" fill="#5d6066">商户最后收到 97.50 美元法币</text>
+  </g>
+  <text x="24" y="316" font-size="10.5" fill="#5d6066">左边这一格正是 U 卡改的地方：钱来自用户的稳定币，或以加密资产抵押借来的钱</text>
+</svg>

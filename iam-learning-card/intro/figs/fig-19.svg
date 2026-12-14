@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 403" role="img" aria-label="16 种组合里 7 种能找到公开产品" font-size="11" width="760" height="403" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="403" fill="#ffffff"/>
+  <defs>
+    <linearGradient id="f31m-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">16 种组合里 7 种能找到公开产品</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">行 = 维度一 用户资产形态；列 = 维度二 资金来源 × 维度三 结算币种</text>
+  <g>
+    <rect x="24" y="57" width="22" height="12" rx="4" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="54" y="67" font-size="10.5" fill="#1c1d1f">有公开产品（产品详情见 3.1 的表）</text>
+    <rect x="280" y="57" width="22" height="12" rx="4" fill="none" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="310" y="67" font-size="10.5" fill="#1c1d1f">未见公开案例：假设组合</text>
+  </g>
+  <g>
+    <path d="M16 125V88a10 10 0 0 1 10 -10H734a10 10 0 0 1 10 10V125z" fill="#eeeeeb"/>
+    <line x1="168" x2="432" y1="101" y2="101" stroke="#b9b6ad" stroke-width="1"/>
+    <line x1="456" x2="720" y1="101" y2="101" stroke="#b9b6ad" stroke-width="1"/>
+    <line x1="444" x2="444" y1="78" y2="376" stroke="#e1dfd9" stroke-width="1"/>
+    <line x1="16" x2="744" y1="125" y2="125" stroke="#e1dfd9" stroke-width="1.25"/>
+    <rect x="16" y="78" width="728" height="298" rx="10" fill="none" stroke="#e1dfd9" stroke-width="1.25"/>
+  </g>
+  <g font-weight="700">
+    <text x="24" y="95" font-size="10.5" fill="#5d6066">维度二 资金来源</text>
+    <text x="24" y="118" font-size="10.5" fill="#5d6066">维度三 结算币种</text>
+    <text x="300" y="95" text-anchor="middle" font-size="11" fill="#1c1d1f">自有资金</text>
+    <text x="588" y="95" text-anchor="middle" font-size="11" fill="#1c1d1f">E 抵押借贷</text>
+    <text x="228" y="118" text-anchor="middle" font-size="10.5" fill="#1c1d1f">法币结算</text>
+    <text x="372" y="118" text-anchor="middle" font-size="10.5" fill="#1c1d1f">F 稳定币结算</text>
+    <text x="516" y="118" text-anchor="middle" font-size="10.5" fill="#1c1d1f">法币结算</text>
+    <text x="660" y="118" text-anchor="middle" font-size="10.5" fill="#1c1d1f">F 稳定币结算</text>
+  </g>
+  <g font-size="11.5" font-weight="700">
+    <text x="24" y="163" fill="#1c1d1f">A 预充值法币</text>
+    <text x="24" y="224" fill="#1c1d1f">B 托管型实时扣款</text>
+    <text x="24" y="278" fill="#1c1d1f">C 自托管钱包</text>
+    <text x="38" y="292" fill="#1c1d1f">链上扣款</text>
+    <text x="24" y="346" fill="#1c1d1f">D 链上代币化法币</text>
+  </g>
+  <g>
+    <g>
+      <rect x="162" y="135" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="160" y="132" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="228" y="155" text-anchor="middle" font-weight="600" fill="#1c1d1f">Crypto.com</text>
+    <text x="228" y="170" text-anchor="middle" font-size="9.5" fill="#5d6066">充值时换成法币</text>
+    <rect x="304" y="132" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="372" y="162" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+    <rect x="448" y="132" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="516" y="162" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+    <rect x="592" y="132" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="660" y="162" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+  </g>
+  <g>
+    <g>
+      <rect x="162" y="196" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="160" y="193" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="228" y="210" text-anchor="middle" font-weight="600" fill="#1c1d1f">Bybit · RedotPay</text>
+    <text x="228" y="223" text-anchor="middle" font-weight="600" fill="#1c1d1f">Bitget</text>
+    <text x="228" y="237" text-anchor="middle" font-size="9.5" fill="#5d6066">Nexo 借记模式</text>
+    <rect x="304" y="193" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="372" y="223" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+    <g>
+      <rect x="450" y="196" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="448" y="193" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="516" y="216" text-anchor="middle" font-weight="600" fill="#1c1d1f">Nexo 信用模式</text>
+    <text x="516" y="231" text-anchor="middle" font-size="9.5" fill="#5d6066">托管资产作抵押</text>
+    <rect x="592" y="193" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="660" y="223" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+  </g>
+  <g>
+    <g>
+      <rect x="162" y="257" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="160" y="254" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="228" y="271" text-anchor="middle" font-weight="600" fill="#1c1d1f">Gnosis Pay</text>
+    <text x="228" y="284" text-anchor="middle" font-weight="600" fill="#1c1d1f">MetaMask Card</text>
+    <text x="228" y="298" text-anchor="middle" font-size="9.5" fill="#5d6066">钱包支出上限</text>
+    <g>
+      <rect x="306" y="257" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="304" y="254" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="372" y="277" text-anchor="middle" font-weight="600" fill="#1c1d1f">ether.fi 直扣</text>
+    <text x="372" y="292" text-anchor="middle" font-size="9.5" fill="#5d6066">F 经 Rain</text>
+    <rect x="448" y="254" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="516" y="284" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+    <g>
+      <rect x="594" y="257" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="592" y="254" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="660" y="277" text-anchor="middle" font-weight="600" fill="#1c1d1f">ether.fi 借款</text>
+    <text x="660" y="292" text-anchor="middle" font-size="9.5" fill="#5d6066">F 经 Rain</text>
+  </g>
+  <g>
+    <g>
+      <rect x="162" y="318" width="136" height="54" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="160" y="315" width="136" height="54" rx="10" fill="url(#f31m-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="228" y="338" text-anchor="middle" font-weight="600" fill="#1c1d1f">Fiat24</text>
+    <text x="228" y="353" text-anchor="middle" font-size="9.5" fill="#5d6066">USD24、EUR24 等</text>
+    <rect x="304" y="315" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="372" y="345" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+    <rect x="448" y="315" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="516" y="345" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+    <rect x="592" y="315" width="136" height="54" rx="10" fill="none" stroke="#b9b6ad" stroke-opacity="0.7" stroke-width="1" stroke-dasharray="4 3"/>
+    <text x="660" y="345" text-anchor="middle" font-size="9" fill="#5d6066" fill-opacity="0.75">未见公开案例</text>
+  </g>
+  <text x="24" y="394" font-size="10.5" fill="#5d6066">同一产品可跨两格（ether.fi、Nexo 可切换模式）；多数产品未公开结算币种，按常规归入法币列</text>
+</svg>

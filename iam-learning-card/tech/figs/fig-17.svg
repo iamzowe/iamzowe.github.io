@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 592" role="img" aria-label="日终对账" font-size="11" width="1000" height="592" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="592" fill="#ffffff"/>
+  <defs>
+    <marker id="r-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="r-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">日终对账：三类对账各用一个编号把两边串起来，对不上的进差错单</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：平台和 vendor V，每个会计日一批；交易、资金、余额三类，A、B 都做；vendor 的报表经接入层的报表接入拿到</text>
+  <text x="130" y="88" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">平台侧</text>
+  <text x="470" y="88" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用什么编号对</text>
+  <text x="560" y="88" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">vendor 侧（V）</text>
+  <text x="768" y="88" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">比什么</text>
+  <g>
+    <rect x="24" y="100" width="96" height="44" rx="6" fill="#eeeeeb"/>
+    <text x="34" y="126" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">交易</text>
+    <g>
+      <rect x="130" y="100" width="220" height="44" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.3"/>
+      <text x="140" y="118" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">card_transaction</text>
+      <text x="140" y="133" font-size="8.8" fill="#5d6066" text-anchor="start" font-weight="400">source = VENDOR、当天入账</text>
+    </g>
+    <g>
+      <rect x="560" y="100" width="180" height="44" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <text x="570" y="118" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">日交易报表</text>
+    </g>
+    <path d="M352 122H424.41999999999996" stroke="#1c1d1f" stroke-width="1.1"/>
+    <path d="M515.58 122H558" stroke="#1c1d1f" stroke-width="1.1"/>
+    <rect x="424.41999999999996" y="111" width="91.16000000000003" height="22" rx="11" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.4"/>
+    <text x="470" y="125.5" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">vendor_txn_id</text>
+    <text x="768" y="119" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">两边是否都有</text>
+    <text x="768" y="133" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">金额、币种、类型、状态</text>
+  </g>
+  <g>
+    <rect x="24" y="170" width="96" height="44" rx="6" fill="#eeeeeb"/>
+    <text x="34" y="196" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">资金</text>
+    <g>
+      <rect x="130" y="170" width="220" height="44" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.3"/>
+      <text x="140" y="188" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">充值单（A）、主业务的划款记录</text>
+      <text x="140" y="203" font-size="8.8" fill="#5d6066" text-anchor="start" font-weight="400">B：按入账的结算扣款</text>
+    </g>
+    <g>
+      <rect x="560" y="170" width="180" height="44" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <text x="570" y="188" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">资金流水</text>
+    </g>
+    <path d="M352 192H435.25" stroke="#1c1d1f" stroke-width="1.1"/>
+    <path d="M504.75 192H558" stroke="#1c1d1f" stroke-width="1.1"/>
+    <rect x="435.25" y="181" width="69.5" height="22" rx="11" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.4"/>
+    <text x="470" y="195.5" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台请求号</text>
+    <text x="768" y="189" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">两边是否都有</text>
+    <text x="768" y="203" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">金额</text>
+  </g>
+  <g>
+    <rect x="24" y="240" width="96" height="44" rx="6" fill="#eeeeeb"/>
+    <text x="34" y="266" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">余额</text>
+    <g>
+      <rect x="130" y="240" width="220" height="44" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.3"/>
+      <text x="140" y="258" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">账本「在 vendor 的备付金」</text>
+      <text x="140" y="273" font-size="8.8" fill="#5d6066" text-anchor="start" font-weight="400">日终余额</text>
+    </g>
+    <g>
+      <rect x="560" y="240" width="180" height="44" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+      <text x="570" y="258" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">报表里的备付金</text>
+      <text x="570" y="273" font-size="8.8" fill="#5d6066" text-anchor="start" font-weight="400">日终余额</text>
+    </g>
+    <path d="M352 262H420.81" stroke="#1c1d1f" stroke-width="1.1"/>
+    <path d="M519.19 262H558" stroke="#1c1d1f" stroke-width="1.1"/>
+    <rect x="420.81" y="251" width="98.38000000000001" height="22" rx="11" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.4"/>
+    <text x="470" y="265.5" font-size="9.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">vendor + 会计日</text>
+    <text x="768" y="259" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">差额能否被在途</text>
+    <text x="768" y="273" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">和差错单解释</text>
+  </g>
+  <path d="M752 96V302" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="3 3"/>
+  <rect x="24" y="316" width="952" height="34" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="36" y="337" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">对不上的，按类型生成差错单：平台有 V 没有 / V 有平台没有 / 金额不同 / 状态不同 / 余额差额</text>
+  <path d="M150 351V415" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r-ak)"/>
+  <g>
+    <rect x="92" y="418" width="116" height="40" rx="20" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="150" y="436" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">待处理</text>
+    <text x="150" y="450" text-anchor="middle" font-size="8.5" fill="#5d6066">PENDING</text>
+  </g>
+  <g>
+    <rect x="362" y="418" width="116" height="40" rx="20" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="420" y="436" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">处理中</text>
+    <text x="420" y="450" text-anchor="middle" font-size="8.5" fill="#5d6066">PROCESSING</text>
+  </g>
+  <g>
+    <rect x="662" y="384" width="116" height="40" rx="20" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="720" y="402" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">已调账</text>
+    <text x="720" y="416" text-anchor="middle" font-size="8.5" fill="#5d6066">ADJUSTED</text>
+  </g>
+  <g>
+    <rect x="662" y="464" width="116" height="40" rx="20" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="720" y="482" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">已核销</text>
+    <text x="720" y="496" text-anchor="middle" font-size="8.5" fill="#5d6066">WRITTEN_OFF</text>
+  </g>
+  <path d="M210 438H359" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r-ak)"/>
+  <text x="285" y="430" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">自动处理不了，财务认领</text>
+  <path d="M480 432L659 408" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r-ak)"/>
+  <text x="560" y="404" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">平台或 V 调账</text>
+  <path d="M480 444L659 480" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r-ak)"/>
+  <text x="545" y="490" font-size="9" fill="#1c1d1f" text-anchor="middle" font-weight="400">查不清或低于容差，审批核销</text>
+  <path d="M190 417V364H720V381" fill="none" stroke="#2b7bd6" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#r-ai)"/>
+  <text x="200" y="378" font-size="9" fill="#2b7bd6" text-anchor="start" font-weight="400">自动处理：漏的事件补拉回来、第二天对上的时间差、金额以 V 为准更正</text>
+  <text x="788" y="408" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">调账记分录（ADJUST）</text>
+  <text x="788" y="488" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">差额记损益</text>
+  <rect x="24" y="524" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="543" font-size="10.5" fill="#1c1d1f">对账不是比总数，而是逐笔按编号匹配；能自动解释的自动关，剩下的才交给人</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="575">图例：</text>
+    <rect x="60" y="564" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.3"/>
+    <text x="92" y="575">平台的记录</text>
+    <rect x="160" y="564" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="192" y="575">vendor 的报表</text>
+    <rect x="272" y="564" width="30" height="15" rx="7.5" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.4"/>
+    <text x="308" y="575">匹配用的编号</text>
+    <rect x="390" y="563" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#b9b6ad" stroke-width="1.3"/>
+    <text x="432" y="575">差错单状态</text>
+    <rect x="500" y="563" width="36" height="17" rx="8.5" fill="#ffffff" stroke="#1c1d1f" stroke-width="2.4"/>
+    <text x="542" y="575">终态</text>
+    <path d="M580 572H608" stroke="#2b7bd6" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#r-ai)"/>
+    <text x="614" y="575">系统自动处理</text>
+    <path d="M690 572H718" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#r-ak)"/>
+    <text x="724" y="575">人工处理</text>
+  </g>
+</svg>

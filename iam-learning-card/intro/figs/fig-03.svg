@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 322" role="img" aria-label="三方模型把发卡、网络、收单合成一家，交换费随之消失" font-size="11" width="760" height="322" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="760" height="322" fill="#ffffff"/>
+  <defs>
+    <marker id="tp-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#b9b6ad"/>
+    </marker>
+    <marker id="tp-money" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#e96a35"/>
+    </marker>
+    <linearGradient id="tp-g-n" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9b6ad" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#b9b6ad" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="tp-g-m" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e96a35" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
+    </linearGradient>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">三方模型把发卡、网络、收单合成一家，交换费随之消失</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">Bob 刷的 VISA 卡走左边的四方模型；橙线是交换费</text>
+  <g>
+    <rect x="16" y="88" width="356" height="199" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+    <rect x="388" y="88" width="356" height="199" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
+  </g>
+  <text x="24" y="78" font-size="11.5" font-weight="700" fill="#1c1d1f">四方模型（VISA / 万事达 / 银联）</text>
+  <text x="396" y="78" font-size="11.5" font-weight="700" fill="#1c1d1f">三方模型（美国运通 / Discover）</text>
+  <g fill="none" stroke="#b9b6ad" stroke-width="1.25">
+    <path d="M142 122H245" marker-end="url(#tp-arrow)"/>
+    <path d="M84 147V193" fill="none" stroke="#b9b6ad" stroke-width="1.25" marker-start="url(#tp-arrow)" marker-end="url(#tp-arrow)"/>
+    <path d="M304 147V193" fill="none" stroke="#b9b6ad" stroke-width="1.25" marker-start="url(#tp-arrow)" marker-end="url(#tp-arrow)"/>
+    <path d="M130 218H148M240 218H258"/>
+  </g>
+  <path d="M304 241V252H84V243" fill="none" stroke="#e96a35" stroke-width="2" stroke-linejoin="round" marker-end="url(#tp-money)"/>
+  <g>
+    <g>
+      <rect x="30" y="103" width="112" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="28" y="101" width="112" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="84" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">持卡人</text>
+  </g>
+  <g>
+    <g>
+      <rect x="250" y="103" width="112" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="248" y="101" width="112" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="304" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">商户</text>
+  </g>
+  <g>
+    <g>
+      <rect x="40" y="199" width="92" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="38" y="197" width="92" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="84" y="222" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">发卡行</text>
+  </g>
+  <g>
+    <g>
+      <rect x="150" y="199" width="92" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="148" y="197" width="92" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="194" y="222" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">卡组织</text>
+  </g>
+  <g>
+    <g>
+      <rect x="260" y="199" width="92" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="258" y="197" width="92" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="304" y="222" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">收单行</text>
+  </g>
+  <text x="194" y="115" text-anchor="middle" font-size="10" fill="#5d6066">刷卡</text>
+  <text x="94" y="174" font-size="10" fill="#5d6066">发卡 / 账单</text>
+  <text x="294" y="174" text-anchor="end" font-size="10" fill="#5d6066">签约 / 结算</text>
+  <g>
+    <rect x="82" y="259" width="224" height="20" rx="10" fill="url(#tp-g-m)" stroke="#e96a35" stroke-width="1.25"/>
+    <text x="194" y="273" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">交换费：收单行付给发卡行（本例 1.80 美元）</text>
+  </g>
+  <g fill="none" stroke="#b9b6ad" stroke-width="1.25">
+    <path d="M514 122H617" marker-end="url(#tp-arrow)"/>
+    <path d="M456 147V188" fill="none" stroke="#b9b6ad" stroke-width="1.25" marker-start="url(#tp-arrow)" marker-end="url(#tp-arrow)"/>
+    <path d="M676 147V188" fill="none" stroke="#b9b6ad" stroke-width="1.25" marker-start="url(#tp-arrow)" marker-end="url(#tp-arrow)"/>
+  </g>
+  <g>
+    <g>
+      <rect x="402" y="103" width="112" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="400" y="101" width="112" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="456" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">持卡人</text>
+  </g>
+  <g>
+    <g>
+      <rect x="622" y="103" width="112" height="42" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="620" y="101" width="112" height="42" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    </g>
+    <text x="676" y="126" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">商户</text>
+  </g>
+  <g>
+    <g>
+      <rect x="418" y="194" width="300" height="52" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
+      <rect x="416" y="192" width="300" height="52" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="2"/>
+    </g>
+    <text x="566" y="216" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1c1d1f">美国运通</text>
+    <text x="566" y="232" text-anchor="middle" font-size="10" fill="#5d6066">发卡 · 网络 · 收单，一家包办</text>
+  </g>
+  <text x="566" y="115" text-anchor="middle" font-size="10" fill="#5d6066">刷卡</text>
+  <text x="466" y="174" font-size="10" fill="#5d6066">发卡 / 账单</text>
+  <text x="666" y="174" text-anchor="end" font-size="10" fill="#5d6066">签约 / 结算</text>
+  <g>
+    <rect x="474" y="259" width="184" height="20" rx="10" fill="url(#tp-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
+    <text x="566" y="273" text-anchor="middle" font-size="10" font-weight="700" fill="#1c1d1f">没有交换费，商户费率由它一家定</text>
+  </g>
+  <text x="24" y="310" font-size="10.5" fill="#5d6066">U 卡全部跑在四方模型上：项目方借成员银行（BIN Sponsor）接入；三方模型没有这个入口</text>
+</svg>

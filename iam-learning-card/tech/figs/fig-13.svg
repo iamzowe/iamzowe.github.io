@@ -1,0 +1,167 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 782" role="img" aria-label="实时授权（仅 B）：平台在时限内冻结用户的 U 并应答，超时由 V 代答" font-size="11" width="1000" height="782" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="782" fill="#ffffff"/>
+  <defs>
+    <marker id="j12-ai" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#2b7bd6" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="j12-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="j12-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">实时授权（仅 B）：平台在时限内冻结用户的 U 并应答，超时由 V 代答</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 授权了 USDT、USDC，USDT 优先，在咖啡店刷 100 美元；资金模式 B；圆圈编号 = 业务顺序，粗框 = 平台记下的状态</text>
+  <g>
+    <rect x="30" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="100" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">商户 / 卡组织</text>
+    <text x="100" y="102" text-anchor="middle" font-size="9" fill="#5d6066">咖啡店、VISA</text>
+    <path d="M100 110V586" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="230" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="300" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">卡 vendor V</text>
+    <text x="300" y="102" text-anchor="middle" font-size="9" fill="#5d6066">系统边界外</text>
+    <path d="M300 110V586" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="420" y="70" width="140" height="40" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+    <text x="490" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">平台 · 接入层</text>
+    <text x="490" y="102" text-anchor="middle" font-size="9" fill="#5d6066">授权接口、收件箱</text>
+    <path d="M490 110V586" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="610" y="70" width="140" height="40" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+    <text x="680" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">平台 · 用卡域</text>
+    <text x="680" y="102" text-anchor="middle" font-size="9" fill="#5d6066">authorize()</text>
+    <path d="M680 110V586" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <rect x="810" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="none" stroke-width="1.1"/>
+    <text x="880" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">主业务</text>
+    <text x="880" y="102" text-anchor="middle" font-size="9" fill="#5d6066">用户资产、行情</text>
+    <path d="M880 110V586" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
+  </g>
+  <g>
+    <path d="M24 126H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="117" width="126" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="130" font-size="10" font-weight="700" fill="#1c1d1f">授权：同步问答，有时限</text>
+  </g>
+  <g>
+    <path d="M104 156H296" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#j12-ak)"/>
+    <circle cx="165.7" cy="147" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="165.7" y="150.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">1</text>
+    <text x="176.7" y="151" font-size="9.5" fill="#1c1d1f">刷卡 100 美元</text>
+  </g>
+  <g>
+    <path d="M304 186H486" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#j12-ak)"/>
+    <circle cx="336" cy="177" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="336" y="180.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">2</text>
+    <text x="347" y="181" font-size="9.5" fill="#1c1d1f">校验卡片，再问平台批不批</text>
+  </g>
+  <g>
+    <path d="M494 186H676" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#j12-ak)"/>
+    <text x="547" y="181" font-size="9.5" fill="#1c1d1f">验签后转给用卡域</text>
+  </g>
+  <g>
+    <rect x="692" y="203" width="263.52" height="22" rx="6" fill="#eeeeeb"/>
+    <circle cx="705" cy="214" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="705" y="217.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">3</text>
+    <text x="718" y="217.5" font-size="9" fill="#1c1d1f">按（vendor，授权 ID）查授权冻结，已有就返回原结果</text>
+  </g>
+  <g>
+    <rect x="692" y="231" width="252" height="22" rx="6" fill="#eeeeeb"/>
+    <circle cx="705" cy="242" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="705" y="245.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">4</text>
+    <text x="718" y="245.5" font-size="9" fill="#1c1d1f">查卡状态、资产授权、风控快速规则（只用本地数据）</text>
+  </g>
+  <g>
+    <rect x="692" y="259" width="293.03999999999996" height="22" rx="6" fill="#eeeeeb"/>
+    <circle cx="705" cy="270" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="705" y="273.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">5</text>
+    <text x="718" y="273.5" font-size="9" fill="#1c1d1f">按行情缓存算：100 美元 ≈ 101 USDT（含 1% 缓冲，示意）</text>
+  </g>
+  <g>
+    <path d="M684 304H876" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#j12-am)"/>
+    <circle cx="710.17" cy="295" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="710.17" y="298.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">6</text>
+    <text x="721.17" y="299" font-size="9.5" fill="#1c1d1f">按资产授权顺序冻结：先 USDT</text>
+  </g>
+  <g>
+    <rect x="615.09" y="319" width="129.82000000000002" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="680" y="333.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">card_auth_hold：HELD</text>
+  </g>
+  <g>
+    <path d="M676 362H304" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#j12-ak)"/>
+    <circle cx="421.5" cy="353" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="421.5" y="356.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">7</text>
+    <text x="432.5" y="357" font-size="9.5" fill="#1c1d1f">批准（在平台内部时限内应答）</text>
+  </g>
+  <g>
+    <path d="M296 392H104" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#j12-ak)"/>
+    <circle cx="188.5" cy="383" r="7" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="188.5" y="386.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">8</text>
+    <text x="199.5" y="387" font-size="9.5" fill="#1c1d1f">批准</text>
+  </g>
+  <path d="M264 186H258V380H264" fill="none" stroke="#e96a35" stroke-width="1.4"/>
+  <text x="250" y="252" font-size="9.5" fill="#e96a35" text-anchor="end" font-weight="700">时限</text>
+  <text x="250" y="268" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">V 规定应答时间；</text>
+  <text x="250" y="282" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">平台内部时限更短，</text>
+  <text x="250" y="296" font-size="9" fill="#5d6066" text-anchor="end" font-weight="400">做成配置</text>
+  <g>
+    <path d="M24 430H976" stroke="#b9b6ad" stroke-width="0.8" stroke-dasharray="6 4"/>
+    <rect x="24" y="421" width="182.8" height="18" rx="4" fill="#eeeeeb"/>
+    <text x="32" y="434" font-size="10" font-weight="700" fill="#1c1d1f">入账或撤销：异步，经收件箱（3.2）</text>
+  </g>
+  <g>
+    <path d="M304 462H486" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#j12-ai)"/>
+    <circle cx="336.95" cy="453" r="7" fill="#ffffff" stroke="#2b7bd6" stroke-width="1.2"/>
+    <text x="336.95" y="456.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">9</text>
+    <text x="347.95" y="457" font-size="9.5" fill="#1c1d1f">入账事件：入账 100 美元</text>
+  </g>
+  <g>
+    <path d="M494 462H676" fill="none" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#j12-ai)"/>
+    <text x="547" y="457" font-size="9.5" fill="#1c1d1f">去重后转给用卡域</text>
+  </g>
+  <g>
+    <path d="M684 496H876" fill="none" stroke="#e96a35" stroke-width="1.3" marker-end="url(#j12-am)"/>
+    <circle cx="711.5" cy="487" r="7" fill="#ffffff" stroke="#e96a35" stroke-width="1.2"/>
+    <text x="711.5" y="490.2" text-anchor="middle" font-size="9" font-weight="700" fill="#1c1d1f">10</text>
+    <text x="722.5" y="491" font-size="9.5" fill="#1c1d1f">按入账金额扣冻结，多冻的解冻</text>
+  </g>
+  <g>
+    <rect x="579.18" y="513" width="201.64000000000001" height="22" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="680" y="527.5" text-anchor="middle" font-size="9.5" font-weight="700" fill="#1c1d1f">card_auth_hold：HELD → CAPTURED</text>
+  </g>
+  <rect x="320" y="540" width="310" height="38" rx="6" fill="#eeeeeb"/>
+  <text x="330" y="556" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">入账金额大于冻结（如加了小费）：差额从用户可用资产补扣，</text>
+  <text x="330" y="571" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">扣不够记用户欠款（8.4）；撤销或授权过期：全部解冻，RELEASED</text>
+  <rect x="24" y="600" width="952" height="98" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+  <text x="36" y="618" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="700">异常分支</text>
+  <text x="36" y="636" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">资产不够、卡不可用、风控不放行：⑦ 应答拒绝，不冻结。</text>
+  <text x="36" y="652" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">超过平台内部时限还没算完：主动应答拒绝，回滚已做的冻结。</text>
+  <text x="36" y="668" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">网络超时，V 没等到应答：V 代答（Stand-in），可能批准。之后的事件带 stand_in 标记，平台按入账金额补扣，扣不够记用户欠款（8.4）。</text>
+  <text x="36" y="684" font-size="9" fill="#1c1d1f" text-anchor="start" font-weight="400">同一个授权 ID 重复来问：③ 直接返回第一次的结果，不重复冻结。</text>
+  <rect x="24" y="712" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="731" font-size="10.5" fill="#1c1d1f">授权时只冻结、入账时才扣；平台在时限内只回答「批」或「不批」，事后靠 vendor 的事件对齐金额</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="763">图例：</text>
+    <path d="M60 760H88" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#j12-ak)"/>
+    <text x="94" y="763">同步调用</text>
+    <path d="M150 760H178" stroke="#2b7bd6" stroke-width="1.4" stroke-dasharray="4 3" marker-end="url(#j12-ai)"/>
+    <text x="184" y="763">异步事件</text>
+    <path d="M240 760H268" stroke="#e96a35" stroke-width="1.3" marker-end="url(#j12-am)"/>
+    <text x="274" y="763">动钱的调用</text>
+    <path d="M344 753H338V767H344" fill="none" stroke="#e96a35" stroke-width="1.4"/>
+    <text x="350" y="763">时限</text>
+    <rect x="386" y="752" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+    <text x="418" y="763">平台记下的状态</text>
+    <rect x="506" y="752" width="26" height="15" rx="3" fill="#eeeeeb"/>
+    <text x="538" y="763">平台内部处理</text>
+    <rect x="616" y="752" width="26" height="15" rx="3" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="648" y="763">异常分支</text>
+    <rect x="704" y="752" width="26" height="15" rx="3" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
+    <text x="736" y="763">系统边界外</text>
+  </g>
+</svg>

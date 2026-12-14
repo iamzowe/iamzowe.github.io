@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 624" role="img" aria-label="薅羊毛的信号在奖励单的哪一环被拦" font-size="11" width="1000" height="624" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="1000" height="624" fill="#ffffff"/>
+  <defs>
+    <marker id="a9-ak" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="a9-am" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="9" markerHeight="9" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">宁可晚发，不可错发：观察期和首刷门槛挡住大部分薅羊毛</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">上排是一张奖励单从首刷到发放的顺序，每一行是一种薅羊毛的信号，圆点标在它被拦下的那一环；门槛和天数为示意</text>
+  <rect x="192" y="72" width="134" height="470" rx="8" fill="#eeeeeb" fill-opacity="0.85"/>
+  <rect x="496" y="72" width="134" height="470" rx="8" fill="#eeeeeb" fill-opacity="0.85"/>
+  <g>
+    <rect x="196" y="78" width="126" height="46" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="259" y="97" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">首刷门槛</text>
+    <text x="259" y="113" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">单笔满 10 美元才发奖励</text>
+  </g>
+  <g>
+    <rect x="348" y="78" width="126" height="46" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="411" y="97" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">建单</text>
+    <text x="411" y="113" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">风控查第一次</text>
+  </g>
+  <g>
+    <rect x="500" y="78" width="126" height="46" rx="6" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="563" y="97" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">观察期</text>
+    <text x="563" y="113" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">14 天，退款就取消</text>
+  </g>
+  <g>
+    <rect x="652" y="78" width="126" height="46" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="715" y="97" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发放前</text>
+    <text x="715" y="113" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">风控再查一次</text>
+  </g>
+  <g>
+    <rect x="804" y="78" width="126" height="46" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <text x="867" y="97" font-size="10.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发放进卡之后</text>
+    <text x="867" y="113" font-size="9" fill="#5d6066" text-anchor="middle" font-weight="400">退款就冲回</text>
+  </g>
+  <path d="M323 101H346" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a9-ak)"/>
+  <path d="M475 101H498" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a9-ak)"/>
+  <path d="M627 101H650" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a9-ak)"/>
+  <path d="M779 101H802" stroke="#e96a35" stroke-width="1.8" marker-end="url(#a9-am)"/>
+  <text x="791" y="72" font-size="9" fill="#e96a35" text-anchor="middle" font-weight="700">发钱</text>
+  <text x="24" y="97" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">奖励单的</text>
+  <text x="24" y="112" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">每一环</text>
+  <g>
+    <path d="M24 206H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="172" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">只开不刷</text>
+    <text x="24" y="187" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">某个入口开卡猛涨，首刷率极低</text>
+    <g>
+      <circle cx="208" cy="169" r="5.5" fill="#1c1d1f"/>
+      <text x="220" y="172" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">这个入口改成首刷后发；</text>
+      <text x="220" y="187" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">超过成本护栏的停</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 262H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="228" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">只刷一笔最低额</text>
+    <text x="24" y="243" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">首刷 1 美元，之后再不刷</text>
+    <g>
+      <circle cx="208" cy="225" r="5.5" fill="#1c1d1f"/>
+      <text x="220" y="228" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">不满门槛不发首刷奖励，</text>
+      <text x="220" y="243" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">不建单</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 318H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="284" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">类现金消费</text>
+    <text x="24" y="299" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">买礼品卡、充值卡，转手变现</text>
+    <g>
+      <circle cx="208" cy="281" r="5.5" fill="#1c1d1f"/>
+      <text x="220" y="284" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">这些商户类别</text>
+      <text x="220" y="299" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">不发首刷奖励和返现</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 374H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="340" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">同设备、同 IP 多账号</text>
+    <text x="24" y="355" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">一台手机开十几张卡</text>
+    <g>
+      <circle cx="360" cy="337" r="5.5" fill="#1c1d1f"/>
+      <text x="372" y="340" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">暂缓，转人工；</text>
+      <text x="372" y="355" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">确认后拉黑</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 430H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="396" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">活动开始后集中涌入</text>
+    <text x="24" y="411" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">上线一小时，开卡量翻十倍</text>
+    <g>
+      <circle cx="360" cy="393" r="5.5" fill="#1c1d1f"/>
+      <text x="372" y="396" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">规则总额上限；</text>
+      <text x="372" y="411" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">超了不建单，异常的暂缓</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 486H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="452" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">消费后退款</text>
+    <text x="24" y="467" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">拿到返现资格，再退款</text>
+    <g>
+      <circle cx="512" cy="449" r="5.5" fill="#1c1d1f"/>
+      <text x="524" y="452" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">观察期内退款：</text>
+      <text x="524" y="467" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">奖励直接取消</text>
+    </g>
+    <g>
+      <circle cx="816" cy="449" r="5.5" fill="#1c1d1f"/>
+      <text x="828" y="452" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">已到账才退款：冲回</text>
+      <text x="828" y="467" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">【技术篇 6.3 奖励单和发放】</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 542H976" stroke="#b9b6ad" stroke-width="0.5" stroke-dasharray="2 3"/>
+    <text x="24" y="508" font-size="10" fill="#1c1d1f" text-anchor="start" font-weight="700">某个 KOL 带来的人异常</text>
+    <text x="24" y="523" font-size="9" fill="#5d6066" text-anchor="start" font-weight="400">首刷率高，30 天留存极低</text>
+    <g>
+      <circle cx="664" cy="505" r="5.5" fill="#1c1d1f"/>
+      <text x="676" y="508" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">暂停这个 KOL 的奖励，</text>
+      <text x="676" y="523" font-size="9.5" fill="#1c1d1f" text-anchor="start" font-weight="400">复核后再结算</text>
+    </g>
+  </g>
+  <rect x="24" y="558" width="952" height="30" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+  <text x="36" y="577" font-size="10.5" fill="#1c1d1f">大部分薅羊毛在钱发出去之前就被拦下：门槛挂在首刷上，奖励先挂一个观察期；发出去以后只能冲回，扣不回的变成欠款</text>
+  <g font-size="9.5" fill="#5d6066">
+    <text x="24" y="607">图例：</text>
+    <rect x="60" y="595" width="26" height="17" rx="4" fill="#eeeeeb" fill-opacity="0.85" stroke="#1c1d1f" stroke-width="1.2"/>
+    <text x="94" y="607">浅底深色边框 = 两道主要关口</text>
+    <circle cx="246" cy="604" r="5.5" fill="#1c1d1f"/>
+    <text x="258" y="607">在这一环被拦下</text>
+    <path d="M360 604H388" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a9-ak)"/>
+    <text x="396" y="607">奖励单往下走</text>
+    <path d="M488 604H516" stroke="#e96a35" stroke-width="1.8" marker-end="url(#a9-am)"/>
+    <text x="524" y="607">钱发出去</text>
+  </g>
+</svg>

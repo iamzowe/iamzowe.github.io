@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>刷 U 的生意：U 卡平台怎么运营</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#f3f2ef;--text:#1f1f1d;--muted:#6b6a66;--line:#e2e0db;--accent:#c4552b;--link:#2b5fb4;--th:#ecebe7;--zebra:#f7f6f3}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b1a;--panel:#232321;--text:#e9e8e4;--muted:#a3a19b;--line:#3a3936;--accent:#e07a4f;--link:#8fb4f0;--th:#2c2b29;--zebra:#212120}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.layout{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
+nav.toc{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-right:1px solid var(--line);padding:20px 14px 40px}
+nav.toc .toc-title{font-weight:700;font-size:14px;color:var(--muted);margin:0 8px 10px;letter-spacing:.05em}
+nav.toc a{display:block;color:var(--text);text-decoration:none;border-radius:6px;padding:4px 8px;font-size:14px;line-height:1.45}
+nav.toc a:hover{background:var(--line)}
+nav.toc a.toc-l2{font-weight:600;margin-top:8px}
+nav.toc a.toc-l3{padding-left:22px;color:var(--muted);font-size:13.5px}
+nav.toc a.active{background:var(--accent);color:#fff}
+nav.toc a.toc-home{color:var(--link);font-size:13.5px;margin:0 0 14px}
+main{padding:32px 48px 80px;min-width:0}
+h1{font-size:30px;line-height:1.3;margin:0 0 6px}
+h2{font-size:24px;margin:56px 0 14px;padding-top:12px;border-top:2px solid var(--line)}
+h3{font-size:19px;margin:36px 0 10px}
+h4{font-size:16.5px;margin:26px 0 8px}
+p{margin:10px 0}
+a{color:var(--link)}
+strong{font-weight:650}
+blockquote{margin:14px 0;padding:8px 16px;border-left:3px solid var(--line);color:var(--muted);background:var(--panel);border-radius:0 6px 6px 0}
+ul,ol{padding-left:1.6em}
+li{margin:4px 0}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:650}
+tbody tr:nth-child(even){background:var(--zebra)}
+figure{margin:22px 0;padding:0}
+figure img{display:block;width:100%;max-width:1100px;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px}
+details.figtext{max-width:1100px;margin:8px auto 0;font-size:14px;color:var(--muted)}
+details.figtext summary{cursor:pointer;user-select:none}
+details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8px;padding:6px 14px 10px}
+.toc-toggle{display:none}
+@media (max-width:900px){
+ .layout{display:block}
+ nav.toc{position:static;height:auto;max-height:none;border-right:0;border-bottom:1px solid var(--line);display:none}
+ nav.toc.open{display:block}
+ .toc-toggle{display:block;position:sticky;top:0;z-index:5;width:100%;padding:12px 16px;border:0;border-bottom:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-weight:600;text-align:left}
+ main{padding:20px 16px 60px}
+}
+.fig-placeholder{border:1.5px dashed var(--accent);border-radius:8px;padding:10px 14px;background:var(--panel);font-size:14.5px}
+blockquote.note{border-left-color:var(--link);color:var(--text);font-size:14.5px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;overflow-x:auto;font-size:13px;line-height:1.6}
+pre code{background:none;padding:0}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+code{background:var(--panel);padding:1px 5px;border-radius:4px}
+</style>
+</head>
+<body>
+<button class="toc-toggle" onclick="document.querySelector('nav.toc').classList.toggle('open')">目录</button>
+<div class="layout">
+<nav class="toc"><a class="toc-home" href="../index.html">← 系列首页</a><div class="toc-title">目录</div>
+<a class="toc-l2" href="#s1">开始之前</a>
+<a class="toc-l3" href="#s2">视角</a>
+<a class="toc-l3" href="#s3">全景</a>
+<a class="toc-l2" href="#s4">第一部分 先算账：钱从哪来，怎么回本</a>
+<a class="toc-l3" href="#s5">1.1 产业链和参与者</a>
+<a class="toc-l3" href="#s6">1.2 钱怎么分</a>
+<a class="toc-l3" href="#s7">1.3 单卡经济账</a>
+<a class="toc-l3" href="#s8">1.4 回本周期和获客上限</a>
+<a class="toc-l3" href="#s9">1.5 三个核心指标</a>
+<a class="toc-l2" href="#s10">第二部分 上线前要定的事</a>
+<a class="toc-l3" href="#s11">2.1 产品定位和定价</a>
+<a class="toc-l3" href="#s12">2.2 选区域</a>
+<a class="toc-l3" href="#s13">2.3 选 vendor 和卡组织</a>
+<a class="toc-l3" href="#s14">2.4 合规</a>
+<a class="toc-l3" href="#s15">2.5 资金成本</a>
+<a class="toc-l3" href="#s16">2.6 上线流程</a>
+<a class="toc-l2" href="#s17">第三部分 拉新：做大开卡数</a>
+<a class="toc-l3" href="#s18">3.1 目标和指标</a>
+<a class="toc-l3" href="#s19">3.2 上线预热</a>
+<a class="toc-l3" href="#s21">3.3 站内</a>
+<a class="toc-l3" href="#s23">3.4 站外公域</a>
+<a class="toc-l3" href="#s25">3.5 私域</a>
+<a class="toc-l3" href="#s26">3.6 节点冲量</a>
+<a class="toc-l3" href="#s27">3.7 申请和开卡体验</a>
+<a class="toc-l2" href="#s28">第四部分 拉消费：让卡持续刷</a>
+<a class="toc-l3" href="#s29">4.1 目标和指标</a>
+<a class="toc-l3" href="#s30">4.2 新卡激活和首刷</a>
+<a class="toc-l3" href="#s33">4.3 留存、召回和销卡</a>
+<a class="toc-l3" href="#s34">4.4 消费场景</a>
+<a class="toc-l3" href="#s35">4.5 权益体系</a>
+<a class="toc-l3" href="#s37">4.6 交易体验</a>
+<a class="toc-l2" href="#s38">第五部分 成本和风险</a>
+<a class="toc-l3" href="#s39">5.1 营销费用</a>
+<a class="toc-l3" href="#s40">5.2 防薅羊毛</a>
+<a class="toc-l3" href="#s41">5.3 坏账</a>
+<a class="toc-l3" href="#s42">5.4 vendor 费用</a>
+<a class="toc-l2" href="#s43">第六部分 用户和 vendor</a>
+<a class="toc-l3" href="#s44">6.1 客服</a>
+<a class="toc-l3" href="#s45">6.2 争议</a>
+<a class="toc-l3" href="#s46">6.3 合规问询</a>
+<a class="toc-l3" href="#s47">6.4 停服和换卡</a>
+<a class="toc-l3" href="#s48">6.5 vendor 日常协作</a>
+<a class="toc-l2" href="#s49">第七部分 统筹和复盘</a>
+<a class="toc-l3" href="#s50">7.1 统一管的四件事</a>
+<a class="toc-l3" href="#s51">7.2 看板</a>
+<a class="toc-l3" href="#s52">7.3 异常排查</a>
+<a class="toc-l3" href="#s53">7.4 月报</a>
+<a class="toc-l2" href="#s54">结语</a>
+<a class="toc-l2" href="#s55">系列文章</a>
+<a class="toc-l2" href="#s56">附录</a>
+<a class="toc-l3" href="#s57">附录一 指标口径</a>
+<a class="toc-l3" href="#s58">附录二 术语</a>
+</nav>
+<main>
+<h1>刷 U 的生意：U 卡平台怎么运营</h1>
+
+<h2 id="s1">开始之前</h2>
+
+<h3 id="s2">视角</h3>
+<p>本文是《从刷卡到刷 U》《刷 U 的背后》之后的第三篇，前两篇下文分别称「入门篇」「技术篇」。前两篇讲 U 卡是什么、平台怎么搭，这一篇讲平台从立项到上线以后怎么把它经营好。</p>
+<ul><li>站在项目方（下文称「平台」）运营的位置写。平台是交易所、钱包这类已经有大量用户的 App，卡本身的业务交给卡 vendor。</li><li>卡和主业务互相带量：卡把主业务的存量用户转成 vendor 的持卡人，也把冲着卡来的新用户带进主业务。</li><li>本文以预充值卡为例：用户先把 U 充进卡里，卡上是美元余额，再拿卡去刷。</li></ul>
+<h3 id="s3">全景</h3>
+<p>全文按时间走：</p>
+<ul><li><strong>先算账</strong>（第一部分）：这门生意的钱从哪来、一张卡怎么回本、运营盯哪三个核心指标。</li><li><strong>上线前</strong>（第二部分）：卡做给谁、在哪个区域发、跟哪家 vendor 合作、合规和资金怎么准备。</li><li><strong>上线后打两场仗</strong>：<ul><li>拉新（第三部分）：把开卡数做上去，分引流、开卡转化两个阶段；</li><li>拉消费（第四部分）：把开出来的卡变成持续刷的卡，分首刷转化、持续消费、沉睡召回三个阶段。</li></ul></li><li><strong>贯穿全程</strong>（第五到第七部分）：成本和风险、用户和 vendor、统筹和复盘。</li></ul>
+<figure><img src="figs/fig-01.svg" alt="上线前定好卡做给谁、在哪发、跟谁合作；上线后分两场仗：拉新把开卡数做上去，拉消费把卡变成持续刷的卡" width="1000" height="683" loading="lazy"><figcaption>图 01：上线前定好卡做给谁、在哪发、跟谁合作；上线后分两场仗：拉新把开卡数做上去，拉消费把卡变成持续刷的卡</figcaption></figure>
+<h2 id="s4">第一部分 先算账：钱从哪来，怎么回本</h2>
+<p>这门生意的钱从哪来、平台拿哪几份、一张卡多久回本，是后面所有决定的依据。</p>
+<h3 id="s5">1.1 产业链和参与者</h3>
+<p>U 卡跑在卡组织的四方模型上（入门篇第一部分）。平台不发卡，卡的业务交给 vendor。一张卡背后有这些参与者：</p>
+<div class="table-wrap"><table><thead><tr><th>参与者</th><th>做什么</th><th>从一张卡上拿到什么</th></tr></thead><tbody><tr><td>用户</td><td>把 U 充进卡里，拿卡去刷</td><td>能直接花 U；付开卡费、兑换差价</td></tr><tr><td>平台（项目方）</td><td>有用户：负责拉新、拉消费、客服；把用户的 U 换成美元充进卡</td><td>兑换差价、消费分成、开卡费，还有带进主业务的用户</td></tr><tr><td>卡 vendor</td><td>做卡产品：对接发卡行和卡组织，处理开卡、KYC、授权、清算</td><td>交换费里的一份；向平台收的开卡和 KYC 费</td></tr><tr><td>发卡行（BIN 方）</td><td>持牌发卡，卡号段挂在它名下，承担监管责任</td><td>交换费里的一份</td></tr><tr><td>卡组织</td><td>Visa、Mastercard：提供网络和规则</td><td>网络费</td></tr><tr><td>收单方</td><td>签约商户，把交易送进卡组织</td><td>商户扣率扣掉交换费和网络费后的差额</td></tr><tr><td>商户</td><td>收款</td><td>付商户扣率</td></tr></tbody></table></div>
+<h3 id="s6">1.2 钱怎么分</h3>
+<p>Bob 在海外网站刷 100 美元，商户实际到手 97.50。2.50 的商户扣率这样分，和入门篇是同一笔数：收单方 0.57、卡组织 0.13，交换费 1.80 归发卡侧。发卡侧再按合同分给发卡行、vendor 和平台，平台分到的这一份就是消费分成。</p>
+<figure><img src="figs/fig-02.svg" alt="Bob 刷 100 美元，商户付的 2.50 里平台分到 0.5；充值时平台还收 0.5 兑换差价" width="1000" height="424" loading="lazy"><figcaption>图 02：Bob 刷 100 美元，商户付的 2.50 里平台分到 0.5；充值时平台还收 0.5 兑换差价</figcaption></figure>
+<p>平台的钱有四个来源：兑换差价、消费分成、开卡费，以及带进主业务的用户。开卡费通常抵不过 vendor 收的开卡和 KYC 费（1.3）；带动主业务不算进卡的账。平台的成本是给用户和 KOL 的奖励、返现、投放，以及 vendor 的开卡和 KYC 费。</p>
+<h3 id="s7">1.3 单卡经济账</h3>
+<p>一张卡开卡时是亏的，靠之后每个月的消费贡献赚回来，账也按这两段算。</p>
+<blockquote class="note"><p>这一节的数字只是示例，用来说明这本账怎么算。奖励、投放、vendor 费用、各项费率，都按自己的合同和实际数据代进去，回本周期就出来了。</p></blockquote>
+<figure><img src="figs/fig-03.svg" alt="开卡那一下是亏的，靠每月的消费贡献回本：Bob 第 4 个月回本" width="1000" height="446" loading="lazy"><figcaption>图 03：开卡那一下是亏的，靠每月的消费贡献回本：Bob 第 4 个月回本</figcaption></figure>
+<p><strong>一次性</strong>（Bob 开卡时，单位 USDT 等值）：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>金额</th><th>说明</th></tr></thead><tbody><tr><td>开卡费</td><td>+5</td><td>Bob 付</td></tr><tr><td>推荐奖励</td><td>−3</td><td>给带 Bob 来的 KOL，Bob 首刷后发</td></tr><tr><td>开卡奖励</td><td>−2</td><td>Bob 首刷后返给他</td></tr><tr><td>投放分摊</td><td>−2</td><td>媒体投放、渠道费，按全部首刷用户平均分摊；Bob 虽然是 KOL 带来的，也按平均数算</td></tr><tr><td>vendor 开卡成本</td><td>−4</td><td>vendor 按卡收的开卡费，加上 KYC 审核费；没通过、没激活的申请也要付 KYC 费，摊到首刷的卡上</td></tr><tr><td><strong>合计</strong></td><td><strong>−6</strong></td><td>获客净成本</td></tr></tbody></table></div>
+<p><strong>每个月</strong>（Bob 每月刷 300 美元）：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>费率</th><th>金额</th><th>说明</th></tr></thead><tbody><tr><td>兑换差价</td><td>0.5%</td><td>+1.5</td><td>充值 300 美元时收</td></tr><tr><td>消费分成</td><td>0.5%</td><td>+1.5</td><td>vendor 按月付</td></tr><tr><td>返现</td><td>0.5%</td><td>−1.5</td><td>常规返现率；技术篇例子里的 1% 是首月活动价</td></tr><tr><td><strong>合计</strong></td><td></td><td><strong>+1.5</strong></td><td>每月贡献</td></tr></tbody></table></div>
+<p>这两张表没算坏账：预充值卡的坏账很少，见 5.3。</p>
+<p>从这两张表能读出两条规则：</p>
+<ul><li><strong>开卡费抵不了获客</strong>：一次性那一段是负的，平台只能靠每月贡献把它赚回来。首刷后奖励就发出去了，之后不接着刷，这 6 就亏掉了。</li><li><strong>返现率有上限</strong>：每刷 1 美元，平台挣差价加分成 1%，扣掉常规返现 0.5%，净挣 0.5%。返现率超过 1%，刷得越多亏得越多。不收兑换差价时，上限只剩分成率，返现要给得更少。</li></ul>
+<h3 id="s8">1.4 回本周期和获客上限</h3>
+<p>回本周期 = 获客净成本 ÷ 每月贡献。Bob 是 6 ÷ 1.5 = 4 个月。</p>
+<p>回本周期本身不是目标，要和留存放在一起看：</p>
+<ul><li>卡平均能活跃 12 个月，一张卡一辈子贡献 18；扣掉获客净成本 6，净挣 12。</li><li>卡平均只活跃 3 个月，贡献 4.5，扣掉 6，每拉一个首刷用户亏 1.5。</li></ul>
+<p>所以获客能花多少钱，由留存决定：</p>
+<p>获客净成本的上限 = 每月贡献 × 平均活跃月数 × 安全系数</p>
+<p>安全系数留给不确定性，比如 0.6。按上面的数，假设平均活跃 8 个月，获客净成本最多花到 1.5 × 8 × 0.6 ≈ 7。</p>
+<p>上限说的是「一张卡一辈子能挣回多少，再打个折留出余量」，获客花的钱要低于它，否则留存稍差就亏。把 1.3 的数和它并排比：</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>金额</th><th>说明</th></tr></thead><tbody><tr><td>拉一个真刷卡的用户要花</td><td>11</td><td>奖励 5（推荐 3 + 开卡奖励 2）、投放 2、vendor 开卡和 KYC 4</td></tr><tr><td>向用户收的开卡费</td><td>−5</td><td>抵掉一部分</td></tr><tr><td>获客净成本</td><td>6</td><td>1.3 一次性那张表的合计</td></tr><tr><td>获客上限</td><td>7</td><td>一张卡一辈子的贡献（平均活跃 8 个月是 12），打六折</td></tr></tbody></table></div>
+<p>不收开卡费，获客净成本就是 11，比上限 7 高出 4：一辈子贡献 12，只剩 1 的余量，留存稍差就亏。这个缺口怎么补，是 2.1 定价要回答的问题。</p>
+<p>上限按区域分别算（3.1），站外拉新还可以放宽（2.2）。</p>
+<h3 id="s9">1.5 三个核心指标</h3>
+<p>卡没有按月的固定成本，每月贡献直接随消费额走，所以北极星是月消费总金额。往前拆，它由三个核心指标串成一条链：</p>
+<p>开卡数 →（激活、首充、首刷）→ 月消费卡数 × 每卡月消费 = 月消费总金额</p>
+<ul><li><strong>开卡数</strong>：拉新的指标（第三部分）。开卡数是基数，开不出卡，后面都无从谈起。</li><li><strong>月消费卡数</strong>：当月至少有一笔消费入账的卡，拉消费的指标（第四部分）。只开不刷的卡不算。</li><li><strong>月消费总金额</strong>：也是拉消费的指标。</li></ul>
+<figure><img src="figs/fig-04.svg" alt="月消费总金额往下拆：开卡数是基数，月消费卡数和每卡月消费相乘" width="1000" height="556" loading="lazy"><figcaption>图 04：月消费总金额往下拆：开卡数是基数，月消费卡数和每卡月消费相乘</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>指标</th><th>拆成</th><th>归哪部分</th></tr></thead><tbody><tr><td>开卡数</td><td>入口流量 × 进申请页的比例 × 提交率 × KYC 通过率 × 开卡成功率</td><td>第三部分</td></tr><tr><td>月消费卡数</td><td>本月新首刷的 + 上月消费留下的 + 召回的</td><td>第四部分</td></tr><tr><td>新首刷</td><td>开卡数 × 激活率 × 首刷率</td><td>第四部分</td></tr><tr><td>每卡月消费</td><td>消费笔数 × 笔均金额</td><td>第四部分</td></tr><tr><td>消费笔数</td><td>想刷的次数 × 授权成功率</td><td>第四部分（交易体验）</td></tr><tr><td>每月贡献率</td><td>兑换差价率 + 分成率 − 返现率</td><td>第一、五部分</td></tr></tbody></table></div>
+<p>每个指标的口径（分子、分母、按什么时间算）统一放在附录一，看板和报告都照它算，避免同一个指标各说各的。</p>
+<h2 id="s10">第二部分 上线前要定的事</h2>
+<p>开发之前要定的几件事，决定了第一部分那本账的大半：单卡成本取决于签哪家 vendor，每卡月消费和获客上限取决于做哪个区域。这些都由业务来定，技术只做可行性否决。</p>
+<h3 id="s11">2.1 产品定位和定价</h3>
+<p>定位回答「这张卡给谁、拿来干什么」，选区域、选 vendor、定价都从它出发。</p>
+<div class="table-wrap"><table><thead><tr><th>要定的</th><th>常见选项</th><th>影响什么</th></tr></thead><tbody><tr><td>给谁</td><td>主业务的存量用户；冲着卡来的新用户，比如跨境电商卖家、出海团队、自由职业者</td><td>选区域（2.2）、拉新渠道（3.3～3.5）</td></tr><tr><td>拿来干什么</td><td>线上订阅和广告投放；出行和线下消费；把 U 直接花掉，替代出金</td><td>卡形态、vendor 的受限商户类别</td></tr><tr><td>卡形态</td><td>虚拟卡、实体卡；支不支持 Apple Pay、Google Pay</td><td>选 vendor（2.3）、制卡成本（2.5）</td></tr><tr><td>档位</td><td>大众卡：费用低、返现低；高端卡：收年费、返现高、权益多</td><td>定价、权益体系（4.5）</td></tr><tr><td>和主业务的关系</td><td>主业务的出金通道；主业务会员权益的一部分</td><td>站内入口、会员打通（3.3）</td></tr></tbody></table></div>
+<p>定价的目的是控制获客成本和风险。1.4 留下 4 的缺口，要么向用户收回来，要么把奖励降下来。</p>
+<p>向用户收，关键是在哪个环节收：收得越早，钱花出去却收不回的风险越低，但每多一道付费门槛，开卡数就掉一截。</p>
+<div class="table-wrap"><table><thead><tr><th>什么时候收</th><th>风险：钱花出去了收不回</th><th>对开卡数</th></tr></thead><tbody><tr><td>申请时，KYC 之前</td><td>最低：不打算用卡的人在这一步就走了，不再白花 KYC 费；审核没过的要退</td><td>掉人最多</td></tr><tr><td>开卡成功时，以开卡费的名义</td><td>较低：vendor 的开卡费有人付了，被拒申请的 KYC 费还是白花</td><td>居中</td></tr><tr><td>激活时</td><td>较高：开了卡不激活的人，vendor 的开卡和 KYC 费都白花</td><td>掉人少</td></tr><tr><td>首刷后返，只在冲量时用</td><td>只开不刷的人挡得住；真刷卡的人拿回了钱，缺口又回来了，奖励要跟着降（4.2 的首刷活动）</td><td>掉人最少</td></tr></tbody></table></div>
+<p>本文默认开卡成功时收 5。收多少、在哪一档收，按缺口和区域的 KYC 被拒率定：被拒率高的区域，越应该往前收。</p>
+<p>另外两项价格按月算：兑换差价定得太高，用户会去别处换好美元再充；返现率的上限见 1.3。</p>
+<h3 id="s12">2.2 选区域</h3>
+<p>主业务用户多、获客上限高的区域先上；vendor 不覆盖的，条件再好也做不了。有两种打法：</p>
+<ul><li><strong>跟着主业务的用户走</strong>：主业务用户最多的区域先上。站内入口就能拉到第一批开卡，获客成本最低，这是常规打法。</li><li><strong>用卡打开新区域</strong>：主业务在某个区域还没起量，但当地跨境刷卡的需求强，就用卡做敲门砖，把人带进主业务。这时获客上限可以算进主业务的贡献，但要和主业务约定口径、单独做预算。</li></ul>
+<p>每个候选区域看五件事：</p>
+<div class="table-wrap"><table><thead><tr><th>看什么</th><th>为什么</th></tr></thead><tbody><tr><td>主业务用户量，其中有跨境消费需求的比例</td><td>决定站内能拉到多少开卡</td></tr><tr><td>消费水平</td><td>决定每月贡献，也就决定获客上限（1.4）</td></tr><tr><td>vendor 能不能覆盖</td><td>没有卡可开，其他都免谈</td></tr><tr><td>当地对加密资产和推广的规则</td><td>决定能不能推、怎么推（2.4）</td></tr><tr><td>KYC 通过率、薅羊毛和拒付的比例</td><td>影响单卡成本</td></tr></tbody></table></div>
+<figure><img src="figs/fig-05.svg" alt="区域先看主业务用户量和获客上限：两样都高的先上，vendor 不覆盖的再好也做不了" width="1000" height="490" loading="lazy"><figcaption>图 05：区域先看主业务用户量和获客上限：两样都高的先上，vendor 不覆盖的再好也做不了</figcaption></figure>
+<p>产出是一张区域优先级表：每个区域算出获客上限和成本护栏（3.1），先集中做一两个区域，跑通了再扩。</p>
+<h3 id="s13">2.3 选 vendor 和卡组织</h3>
+<p>先按区域和定位筛出能用的 vendor，再按下面几项比：</p>
+<div class="table-wrap"><table><thead><tr><th>比什么</th><th>看什么</th><th>对应哪里</th></tr></thead><tbody><tr><td>覆盖</td><td>覆盖的国家和目标区域对不对得上；卡形态和定位对不对得上</td><td>2.1、2.2</td></tr><tr><td>单卡经济</td><td>开卡和 KYC 单价，被拒的收不收；消费分成比例；最低量承诺；哪些费用由谁承担</td><td>1.3、5.4</td></tr><tr><td>体验</td><td>授权成功率、受限商户类别、KYC 要多久和通过率、手机钱包支持</td><td>3.7、4.6</td></tr><tr><td>稳定和合规</td><td>发卡行和牌照情况；有没有被停卡的先例（入门篇 3.4）；合规问询怎么配合</td><td>2.4、6.3</td></tr><tr><td>能不能换</td><td>停服的通知期、余额怎么退回、数据能不能导出</td><td>6.4</td></tr></tbody></table></div>
+<ul><li><strong>一主一备</strong>：至少接两家。主力那家出事时，备用那家能接住新开卡和迁移（6.4）。</li><li><strong>业务定，技术否决</strong>：各家接口的差异由技术篇的适配层吸收，技术只看有没有接不住的硬伤。</li><li><strong>卡组织跟着 vendor 走</strong>：Visa 还是 Mastercard，多数由 vendor 的卡号段决定。要比的是目标区域受理得广不广、卡组织对加密卡的态度。</li><li><strong>费用项签约时问清</strong>：5.4 列的几项费用逐条写进合同，事后对账才有依据。</li></ul>
+<h3 id="s14">2.4 合规</h3>
+<p>发卡的牌照和监管责任在发卡行和 vendor，平台不发卡。但平台面对用户、负责拉新、经手用户的钱，有几件事要自己做好：</p>
+<ul><li><strong>只在覆盖区域推广</strong>：向 vendor 覆盖范围以外推，可能导致整批停卡（入门篇 3.4）。</li><li><strong>营销物料先审</strong>：落地页、KOL 文案、联名物料先过 vendor 审核，按当地对加密资产推广的要求加风险提示。</li><li><strong>KYC 和反洗钱配合</strong>：平台的 KYC 资料按 vendor 和当地的要求传；命中制裁名单的，不开卡、不推任何产品（3.7）。U 换美元是平台自己做的，充进来的 U 要先过链上地址筛查，来源可疑、命中制裁地址的不让充：这是平台自己的反洗钱责任，不是交给 vendor 的事。</li><li><strong>用户协议和隐私</strong>：写清平台和 vendor 各自的责任：谁发卡、钱放在哪、出了问题找谁；用户数据传给 vendor 之前先取得同意。</li><li><strong>上线审批</strong>：卡产品、卡面、营销方案通常要经 vendor 报卡组织审核，排进上线时间表（2.6）。</li></ul>
+<p>上线以后的合规问询怎么接，见 6.3。</p>
+<h3 id="s15">2.5 资金成本</h3>
+<p>第一部分算的是单张卡的账。上线还要一笔不随卡数变的投入：</p>
+<div class="table-wrap"><table><thead><tr><th>项</th><th>说明</th></tr></thead><tbody><tr><td>vendor 接入费</td><td>一次性；有的 vendor 按年收平台服务费</td></tr><tr><td>备付金</td><td>在 vendor 那里存一笔钱，用户充值、发返现时从这里划。钱还是平台的，但被占住了，要提前备好</td></tr><tr><td>最低量承诺</td><td>签约时约定的保底开卡量或交易量，达不到要补</td></tr><tr><td>实体卡</td><td>卡面设计、制卡、寄送</td></tr><tr><td>产研投入</td><td>开发、联调和上线后的维护</td></tr></tbody></table></div>
+<p>首年营销预算按「目标开卡数 × 每张卡的获客成本」做。它已经算在单卡账的获客净成本里，不再计入固定投入。</p>
+<p>固定投入什么时候收回来，用单卡账倒推：一张卡平均活跃 8 个月，净挣 1.5 × 8 − 6 = 6。固定投入如果是 30 万（示意），要 5 万张首刷并活跃下来的卡才收得回来。这个数就是上线第一年两场仗的底线目标。</p>
+<h3 id="s16">2.6 上线流程</h3>
+<figure><img src="figs/fig-06.svg" alt="上线前的六步：区域和 vendor 定了才能报审，审批和开发可以并行，灰度跑通再全量" width="1000" height="540" loading="lazy"><figcaption>图 06：上线前的六步：区域和 vendor 定了才能报审，审批和开发可以并行，灰度跑通再全量</figcaption></figure>
+<p>GTM（go to market）就是运营上线，把卡推向市场。前面几节在签 vendor、做产品时就定了；下面这些要运营自己在上线前准备好：</p>
+<blockquote class="note"><ul><li>客服话术和 FAQ，覆盖第六部分的高频问题；</li><li>公告模板：vendor 维护、停服、规则变更；</li><li>灰度名单：先放内部和老用户，再全量；</li><li>看板：第七部分的日看指标，上线当天就要能看。</li></ul></blockquote>
+<h2 id="s17">第三部分 拉新：做大开卡数</h2>
+<p>拉新的本质是找到目标用户，把开卡基数先做上去。这一部分只考核开卡数；开出来的卡能不能刷起来，交给第四部分。</p>
+<h3 id="s18">3.1 目标和指标</h3>
+<ul><li><strong>核心指标：开卡数</strong>，按区域、按入口拆。</li><li><strong>成本护栏：每张卡的获客成本 ≤ 区域上限 × 30 天首刷率</strong>。1.4 的上限算的是每个首刷用户能花多少，拉新按开卡考核，就把它折成每张卡：上限 7，开出的卡里 30 天内首刷的占六成，每张卡最多花 4.2（示意）。不设这道线，钱会流向「开卡就送」的入口，开卡数好看，账却算不过来。</li><li><strong>只开不刷的比例做监控，不考核</strong>：某个入口只开不刷的比例突然升高，多半是来薅羊毛的（5.2）。</li></ul>
+<p>举个例子：同样是投放，在 Bob 这样每月刷 300 美元的区域，每月贡献 1.5，上限 7；在每月只刷 100 美元的区域，每月贡献只有 0.5，上限 0.5 × 8 × 0.6 ≈ 2.4。同样的开卡单价，放在前一个区域在护栏以内，放在后一个区域就是亏钱拉新。</p>
+<p>看开卡数，不看申请数：申请了没开出来的，手里没有能刷的卡；申请又是最容易注水的一步，按申请数结算，KOL 就会去刷量。申请数用来查漏斗哪一步掉人（3.7 的申请和开卡体验），不用来考核。</p>
+<p>这一部分对应开头说的两个阶段：引流按渠道和时间分在 3.2～3.6，开卡转化在 3.7，所有渠道最后都要过这一关。先看引流的策略汇总：</p>
+<div class="table-wrap"><table><thead><tr><th>序号</th><th>策略</th><th>在哪节</th><th>怎么推开卡数</th></tr></thead><tbody><tr><td>①</td><td>预热</td><td>3.2</td><td>撑起上线首月的开卡基数</td></tr><tr><td>②</td><td>业务联动</td><td>3.3</td><td>站内基本盘，成本最低</td></tr><tr><td>③</td><td>主业务会员打通</td><td>3.3</td><td>站内高价值用户</td></tr><tr><td>④</td><td>公域投放</td><td>3.4</td><td>站外开卡数，压在护栏以内</td></tr><tr><td>⑤</td><td>场景方联名</td><td>3.4</td><td>站外精准开卡，首刷快</td></tr><tr><td>⑥</td><td>内容和社群</td><td>3.4</td><td>降低开卡门槛</td></tr><tr><td>⑦</td><td>KOL 和好友激励</td><td>3.5</td><td>私域开卡数</td></tr><tr><td>⑧</td><td>节点营销</td><td>3.6</td><td>短期冲量</td></tr></tbody></table></div>
+<p>各渠道的成本和开卡数放在一起看：</p>
+<figure><img src="figs/fig-07.svg" alt="同一区域里，入口按每张卡的成本和开卡数排：站内联动最便宜，公域投放压在成本护栏以内" width="1000" height="510" loading="lazy"><figcaption>图 07：同一区域里，入口按每张卡的成本和开卡数排：站内联动最便宜，公域投放压在成本护栏以内</figcaption></figure>
+<h3 id="s19">3.2 上线预热</h3>
+<p>预热决定上线首月的开卡基数。</p>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>① 预热</td><td>新卡上线、新区域开放之前，先开放预约</td><td>预约数，按区域、入口拆</td></tr><tr><td></td><td>参与预热能拿到权益，比如减免开卡费、提高返现额度</td><td>预约 → 开卡的转化率</td></tr><tr><td></td><td>权益在激活或首刷后才能用，站内、站外、好友邀请来的都一样</td><td>预约用户的卡占上线首月开卡数的比例</td></tr></tbody></table></div>
+<p>权益花的钱算进每张卡的获客成本。</p>
+<p><strong>要系统给什么</strong>：预约名单带来源标记、记下排队位次，开卡时按用户对上预约记录；奖励规则能按「预约用户」设权益，权益用了多少、在哪一步用的按奖励单统计（技术篇 6.2）。</p>
+<h4 id="s20">产研支持：预约</h4>
+<ul><li><strong>预约很轻</strong>：注册平台账号，或者留个联系方式，就锁定一个资格；站内用户在资产页一键预约。</li><li><strong>邀请好友预约，可以往前排</strong>：和 KOL、好友激励接起来。</li><li><strong>按区域开约</strong>：哪个区域有卡可开，就在哪个区域开放预约，免得约了开不了。</li><li><strong>预约期间持续提醒</strong>：还有几天上线、排在第几位；上线当天通知开卡。</li><li><strong>上线当天分批放资格</strong>：KYC 审核和客服不会一下被挤爆。</li><li><strong>过期没兑现的不放掉</strong>：转进站内业务的名单，按站内用户接着做。</li></ul>
+<h3 id="s21">3.3 站内</h3>
+<p>站内是开卡数的基本盘，入口几乎不花钱。目标用户是主业务的存量用户：常走 OTC 出金的、稳定币余额长期不动的、有跨境消费需求的；入口在资产页、出金和提现页、交易完成页、消息中心。</p>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>② 业务联动</td><td>出金、提现入口把卡作为可选项：「不用自己去卖币、等法币到账，直接刷卡花」</td><td>各入口：曝光 → 进申请页 → 开卡的转化率</td></tr><tr><td></td><td>资产页稳定币余额旁放「刷卡花掉」的入口；理财到期、大额充值到账时顺带提醒</td><td>联动入口带来的开卡数</td></tr><tr><td>③ 主业务会员打通</td><td>主业务的 VIP 直接减免开卡费、优先开卡；这批人通常也刷得多</td><td>各会员等级的开卡率</td></tr><tr><td></td><td>新注册用户的新手任务里加一条「开一张卡」</td><td>新手任务里开卡这一步的完成率</td></tr></tbody></table></div>
+<p><strong>要系统给什么</strong>：申请单记下入口位，后面每一步都能按入口拆；开卡记录关联主业务的会员等级和新手任务。</p>
+<h4 id="s22">产研支持：站内入口</h4>
+<ul><li><strong>放对位置</strong>：资产页、出金和提现页做主力；消息中心、交易完成页做提醒，不做主力。</li><li><strong>控节奏</strong>：先灰度一小部分人，按区域、按人群看转化，再放量；push 按全平台统一的频控走（7.1）。</li></ul>
+<h3 id="s23">3.4 站外公域</h3>
+<p>站外开卡最贵，每张卡要压在成本护栏以内；这批人之后也会用主业务，按约定的口径把这部分贡献算进来，护栏可以放宽。目标用户是冲着卡来的新用户：跨境电商卖家、出海团队、自由职业者、经常订阅海外服务的人，从投放落地页、场景方联名、内容和社群进来，先注册平台再开卡。</p>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>④ 公域投放</td><td>先挑有卡可开、消费水平高、护栏够花的区域，再找有用卡需求的人群</td><td>各区域、各渠道的开卡数、每张卡成本</td></tr><tr><td></td><td>按开卡结算，单价压在成本护栏以内</td><td>只开不刷的比例</td></tr><tr><td></td><td>只开不刷比例高的渠道，改按首刷结算；这一类最容易超护栏</td><td></td></tr><tr><td>⑤ 场景方联名</td><td>和订阅服务、广告投放平台、跨境和出海服务商联名推卡</td><td>联名入口的开卡数、每张卡的成本</td></tr><tr><td></td><td>联名权益可以是在对方平台付款加返；这批人场景明确，首刷快</td><td></td></tr><tr><td>⑥ 内容和社群</td><td>用卡教程、场景内容（怎么付 AI 订阅、绑 Apple Pay）、社群答疑</td><td>内容带来的申请数和开卡数</td></tr><tr><td></td><td>降低「开了卡不知道能干嘛」的门槛；成本低、见效慢，给其他入口垫底</td><td></td></tr></tbody></table></div>
+<p><strong>要系统给什么</strong>：注册来源打上渠道和区域标记，开卡、首刷结果按渠道回传给投放平台；联名专属落地页和邀请码；内容里的专属链接。</p>
+<h4 id="s24">产研支持：投放落地页</h4>
+<p>落地页讲场景，不讲参数；注册、KYC、开卡一条路走完，中间不要岔出去。</p>
+<h3 id="s25">3.5 私域</h3>
+<p>私域靠人带人，奖励金额从获客上限倒推。目标用户是老用户的好友、KOL 的粉丝，从邀请链接、KOL 专属码进来。</p>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>⑦ KOL 和好友激励</td><td>给邀请人返现、分佣、定制礼品，被邀请人也拿一份开卡权益</td><td>每个邀请人、每个 KOL 带来的开卡数</td></tr><tr><td></td><td>奖励在被邀请人激活或首刷之后才发，挡住刷号开卡（5.2）</td><td>每张卡的成本</td></tr><tr><td></td><td>KOL 两段式：先按开卡人头给一笔，起步快</td><td>只开不刷的比例（监控）</td></tr><tr><td></td><td>再按带来用户的消费额分成 3～6 个月，KOL 只有带来真刷卡的人才挣得多</td><td>同设备、同 IP 的占比（监控）</td></tr></tbody></table></div>
+<p><strong>金额从上限倒推</strong>：推荐奖励 + 开卡奖励 ≤ 获客净成本上限 + 开卡费 − vendor 开卡成本 − 投放分摊。按第一部分的数，最多是 7 + 5 − 4 − 2 = 6。开卡费如果减免或首刷后返，公式里的开卡费就是 0，最多只剩 1。KOL 的消费分成也是获客成本：分成期内这批用户的每月贡献要扣掉分成，或者把分成总额折算进推荐奖励一起算。</p>
+<p><strong>Bob 的例子</strong>：KOL 小 K 发了邀请链接，Bob 点进来开卡。Bob 首刷后，小 K 拿到推荐奖励 3，Bob 拿到开卡奖励 2，正是 1.3 一次性那张表里的两项。</p>
+<p><strong>要系统给什么</strong>：推荐关系；邀请链接、KOL 专属码带进申请单。</p>
+<h3 id="s26">3.6 节点冲量</h3>
+<p>节点冲量只管短期拉量，活动拉来的卡要看 60 天后还在不在刷（5.1）。</p>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>⑧ 节点营销</td><td>黑五、开学季、旅游季这类刷卡高峰前集中推，配限时开卡权益</td><td>活动期的增量开卡数（减去没有活动时的基线）</td></tr><tr><td></td><td>留一个对照组：同类用户里随机留一部分不推（5.1）</td><td>每张卡的成本</td></tr></tbody></table></div>
+<p><strong>要系统给什么</strong>：活动码带进申请单；对照组的随机分组。</p>
+<h3 id="s27">3.7 申请和开卡体验</h3>
+<p>不管从哪个渠道来，都要过申请和 KYC 这一关。从进申请页到开卡成功，每一步都在掉人。</p>
+<figure><img src="figs/fig-08.svg" alt="最大的流失在 KYC 提交前：资料要求和开卡费，让人在申请页就走了" width="1000" height="518" loading="lazy"><figcaption>图 08：最大的流失在 KYC 提交前：资料要求和开卡费，让人在申请页就走了</figcaption></figure>
+<ul><li><strong>少让用户填</strong>：平台的 KYC 资料能复用的都预填，只补 vendor 多要的字段。每多一个必填项，提交率就掉一截。</li><li><strong>提交前说清楚</strong>：要准备哪些证件、审核大概多久、开卡费多少、什么时候扣。用户在申请页走掉，多半是因为心里没底。</li><li><strong>补件要催</strong>：vendor 要求补件时，当天、第 3 天、第 7 天各提醒一次，超期关闭前再提醒最后一次。</li><li><strong>被拒后按原因给出路</strong>：<ul><li>资料类被拒（照片不清、证件过期）：告诉用户是哪一项，引导补件重提；</li><li>区域类被拒（这家 vendor 不支持用户所在区域）：卡列表里有别家能开的，推那一张；没有的，引导去看平台的其他产品；</li><li>制裁类被拒：不解释原因，不推任何产品，转合规按主业务的制裁流程处理；</li><li>身份不符、疑似欺诈被拒：不推别家 vendor，按风控口径答复。</li></ul></li><li><strong>vendor 出故障时</strong>：申请单会被关闭，App 引导用户重新选卡，客服话术要提前备好。</li></ul>
+<p><strong>看什么</strong>：进申请页 → 提交的转化率；提交 → KYC 通过的转化率；各拒绝原因的占比；KYC 审核时长的中位数和 90 分位。</p>
+<p><strong>要系统给什么</strong>：申请单记下来源入口（含预约、注册来源），卡和主业务两边都能按来源拆；每个状态的变化时间和拒绝原因码（技术篇 4.2），按 vendor、区域、入口拆；制裁类被拒转主业务合规流程（技术篇 7.2）；vendor 故障时关闭申请单（技术篇 3.3）。</p>
+<h2 id="s28">第四部分 拉消费：让卡持续刷</h2>
+<p>卡开出来不刷，开卡时花的获客钱就收不回来。这一部分的核心，是把已开卡的用户转成刷卡用户，并且一直刷下去：先按生命周期管好每张卡，再用场景、权益和交易体验让卡刷得起来、刷得更多。</p>
+<h3 id="s29">4.1 目标和指标</h3>
+<ul><li><strong>核心指标：月消费卡数、月消费总金额</strong>。</li><li><strong>往下拆</strong>：7 天激活率、首充率、7 天首刷率、30 天和 60 天留存、每卡月消费。前三个决定新卡能不能变成消费卡，后面的 30 天、60 天留存和每卡月消费，决定消费卡留不留得住、刷得多不多。</li><li><strong>前 7 天最要紧</strong>：7 天内没刷的卡，之后再刷的概率会低很多。</li></ul>
+<p>卡从开出到销掉，每一段的打法不一样。先按生命周期给卡分层，策略按层用，钱花在最值得的那一层：</p>
+<div class="table-wrap"><table><thead><tr><th>层</th><th>定义</th><th>主要用的策略</th></tr></thead><tbody><tr><td>开卡未激活</td><td>开出来还没激活</td><td>新卡唤醒</td></tr><tr><td>激活未充值</td><td>激活了，卡上没钱</td><td>首充引导、首刷活动</td></tr><tr><td>未首刷</td><td>有钱或已授权，还没刷第一笔</td><td>首刷活动、场景绑定</td></tr><tr><td>活跃</td><td>近 30 天有消费入账</td><td>消费返现、消费等级、场景绑定、消费任务</td></tr><tr><td>沉睡</td><td>30～90 天没有消费</td><td>沉睡召回</td></tr><tr><td>流失</td><td>90 天以上没有消费，或已销卡</td><td>低成本试一次；销卡挽回</td></tr></tbody></table></div>
+<p>这一部分分五节，对应开头说的三个阶段：首刷转化在 4.2（分层表前三层），沉睡召回在 4.3（沉睡、流失两层），持续消费靠 4.3～4.6 的留存、消费场景、权益体系和交易体验。先看策略汇总：</p>
+<div class="table-wrap"><table><thead><tr><th>序号</th><th>策略</th><th>在哪节</th><th>推的是哪一环</th></tr></thead><tbody><tr><td>①</td><td>新卡唤醒</td><td>4.2</td><td>新卡 → 消费卡</td></tr><tr><td>②</td><td>首刷活动</td><td>4.2</td><td>新卡 → 消费卡</td></tr><tr><td>③</td><td>沉睡召回</td><td>4.3</td><td>召回的消费卡</td></tr><tr><td>④</td><td>卡到期和换卡</td><td>4.3</td><td>少流失</td></tr><tr><td>⑤</td><td>销卡挽回</td><td>4.3</td><td>少流失</td></tr><tr><td>⑥</td><td>场景绑定</td><td>4.4</td><td>留存、每卡月消费</td></tr><tr><td>⑦</td><td>消费返现</td><td>4.5</td><td>每卡月消费</td></tr><tr><td>⑧</td><td>消费等级</td><td>4.5</td><td>每卡月消费、留存</td></tr><tr><td>⑨</td><td>消费任务</td><td>4.5</td><td>留存</td></tr><tr><td>⑩</td><td>刷卡换主业务权益</td><td>4.5</td><td>每卡月消费，带动主业务</td></tr><tr><td>⑪</td><td>充值生息</td><td>4.5</td><td>首充、留存</td></tr></tbody></table></div>
+<p><strong>要系统给什么</strong>：每张卡的激活时间、首充时间、首笔和最后一笔消费时间、卡余额（技术篇 4.3、5.1、5.2、5.3），每天算出每张卡在哪一层。</p>
+<h3 id="s30">4.2 新卡激活和首刷</h3>
+<p>前 7 天决定一张卡活不活：每次触达都给一个马上能刷的场景。</p>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>① 新卡唤醒</td><td>开出没激活的：第 1 天、第 3 天各提醒一次，写清「激活后就能干什么」</td><td>7 天激活率</td></tr><tr><td></td><td>激活没充值的：推一个场景，带一键充值</td><td>首充率</td></tr><tr><td></td><td>有钱没首刷的：第 7 天推一次限时返现</td><td>7 天首刷率</td></tr><tr><td></td><td>第 7 天后还没刷的，隔几天触达一次；满 30 天转沉睡召回（4.3）</td><td></td></tr><tr><td>② 首刷活动</td><td>首刷免开卡费：开卡时先收、首刷后返；只在冲量时用，推荐和开卡奖励跟着降（2.1）</td><td>7 天首刷率</td></tr><tr><td></td><td>新卡首刷加返；首刷满一定金额送权益</td><td>参加和没参加活动的首刷率差多少</td></tr><tr><td></td><td>门槛挂在首刷上，挡住只开不刷的人</td><td></td></tr></tbody></table></div>
+<p><strong>要系统给什么</strong>：按 4.1 的分层每天圈人群，记下每次触达和之后有没有动作；卡的激活时间和首笔入账时间（技术篇 4.3、5.2）；首刷奖励单按第一笔满门槛的消费入账触发（门槛见 5.2），留对照组算增量（技术篇 6.2、6.3）；充值单的状态和失败原因（技术篇 5.1）；按用户状态触发的消息（主业务的通知）。</p>
+<h4 id="s31">Bob 的前 30 天</h4>
+<figure><img src="figs/fig-09.svg" alt="前 7 天决定一张卡活不活：每次触达都给一个马上能刷的场景" width="1000" height="534" loading="lazy"><figcaption>图 09：前 7 天决定一张卡活不活：每次触达都给一个马上能刷的场景</figcaption></figure>
+<h4 id="s32">产研支持：激活、首充、首刷触达</h4>
+<ul><li><strong>激活</strong>：开卡成功的通知里直接带「激活」按钮；开出就已激活的 vendor，直接引导设 PIN。激活时顺手设 PIN、把卡加进 Apple Pay、Google Pay：卡进了手机钱包，线下刷一次的门槛就低多了。</li><li><strong>首充</strong>：<ul><li>充值页按场景给默认金额，比如订阅 20 美元、出行 200 美元，不要让用户自己想充多少；</li><li>平台账户里 U 不够的，充值页直接引导去买币；</li><li>余额不够时可以从平台账户自动补，少一次被拒；</li><li>充值失败的，告诉用户原因，能重试的给重试按钮；</li><li>刷卡时从平台账户实时扣款的卡没有首充这一步，改成引导用户选好扣哪种币、留够余额。</li></ul></li><li><strong>首刷触达</strong>：每一次触达都给一个马上能刷的场景：订阅续费、打车、外卖、海外网购。开卡奖励的提醒写明「刷第一笔就能拿，观察期后到账」。</li></ul>
+<p><strong>看什么</strong>：开卡到激活的时长、激活时绑定手机钱包的比例；激活到首充的时长、首充金额分布、充值失败率；首刷到第二笔的时长、首刷场景分布。</p>
+<h3 id="s33">4.3 留存、召回和销卡</h3>
+<p>卡刷起来以后，要防它沉睡、到期断掉、被销掉。沉睡还要再分一层：卡上还有余额的和没有余额的。</p>
+<figure><img src="figs/fig-10.svg" alt="卡上还有余额的沉睡用户最值得召回：钱已经在卡上，差的只是一个理由" width="1000" height="528" loading="lazy"><figcaption>图 10：卡上还有余额的沉睡用户最值得召回：钱已经在卡上，差的只是一个理由</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>策略</th><th>怎么做</th><th>看什么</th></tr></thead><tbody><tr><td>③ 沉睡召回</td><td>有余额的：提醒「卡上还有 X 美元」，配一个马上能用的场景，成本几乎为零</td><td>召回率（沉睡 → 30 天内再刷）</td></tr><tr><td></td><td>没余额的：给一个理由，比如限时返现、类目加返</td><td>召回成本</td></tr><tr><td></td><td>每两周最多触达一次；连续几次没反应的，降到流失层</td><td>召回后 60 天留存</td></tr><tr><td>④ 卡到期和换卡</td><td>到期前 30 天、7 天各提醒一次；vendor 支持自动续卡的，直接换发新卡</td><td>续卡率</td></tr><tr><td></td><td>提醒用户去绑了长期扣款的商户更新卡信息，不然订阅扣款失败，卡就悄悄沉睡了</td><td>到期前后长期扣款失败的笔数</td></tr><tr><td></td><td>卡丢了或被盗刷的，先冻结再补卡，卡上余额转到新卡</td><td>续卡后 30 天还在刷的比例</td></tr><tr><td>⑤ 销卡挽回</td><td>点「销卡」时：按原因给替代方案，见下表</td><td>销卡率、各原因的占比</td></tr><tr><td></td><td>转出余额时：转出页面顺手再挽回一次</td><td>挽回率</td></tr><tr><td></td><td>已经销卡的：有新卡产品或新权益时再触达一次</td><td>重新开卡率</td></tr></tbody></table></div>
+<p>没余额的沉睡卡，召回成本 ≤ 每月贡献 × 召回后预计再活跃的月数 × 安全系数。</p>
+<div class="table-wrap"><table><thead><tr><th>销卡原因</th><th>给什么替代方案</th></tr></thead><tbody><tr><td>被拒太多</td><td>看被拒原因，能换卡或换 vendor 的给出选项</td></tr><tr><td>担心安全</td><td>引导冻结（4.6）</td></tr><tr><td>用不上了</td><td>告诉用户卡留着不花钱</td></tr><tr><td>嫌费用</td><td>说明哪些费用是 vendor 收的、怎么避开</td></tr></tbody></table></div>
+<p><strong>Bob 的例子</strong>（数字为示意）：第 6 个月 Bob 一笔没刷，卡上还剩 40 美元。平台推「卡上还有 40 美元，订阅续费直接用卡付」，他第二天续了一笔订阅，回到活跃层。</p>
+<p><strong>要系统给什么</strong>：按最后一笔消费时间、卡余额（实时查 vendor）圈人群，留对照组；每张卡的到期日、换卡记录和新旧卡的对应；销卡时的原因选项和统计。</p>
+<h3 id="s34">4.4 消费场景</h3>
+<p>用户刷不刷，先看手里有没有要刷的地方。⑥ 场景绑定就是把卡绑进长期扣款和手机钱包，主力场景各有各的推法：</p>
+<div class="table-wrap"><table><thead><tr><th>场景</th><th>谁在用</th><th>怎么推</th><th>看什么</th></tr></thead><tbody><tr><td>AI 订阅、云服务</td><td>开发者、出海团队、自由职业者</td><td>绑长期扣款；续费日前提醒余额</td><td>长期扣款绑卡占比</td></tr><tr><td>广告投放</td><td>跨境电商卖家、出海团队</td><td>和投放平台联名；充值页给大额默认金额</td><td>笔均金额</td></tr><tr><td>海外网购</td><td>普通用户</td><td>大促节点类目加返</td><td>类目消费额</td></tr><tr><td>出行和线下</td><td>旅行、出差的人</td><td>加进 Apple Pay、Google Pay；旅游季加返</td><td>线下交易占比</td></tr></tbody></table></div>
+<p><strong>看什么</strong>：除了表里各场景的指标，再看绑了手机钱包的卡占比、场景分布。</p>
+<p><strong>要系统给什么</strong>：按卡、按商户类别（MCC）汇总消费；激活时记下是否加进手机钱包。</p>
+<h3 id="s35">4.5 权益体系</h3>
+<p>几项权益各管一件事，加起来的成本守住 1.3 的返现率红线；同一个人够得上几项时，叠加按 7.1。</p>
+<div class="table-wrap"><table><thead><tr><th>权益</th><th>管什么</th><th>成本怎么控</th></tr></thead><tbody><tr><td>⑦ 消费返现</td><td>基础：按月消费额分档返，推每卡月消费</td><td>常规返现率不超过差价率 + 分成率（1.3）</td></tr><tr><td></td><td>直接发到卡上，下一笔接着刷</td><td>高频场景、节日加返只做限时活动</td></tr><tr><td>⑧ 消费等级</td><td>给刷得多的人一个保级的理由，推每卡月消费和留存</td><td>按月重算，不刷就掉级</td></tr><tr><td></td><td>等级越高，返现额度越高，还有实体卡、优先客服</td><td>高等级多出的返现也算进返现率</td></tr><tr><td>⑨ 消费任务</td><td>培养习惯，比如连续 4 周每周刷一笔；推留存</td><td>完成才发，设总额上限（5.1）</td></tr><tr><td>⑩ 刷卡换主业务权益</td><td>消费额换主业务的权益，比如交易手续费折扣</td><td>兑换比例按返现率红线折算</td></tr><tr><td></td><td>把卡和主业务绑在一起</td><td></td></tr><tr><td>⑪ 充值生息</td><td>拉首充和留存</td><td>方案按平台产品和当地规则定</td></tr></tbody></table></div>
+<p><strong>看什么</strong>：每卡月消费、复刷率、返现花费占消费额的比例；各等级的卡数和升降级比例；任务完成率、完成任务的卡 60 天留存；主业务权益的兑换率。</p>
+<p><strong>要系统给什么</strong>：奖励规则按版本存、按规则汇总返现（技术篇 6.2、8.1）；按月算等级；按卡记任务进度；权益发放记录关联卡和主业务账户。</p>
+<h4 id="s36">产研支持：返现和等级展示</h4>
+<p>返现到账时推送，并在卡页面显示「本月已返多少、离下一档还差多少」；等级页面写清每一级的权益和保级条件。</p>
+<h3 id="s37">4.6 交易体验</h3>
+<p><strong>目标</strong>：想刷的时候刷得出去；被拒了，用户知道为什么、下一步怎么办。</p>
+<p><strong>怎么做</strong>：</p>
+<ul><li><strong>盯授权成功率</strong>：按 vendor、商户类别、区域拆，每周和 vendor 对一遍（6.5）。</li><li><strong>用户自己能冻结、解冻</strong>：担心安全时先冻结，随时能解，不用找客服，也不用销卡。</li><li><strong>卡信息随时能查</strong>：卡号、有效期、安全码在 App 里验证身份后就能看，绑新商户时不用翻找。</li></ul>
+<p>被拒了按原因处理：刷一次被拒，用户就不敢在要紧的时候用这张卡了。每类拒绝原因，用户看到什么、运营做什么：</p>
+<div class="table-wrap"><table><thead><tr><th>拒绝原因</th><th>用户看到什么</th><th>运营做什么</th></tr></thead><tbody><tr><td>余额不足</td><td>「卡上余额不够，还差 X」，带一键充值</td><td>看是不是充值默认金额太低</td></tr><tr><td>受限商户类别</td><td>说明这类商户不支持</td><td>统计被拒最多的商户类别，和 vendor 谈</td></tr><tr><td>风控拒绝</td><td>不透露规则，引导联系客服</td><td>看误拒率，和风控一起调</td></tr><tr><td>卡被冻结、未激活</td><td>引导解冻或激活</td><td>看冻结的来源占比</td></tr><tr><td>vendor 侧原因（3DS 验证没过、商户不收这个卡段）</td><td>3DS 给出验证指引；商户不收的，提示换一家商户</td><td>记下商户，汇总给 vendor</td></tr></tbody></table></div>
+<p><strong>看什么</strong>：授权成功率；按原因拆的被拒率；被拒后 7 天内还会再刷的比例。</p>
+<p><strong>要系统给什么</strong>：各家 vendor 的拒绝原因翻成平台统一的原因码（技术篇 3.1、5.2）。没有统一的原因码，这张表根本做不出来。</p>
+<h2 id="s38">第五部分 成本和风险</h2>
+<p>第一部分的账里有两项直接成本：营销费用和 vendor 费用；那本账没算的坏账也放在这一部分。营销费用最大的漏洞是薅羊毛，单独一节。目标都是把成本控在账算得过来的范围里。</p>
+<h3 id="s39">5.1 营销费用</h3>
+<p><strong>目标</strong>：每一笔营销费用都算得清带来了什么，总额控在区域上限以内。</p>
+<p><strong>怎么做</strong>：</p>
+<ul><li><strong>按规则管</strong>：每条奖励规则单独看花了多少、带来了多少。拉新、拉消费的补贴，都按下面的规则设、按下面的方法算。</li><li><strong>设计时守住三条</strong>：<ul><li>奖励在激活、首刷或消费之后才发，不在开卡那一刻发；</li><li>设总额上限，用户端写明「发完即止」；</li><li>活动价和常规价分开：活动结束就回到常规返现率。</li></ul></li><li><strong>怎么算值不值</strong>：增量用对照组算，同类用户里随机留一部分不推活动。<ul><li>拉新类（预热权益、开卡权益、节点营销）：每张增量开卡的成本不超过成本护栏（3.1）；</li><li>拉消费类，一次性投入的（首刷活动、召回）：ROI = 增量月消费额 × 贡献率 × 预计持续月数 ÷ 花费，持续月数按活动拉来的卡的实际留存估，和 4.3 的召回成本同一个算法；</li><li>拉消费类，按月持续发的（返现、等级）：当月的增量贡献要盖过当月花费。两种低于 1 都不值；</li><li>结束后再看一次：活动拉来的卡 60 天后还在刷的比例。活动一停就沉睡的，等于花钱买了一次性的开卡或首刷。</li></ul></li><li><strong>什么时候下线</strong>：过了上面两条线，或者异常占比（5.2）突增，就下线。</li></ul>
+<p><strong>看什么</strong>：各规则的日累计费用、ROI、因上限没发的笔数。</p>
+<p><strong>要系统给什么</strong>：奖励规则按版本存、按规则和区域汇总日累计费用，到了总额上限自动停发（技术篇 6.2、8.1）；能圈出对照组人群。</p>
+<h3 id="s40">5.2 防薅羊毛</h3>
+<p><strong>目标</strong>：奖励发给真用户，薅羊毛的拿不到。</p>
+<figure><img src="figs/fig-11.svg" alt="宁可晚发，不可错发：观察期和首刷门槛挡住大部分薅羊毛" width="1000" height="624" loading="lazy"><figcaption>图 11：宁可晚发，不可错发：观察期和首刷门槛挡住大部分薅羊毛</figcaption></figure>
+<p><strong>怎么做</strong>：图 11 的七种信号，按它在奖励单的哪一环被拦来处置；关口尽量放在钱发出去之前。</p>
+<p><strong>看什么</strong>：各规则、各 KOL 的异常占比；暂缓后被确认为薅羊毛的比例（命中率）；暂缓后核实为正常用户、最终放行的比例（误拦率）。</p>
+<p><strong>要系统给什么</strong>：奖励单的观察期、暂缓和冲回（技术篇 6.3）；风控按设备、IP、商户类别识别（技术篇 7.1）；按规则、按 KOL 汇总的异常占比。</p>
+<h3 id="s41">5.3 坏账</h3>
+<p><strong>目标</strong>：欠款少发生；发生了，收得回来。</p>
+<p><strong>怎么做</strong>：</p>
+<ul><li><strong>预充值卡较少</strong>：一是入账金额大于授权冻结（小费、汇率、离线入账），卡上余额不够扣；二是返现到账后用户退款，冲回时扣不回来。都在平台账户追收。</li><li><strong>刷卡时实时扣款的卡是主要来源</strong>：vendor 代答批准、入账金额大于冻结，用户的资产不够扣，就成了欠款。<ul><li>提醒：欠款产生当天通知用户，说清楚为什么会欠、怎么还；</li><li>冻卡：欠款期间卡被冻结，还清后自动解冻；</li><li>追收：用户的平台账户一有余额就自动扣；</li><li>核销：超过一定账龄、追不回的，经财务审批核销。</li></ul></li></ul>
+<p><strong>看什么</strong>：欠款发生率、30 天回收率、账龄分布、核销金额。</p>
+<p><strong>要系统给什么</strong>：欠款记录和账龄，自动扣款和核销的流程（技术篇 8.4）。</p>
+<h3 id="s42">5.4 vendor 费用</h3>
+<p><strong>目标</strong>：vendor 的账单收得明白，不多付。签约时怎么比价见 2.3，这一节管签约以后的账单。</p>
+<p><strong>怎么做</strong>：月账单到了以后，财务和运营一起对一遍：</p>
+<ul><li>KYC 审核费：按次收，被拒的也收吗？被拒率高的区域，这笔钱不小；</li><li>开卡费用：按开出的卡收，还是按激活的卡收？开了不激活的多时，差别很大；</li><li>交易费、跨境费：一般由用户承担，不算平台的成本；合同里约定由平台承担的部分，才核对费率；</li><li>退款、拒付的处理费；</li><li>最低消费承诺：没达到时会不会补收。</li></ul>
+<p><strong>看什么</strong>：账单和平台自己记的数差多少、差异的处理进度。</p>
+<p><strong>要系统给什么</strong>：平台自己记的开卡数、KYC 次数、交易笔数，能和 vendor 账单逐项对（技术篇 8.1、8.3）。</p>
+<h2 id="s43">第六部分 用户和 vendor</h2>
+<p>前面每一部分出的问题，最后都会变成用户的工单、vendor 的问询，回到运营手里。这一部分讲平台怎么接住它们。</p>
+<h3 id="s44">6.1 客服</h3>
+<p><strong>目标</strong>：平台自己能答的问题自己答，答得快、答得对，少转 vendor。</p>
+<figure><img src="figs/fig-12.svg" alt="大半问题平台自己就能答：先查交易和单据，答不了的才转 vendor" width="1000" height="520" loading="lazy"><figcaption>图 12：大半问题平台自己就能答：先查交易和单据，答不了的才转 vendor</figcaption></figure>
+<p><strong>怎么做</strong>：高频问题先查对应的单据。</p>
+<div class="table-wrap"><table><thead><tr><th>高频问题</th><th>先查什么</th><th>谁来答</th></tr></thead><tbody><tr><td>怎么充值、费用多少、哪里能刷</td><td>不用查单据</td><td>平台：FAQ 和机器人</td></tr><tr><td>刷卡被拒</td><td>交易的拒绝原因码</td><td>平台；vendor 侧原因转 vendor</td></tr><tr><td>充值没到账</td><td>充值单状态</td><td>平台</td></tr><tr><td>扣的钱和刷的不一样</td><td>授权金额和入账金额（汇率、小费）</td><td>平台</td></tr><tr><td>退款多久到</td><td>退款交易是否已入账</td><td>平台；超过商户承诺时间转 vendor</td></tr><tr><td>卡被冻了</td><td>卡操作记录里的冻结来源</td><td>平台；风控冻的按风控口径答</td></tr><tr><td>返现什么时候到</td><td>奖励单状态和观察期</td><td>平台</td></tr><tr><td>要求争议、拒付</td><td>原交易</td><td>转 vendor（6.2）</td></tr></tbody></table></div>
+<p><strong>看什么</strong>：每千张活跃卡的工单量、各类问题的占比、首次解决率、转 vendor 的比例。</p>
+<p><strong>要系统给什么</strong>：客服后台能查交易、充值单、卡操作、奖励单，能代用户冻卡（技术篇 4.4、5.2、6.3）。查得到，大部分问题就不用转 vendor。</p>
+<h3 id="s45">6.2 争议</h3>
+<p><strong>目标</strong>：材料一次收齐、按时转给 vendor，用户随时知道进度。</p>
+<p><strong>怎么做</strong>：</p>
+<ol><li>用户在 App 或找客服发起，说明原因、上传凭证；</li><li>客服核对原交易，材料齐了转给 vendor；</li><li>vendor 按卡组织的规则处理，期间可能先给用户一笔临时贷记；</li><li>有结果后通知用户：胜诉，临时贷记转正；败诉，收回。</li></ol>
+<p>要提前告诉用户：争议按卡组织的规则走，往往要几十天。</p>
+<p><strong>看什么</strong>：争议率、胜诉率、处理时长。</p>
+<p><strong>要系统给什么</strong>：争议交易的状态和临时贷记（技术篇 5.2 的争议交易）；进度变化时通知用户。</p>
+<h3 id="s46">6.3 合规问询</h3>
+<p><strong>目标</strong>：vendor 的问询按时、按要求回复，不因为超时被冻卡。</p>
+<p>vendor 是受监管的一方，会就某个用户、某笔交易发合规问询。上线前的合规准备见 2.4。</p>
+<p><strong>怎么做</strong>：</p>
+<ul><li>指定专人负责，按 vendor 要求的时限回复；</li><li>常见问询的资料提前准备好模板：用户身份信息、资金来源说明、交易背景；</li></ul>
+<p><strong>看什么</strong>：问询数、按时回复率。</p>
+<p><strong>要系统给什么</strong>：问询的登记和时限提醒；用户资料、交易记录能按问询导出（技术篇 7.2）。</p>
+<h3 id="s47">6.4 停服和换卡</h3>
+<p>vendor 被停卡、停服，或者平台主动换掉一家，一批卡就没法再用。每次的起因、通知期、合同条款都不一样，很难有固定流程，守住几条原则。</p>
+<p><strong>目标</strong>：卡上的余额一分不少回到用户手里，活跃用户尽量迁到新 vendor。</p>
+<p><strong>怎么做</strong>：</p>
+<ul><li><strong>先管钱，再迁移</strong>：第一时间告诉用户卡停了、钱在哪、怎么拿回来；按 vendor 的数据逐个核对卡上余额，退回进度每天对一遍。</li><li><strong>有截止日就提前迁</strong>：先停这家的新开卡，再分批通知（先活跃、后沉睡），引导去另一家开卡；开卡费首刷后返和迁移奖励，都算这次换卡的成本。</li><li><strong>功夫在平时</strong>：一主一备、停服条款在签约时谈好（2.3），出事时才有地方接人。</li></ul>
+<p><strong>看什么</strong>：迁移率、余额退回完成率、停服期间的客诉量。</p>
+<p><strong>要系统给什么</strong>：vendor 级的停止新开（技术篇 3.3、4.1）；按 vendor 圈出受影响的卡和卡上余额；余额转出和退回的核对（技术篇 5.1、8.3）。</p>
+<h3 id="s48">6.5 vendor 日常协作</h3>
+<p><strong>目标</strong>：问题在例行沟通里发现，不等出了事才找。</p>
+<p><strong>怎么做</strong>：按固定节奏对一遍。</p>
+<div class="table-wrap"><table><thead><tr><th>频率</th><th>做什么</th></tr></thead><tbody><tr><td>每周</td><td>对一遍指标：授权成功率、KYC 通过率和审核时长、回调延迟、故障</td></tr><tr><td>出故障时</td><td>双方都有值班联系人；约定通报时限；故障后出复盘</td></tr><tr><td>每月</td><td>账单核对（5.4）；对账差错的处理进度</td></tr><tr><td>每季</td><td>复盘合作：量、费率、新卡产品；谈联合活动，比如 vendor 出钱补贴返现</td></tr></tbody></table></div>
+<h2 id="s49">第七部分 统筹和复盘</h2>
+<p>前面几部分的指标，按日、周、月三种节奏看：日盯异常，周看两场仗，月算账。</p>
+<h3 id="s50">7.1 统一管的四件事</h3>
+<p>拉新、拉消费的策略同时在跑，最容易出问题的是落到同一个用户身上的动作互相打架。下面四件事要全平台统一管，不能各条线自己定：</p>
+<ul><li><strong>奖励不叠加</strong>：同一个用户同时够得上预热权益、活动返现、推荐奖励时，按事先定好的规则取高或限额，不能都拿。所有奖励合起来，不超过所在区域的上限。</li><li><strong>触达统一频控</strong>：几条线的 push、短信、站内信加起来，同一个人一周不超过一两次。排队按优先级，比如快过期的预热权益、卡上还有余额的召回排在前面。</li><li><strong>活动日历错开</strong>：预热、节点营销、类目加返、召回不撞在同一周，否则分不清增量是谁带来的（5.1 的对照组）。</li><li><strong>来源和口径统一</strong>：一个用户从哪来、开卡和首刷算在哪条线头上，全平台只有一套标记和口径（附录一），否则每条线都说人是自己拉来的。</li></ul>
+<h3 id="s51">7.2 看板</h3>
+<figure><img src="figs/fig-13.svg" alt="日盯异常，周看漏斗，月算账" width="1000" height="536" loading="lazy"><figcaption>图 13：日盯异常，周看漏斗，月算账</figcaption></figure>
+<div class="table-wrap"><table><thead><tr><th>频率</th><th>看什么</th><th>谁看</th></tr></thead><tbody><tr><td>每天</td><td>开卡数、授权成功率、回调延迟、充值失败率、营销费用日累计、新增欠款；任何一项突变就查</td><td>运营值班</td></tr><tr><td>每周</td><td>拉新：各入口的开卡数、每张卡成本、只开不刷比例（第三部分）；拉消费：激活率、首充率、首刷率、召回率（第四部分）；各策略的活动指标</td><td>运营、产品</td></tr><tr><td>每月</td><td>月消费卡数、月消费总金额、每月贡献、回本周期（第一部分）；vendor 账单；坏账</td><td>负责人、财务</td></tr></tbody></table></div>
+<p><strong>要系统给什么</strong>：</p>
+<ul><li>交易按入账时间、按卡汇总的消费额（技术篇 5.2）；</li><li>奖励单按规则汇总的营销费用（技术篇 6.3、8.1）；</li><li>申请单、卡的状态变化时间，算各步转化率（技术篇 4.2、4.3）。</li></ul>
+<h3 id="s52">7.3 异常排查</h3>
+<p>顺着图 04 的指标树一层层往下找，例子：</p>
+<ol><li><strong>月消费总金额比上月掉了 10%</strong>。是月消费卡数少了，还是每卡消费少了？</li><li><strong>月消费卡数少了</strong>。是新首刷的少了，还是留存的少了？新首刷少了的话，再看是开卡数少了，还是开出来的卡没刷起来。</li><li><strong>留存的少了</strong>。活跃 → 沉睡的比例上升了。这批沉睡的卡有什么共同点？</li><li><strong>它们集中在一家 vendor</strong>，最近被拒率突增。</li><li><strong>被拒原因集中在某一类商户</strong>：vendor 调了风控规则。找 vendor 对规则，同时给受影响的用户推替代方案。</li></ol>
+<p>每一层只问一个问题：「是哪一环掉了」。</p>
+<h3 id="s53">7.4 月报</h3>
+<p>月报 = 7.2 每月一行的指标和账（和上月、目标比）+ 每周一行的两场仗各环的变化 + 营销费用、薅羊毛拦截和 vendor 情况（授权成功率、故障、账单差异）。最后写下月要做的三件事，每件写清楚要动哪个指标、动多少。</p>
+<h2 id="s54">结语</h2>
+<p>U 卡的生意，说到底是一本单卡的账：</p>
+<ul><li><strong>开卡那一下是亏的</strong>：要靠卡一直刷下去才赚回来。</li><li><strong>账的大半在上线前就定了</strong>：做哪个区域、签哪家 vendor。</li><li><strong>上线后是两场仗</strong>：拉新把开卡数做上去，拉消费把卡变成持续刷的卡，最后都落到月消费总金额上。</li></ul>
+<p>四条最容易做错的：</p>
+<ul><li><strong>先签 vendor，再找用户</strong>：vendor 覆盖的区域和主业务的用户对不上，上线就没有低成本的站内入口。先选区域，再选 vendor。</li><li><strong>拉新冲开卡数，不看成本</strong>：每张卡的获客成本超过护栏，开得越多亏得越多。</li><li><strong>奖励在开卡那一刻就发</strong>：拉来的是薅羊毛的人。奖励放到激活、首刷或消费之后。</li><li><strong>返现给得太高、给得太久</strong>：超过「兑换差价率 + 分成率」，刷得越多亏得越多。高返现只做限时活动。</li></ul>
+<h2 id="s55">系列文章</h2>
+<ul><li><a href="../intro/index.html">入门篇《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》</a>：卡怎么转、钱怎么走，U 卡改了哪一段</li><li><a href="../tech/index.html">技术篇《刷 U 的背后：U 卡平台的技术方案》</a>：平台要搭哪些系统：接口、表、流程</li><li>运营篇《刷 U 的生意：U 卡平台怎么运营》（本文）</li></ul>
+<h2 id="s56">附录</h2>
+
+<h3 id="s57">附录一 指标口径</h3>
+<div class="table-wrap"><table><thead><tr><th>指标</th><th>定义</th><th>频率</th></tr></thead><tbody><tr><td>开卡数</td><td>当期开卡成功的卡数；按区域、入口拆</td><td>日、周</td></tr><tr><td>每张卡的获客成本</td><td>当期拉新花费（奖励、投放、vendor 开卡和 KYC，扣掉开卡费）÷ 当期开卡数；按区域、入口拆</td><td>周、月</td></tr><tr><td>成本护栏</td><td>区域上限 × 该区域的 30 天首刷率</td><td>月</td></tr><tr><td>只开不刷比例</td><td>当期开出的卡里，30 天内没有消费入账的比例</td><td>周</td></tr><tr><td>月消费总金额</td><td>当月入账的消费交易金额之和，扣掉当月入账的退款（卡币种）</td><td>月</td></tr><tr><td>月消费卡数</td><td>当月至少有一笔消费入账的卡</td><td>月</td></tr><tr><td>每卡月消费</td><td>月消费总金额 ÷ 月消费卡数</td><td>月</td></tr><tr><td>获客净成本</td><td>推荐奖励 + 开卡奖励 + 投放分摊 + vendor 开卡成本（含 KYC 审核）− 开卡费，按首刷用户平均；按区域、渠道拆</td><td>周、月</td></tr><tr><td>每月贡献</td><td>月消费总金额 ×（兑换差价率 + 分成率 − 返现率）</td><td>月</td></tr><tr><td>回本周期</td><td>获客净成本 ÷ 每张卡的每月贡献</td><td>月</td></tr><tr><td>KYC 通过率</td><td>当期提交 KYC 的申请里，审核通过的比例；按 vendor、区域、渠道拆</td><td>周</td></tr><tr><td>7 天激活率</td><td>当期开出的卡里，7 天内激活的比例</td><td>周</td></tr><tr><td>首充率</td><td>当期激活的卡里，7 天内有一笔充值成功的比例</td><td>周</td></tr><tr><td>7 天首刷率</td><td>当期激活的卡里，7 天内有第一笔消费入账的比例</td><td>周</td></tr><tr><td>30 天首刷率</td><td>当期开出的卡里，30 天内首刷的比例；按区域、入口拆</td><td>周</td></tr><tr><td>30 天、60 天留存</td><td>当期首刷的卡里，首刷后第 31～60 天（第 61～90 天）还有消费入账的比例</td><td>月</td></tr><tr><td>平均活跃月数</td><td>一批首刷的卡，从首刷到流失之间有消费入账的月数取平均；还没流失的按留存曲线估</td><td>季</td></tr><tr><td>授权成功率</td><td>授权批准笔数 ÷ 授权请求笔数</td><td>日</td></tr><tr><td>异常占比</td><td>一条规则或一个 KOL 带来的用户里，被风控标记为疑似薅羊毛的比例</td><td>日、周</td></tr><tr><td>沉睡卡</td><td>30～90 天没有消费入账的卡</td><td>月</td></tr><tr><td>召回率</td><td>月初沉睡的卡里，当月有消费入账的比例</td><td>月</td></tr><tr><td>迁移率</td><td>受影响 vendor 在评估时的活跃卡里，截止日前在新 vendor 开卡并首刷的比例</td><td>停服期间</td></tr><tr><td>欠款 30 天回收率</td><td>当期新增欠款里，30 天内收回的比例</td><td>月</td></tr></tbody></table></div>
+<p>各节「看什么」里的其他指标，按本表同类指标的口径算。</p>
+<h3 id="s58">附录二 术语</h3>
+<p>指标类的词（获客净成本、每月贡献、成本护栏、迁移率等）见附录一。</p>
+<div class="table-wrap"><table><thead><tr><th>术语</th><th>本文的意思</th></tr></thead><tbody><tr><td>首刷</td><td>一张卡的第一笔消费入账</td></tr><tr><td>交换费</td><td>刷卡时收单方付给发卡侧的那部分商户扣率，费率由卡组织定（1.2）</td></tr><tr><td>发卡行（BIN 方）</td><td>持牌发卡的银行，卡号段挂在它名下；U 卡里 vendor 通常和它合作发卡</td></tr><tr><td>备付金</td><td>平台存在 vendor 那里的钱，用户充值、发返现时从这里划（2.5）</td></tr><tr><td>北极星</td><td>全平台最终看的那一个指标，本文是月消费总金额</td></tr><tr><td>对照组</td><td>同类用户里随机留出、不参与活动的一部分，用来算活动的增量</td></tr><tr><td>观察期</td><td>奖励建单后先等一段时间再发，期间遇到退款就取消（5.2）</td></tr><tr><td>vendor</td><td>实际发卡、处理交易的合作方，平台不发卡</td></tr><tr><td>入门篇、技术篇</td><td>本系列的前两篇：《从刷卡到刷 U》《刷 U 的背后》</td></tr></tbody></table></div>
+</main>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a'));
+  var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});
+  var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function update(){
+    var cur=null;
+    for(var i=0;i<heads.length;i++){if(heads[i].getBoundingClientRect().top<=80)cur=heads[i];else break;}
+    links.forEach(function(a){a.classList.remove('active');});
+    if(cur){var a=byId[cur.id];a.classList.add('active');
+      var nav=document.querySelector('nav.toc');var r=a.getBoundingClientRect(),n=nav.getBoundingClientRect();
+      if(r.top<n.top)nav.scrollTop+=r.top-n.top-8;else if(r.bottom>n.bottom)nav.scrollTop+=r.bottom-n.bottom+8;}
+  }
+  document.addEventListener('scroll',update,{passive:true});update();
+  links.forEach(function(a){a.addEventListener('click',function(){if(window.innerWidth<=900)document.querySelector('nav.toc').classList.remove('open');});});
+})();
+</script>
+</body>
+</html>
