@@ -1,1 +1,1663 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-r6uumOEWFK8VHmr5OqmNDcn8K2gRtwU0h4V6UslkfVI=' 'sha256-7x9jeec90+b1hhUj/LbtvsqW/yvyg5sP4WrH9dUbyVM=' 'sha256-Ul6IBxjY4/TYjFKltiM5pDV/QY0u8bY90xbDHe3ATBI=' 'sha256-Dzvvu6gCbhM5RUfG17BuV6/Yxg6RsAIwcePSeFYRxME='; style-src 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src data:; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script>if (window.top !== window.self) { document.documentElement.style.display = "none"; }</script>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>加密资产资损档案 2010–2026</title>
+<meta name="description" content="2010–2026 年加密资产资损事件的数据、典型案例、攻击演进与防范框架，整理自公开报道与安全机构报告，取数截至 2026-11-06。">
+<meta property="og:type" content="article">
+<meta property="og:title" content="加密资产资损档案 2010–2026">
+<meta property="og:description" content="2010–2026 年加密资产资损事件的数据、典型案例、攻击演进与防范框架，整理自公开报道与安全机构报告，取数截至 2026-11-06。">
+<meta name="theme-color" content="#EDF0EE" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0E1313" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 2 4 7v8c0 7.5 5 13 12 15 7-2 12-7.5 12-15V7z' fill='%230F5F59'/%3E%3C/svg%3E">
+<style>
+:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+body{margin:0;padding:0}
+img{max-width:100%}
+[hidden]:not([hidden=until-found i]){display:none!important}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=Noto+Sans+SC:wght@400;500;700&family=Noto+Serif+SC:wght@700;900&display=swap">
+<style>
+:root{
+  --paper:#EDF0EE; --surface:#FFFFFF; --surface-2:#F5F7F5;
+  --ink:#15191A; --ink-2:#39433F; --muted:#5D6866; --faint:#8B9693;
+  --rule:#D2D8D5; --rule-2:#E3E8E5;
+  --accent:#0F5F59; --accent-2:#0B4A45; --accent-soft:#D6E7E4;
+  --crit:#A0211A; --crit-soft:#F3DEDB;
+  --warn:#835200; --warn-soft:#F2E6CE;
+  --bar:#2F8079; --bar-soft:#AFCFCA;
+  --shadow:0 1px 2px rgba(14,30,28,.06), 0 8px 24px -16px rgba(14,30,28,.28);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --paper:#0E1313; --surface:#161B1B; --surface-2:#1C2322;
+    --ink:#E4E9E7; --ink-2:#C3CCC9; --muted:#96A19E; --faint:#6F7B78;
+    --rule:#28312F; --rule-2:#202726;
+    --accent:#56B6AC; --accent-2:#7FCDC4; --accent-soft:#16332F;
+    --crit:#FF7D6E; --crit-soft:#3A1E1A;
+    --warn:#D9A84F; --warn-soft:#332714;
+    --bar:#3E9188; --bar-soft:#24433F;
+    --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 26px -18px rgba(0,0,0,.8);
+  }
+}
+:root[data-theme="dark"]{
+  --paper:#0E1313; --surface:#161B1B; --surface-2:#1C2322;
+  --ink:#E4E9E7; --ink-2:#C3CCC9; --muted:#96A19E; --faint:#6F7B78;
+  --rule:#28312F; --rule-2:#202726;
+  --accent:#56B6AC; --accent-2:#7FCDC4; --accent-soft:#16332F;
+  --crit:#FF7D6E; --crit-soft:#3A1E1A;
+  --warn:#D9A84F; --warn-soft:#332714;
+  --bar:#3E9188; --bar-soft:#24433F;
+  --shadow:0 1px 2px rgba(0,0,0,.4), 0 10px 26px -18px rgba(0,0,0,.8);
+}
+
+*{box-sizing:border-box}
+body{
+  margin:0; background:var(--paper); color:var(--ink);
+  font-family:"Noto Sans SC","PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  font-size:15px; line-height:1.75; -webkit-font-smoothing:antialiased;
+}
+h1,h2,h3,h4{font-family:"Noto Serif SC","Songti SC","Source Han Serif SC",Georgia,serif; text-wrap:pretty; margin:0}
+code,.mono,.num{font-family:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace}
+.num{font-variant-numeric:tabular-nums}
+a{color:var(--accent); text-underline-offset:3px; text-decoration-thickness:1px}
+a:hover{color:var(--accent-2)}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:3px}
+
+/* ---------- shell: left sidebar + full-width content ---------- */
+.layout{display:grid; grid-template-columns:240px minmax(0,1fr); min-height:100vh}
+.side{
+  position:sticky; top:env(safe-area-inset-top,0px); align-self:start;
+  height:100vh; height:100dvh; overflow-y:auto; overscroll-behavior:contain;
+  display:flex; flex-direction:column; gap:22px;
+  padding-block:28px 32px; padding-right:14px; padding-left:max(16px, env(safe-area-inset-left,0px));
+  background:var(--paper); border-right:1px solid var(--rule);
+  scrollbar-width:thin;
+}
+.side nav{display:flex; flex-direction:column; gap:16px}
+.side .grp{display:flex; flex-direction:column; gap:1px}
+.side .gl{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--faint); padding:0 10px 5px}
+.side a{
+  display:flex; gap:8px; align-items:baseline; padding:5px 10px; border-radius:6px;
+  font-size:13px; line-height:1.45; color:var(--ink-2); text-decoration:none;
+}
+.side a .k{flex:0 0 1.9em; font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--muted)}
+.side a.sub{font-size:12.5px; color:var(--muted)}
+.side a:hover{background:var(--surface-2); color:var(--ink)}
+.side a[aria-current="true"]{background:var(--accent-soft); color:var(--accent-2); font-weight:600}
+.side a[aria-current="true"] .k{color:var(--accent)}
+.wrap{min-width:0; padding-block:0 80px;
+  padding-left:clamp(16px, 3vw, 56px); padding-right:max(clamp(16px, 3vw, 56px), env(safe-area-inset-right,0px))}
+.prose{max-width:none}
+
+@media (max-width:900px){
+  .layout{display:block}
+  .side{
+    z-index:30; height:auto; overflow:visible; flex-direction:row; align-items:center; gap:12px;
+    padding-block:8px; padding-right:max(16px, env(safe-area-inset-right,0px));
+    background:color-mix(in srgb, var(--paper) 90%, transparent); backdrop-filter:blur(10px);
+    border-right:0; border-bottom:1px solid var(--rule);
+  }
+  .side nav{flex:1 1 auto; min-width:0; flex-direction:row; gap:2px; overflow-x:auto; scrollbar-width:none}
+  .side nav::-webkit-scrollbar{display:none}
+  .side .grp{flex-direction:row; gap:2px}
+  .side .gl, .side a .k{display:none}
+  .side a, .side a.sub{white-space:nowrap; font-size:12px; padding:4px 8px; color:var(--muted)}
+  section[id], h3[id]{scroll-margin-top:56px}
+}
+
+/* ---------- masthead ---------- */
+.mast{padding-block:52px 34px; border-bottom:2px solid var(--ink)}
+.kicker{
+  font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.16em;
+  text-transform:uppercase; color:var(--accent); margin-bottom:16px;
+}
+h1{font-size:clamp(30px,5.2vw,50px); font-weight:900; line-height:1.18; letter-spacing:-.01em}
+.dek{max-width:none; margin-top:18px; color:var(--ink-2); font-size:16px}
+.mast-meta{
+  margin-top:24px; display:flex; flex-wrap:wrap; gap:6px 22px;
+  font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--muted);
+}
+.mast-meta b{color:var(--ink-2); font-weight:600}
+
+/* ---------- sections ---------- */
+section{padding-block:44px; border-bottom:1px solid var(--rule)}
+section:last-of-type{border-bottom:0}
+.eyebrow{
+  font-family:"IBM Plex Mono",monospace; font-size:11px; letter-spacing:.14em;
+  color:var(--accent); text-transform:uppercase; margin-bottom:10px;
+}
+h2{font-size:clamp(22px,3.4vw,30px); font-weight:700; line-height:1.3}
+h3{font-size:18px; font-weight:700; margin-top:36px; margin-bottom:12px; line-height:1.4}
+h4{font-size:15px; font-weight:700; margin-top:24px; margin-bottom:8px}
+.sub{color:var(--muted); margin-top:10px; max-width:none}
+p{margin:14px 0}
+.prose ol,.prose ul{padding-left:1.3em; margin:14px 0}
+.prose li{margin:6px 0}
+strong{font-weight:700}
+em{font-style:normal; background:var(--accent-soft); padding:0 .25em; border-radius:2px}
+code{
+  font-size:.88em; background:var(--surface-2); border:1px solid var(--rule-2);
+  padding:.08em .34em; border-radius:4px;
+}
+
+/* ---------- callouts ---------- */
+.note{
+  margin:20px 0; padding:14px 16px; background:var(--surface); border:1px solid var(--rule);
+  border-left:3px solid var(--accent); border-radius:0 8px 8px 0; font-size:14.5px;
+}
+.note.red{border-left-color:var(--crit)}
+.note.amber{border-left-color:var(--warn)}
+.note p{margin:8px 0}
+.note p:first-child{margin-top:0}
+.note p:last-child{margin-bottom:0}
+.note .lead{font-weight:700}
+
+/* ---------- stat band ---------- */
+.stats{
+  margin:28px 0 8px; display:grid; gap:1px; background:var(--rule);
+  border:1px solid var(--rule); border-radius:10px; overflow:hidden;
+  grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+}
+.stat{background:var(--surface); padding:16px 16px 14px; display:flex; flex-direction:column; gap:5px}
+.stat .lbl{font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.1em;
+  text-transform:uppercase; color:var(--muted)}
+.stat .big{font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums;
+  font-size:26px; font-weight:600; line-height:1.1; color:var(--ink)}
+.stat .big.crit{color:var(--crit)}
+.stat .fine{font-size:12.5px; color:var(--muted); line-height:1.5}
+
+/* ---------- charts ---------- */
+.charts{display:grid; gap:22px; grid-template-columns:repeat(auto-fit,minmax(310px,1fr)); margin-top:28px}
+.chart{background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:16px 18px 14px}
+.chart h4{margin:0 0 2px; font-family:"Noto Sans SC",sans-serif; font-size:13.5px; font-weight:700}
+.chart .cap{font-size:11.5px; color:var(--muted); margin-bottom:14px}
+.rows{display:flex; flex-direction:column; gap:9px}
+.row{display:grid; grid-template-columns:66px 1fr; align-items:center; gap:10px}
+.row .yr{font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--muted); text-align:right}
+.track{position:relative; height:19px; display:flex; align-items:center; gap:7px}
+.fill{height:19px; background:var(--bar); border-radius:0 4px 4px 0; min-width:2px}
+.fill.est{background:repeating-linear-gradient(135deg,var(--bar-soft) 0 5px,transparent 5px 10px);
+  border:1px solid var(--bar-soft)}
+.val{font-family:"IBM Plex Mono",monospace; font-variant-numeric:tabular-nums;
+  font-size:11.5px; color:var(--ink-2); white-space:nowrap}
+.chart-foot{margin-top:12px; padding-top:10px; border-top:1px solid var(--rule-2);
+  font-size:11.5px; color:var(--muted)}
+
+/* ---------- tables ---------- */
+.tw{overflow-x:auto; margin:20px 0; border:1px solid var(--rule); border-radius:10px; background:var(--surface)}
+table{border-collapse:collapse; width:100%; font-size:13.5px; line-height:1.6}
+th,td{text-align:left; padding:9px 12px; vertical-align:top; border-bottom:1px solid var(--rule-2)}
+thead th{
+  position:sticky; top:0; z-index:2; background:var(--surface-2);
+  font-family:"IBM Plex Mono",monospace; font-size:10.5px; letter-spacing:.09em;
+  text-transform:uppercase; color:var(--muted); font-weight:600; white-space:nowrap;
+  border-bottom:1px solid var(--rule);
+}
+tbody tr:last-child td{border-bottom:0}
+tbody tr:hover{background:var(--surface-2)}
+td.t{white-space:nowrap; font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--muted)}
+td.amt{white-space:nowrap; font-variant-numeric:tabular-nums}
+td.n{white-space:nowrap; font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--accent); font-weight:600}
+.compact td,.compact th{padding:8px 12px}
+
+/* severity stripe */
+tr.s2 td:first-child{box-shadow:inset 3px 0 0 var(--crit)}
+tr.s1 td:first-child{box-shadow:inset 3px 0 0 var(--warn)}
+
+/* chips */
+.tag{
+  display:inline-block; font-size:11px; line-height:1.5; padding:1px 7px; border-radius:20px;
+  background:var(--surface-2); border:1px solid var(--rule); color:var(--muted); white-space:nowrap;
+}
+.tag.hi{background:var(--crit-soft); border-color:transparent; color:var(--crit); font-weight:600}
+.tag.mid{background:var(--warn-soft); border-color:transparent; color:var(--warn); font-weight:600}
+.tag.new{background:var(--accent-soft); border-color:transparent; color:var(--accent); font-weight:600}
+
+/* legend */
+.legend{display:flex; flex-wrap:wrap; gap:8px 18px; font-size:12px; color:var(--muted); margin:14px 0 0}
+.legend span{display:inline-flex; align-items:center; gap:6px}
+.sw{width:3px; height:13px; border-radius:2px; display:inline-block}
+
+/* ---------- filter bar ---------- */
+.filters{
+  display:flex; flex-wrap:wrap; gap:8px; align-items:center;
+  margin:22px 0 4px; padding:12px; background:var(--surface);
+  border:1px solid var(--rule); border-radius:10px;
+}
+.chip{
+  font:inherit; font-size:12.5px; cursor:pointer; padding:4px 11px; border-radius:20px;
+  background:var(--surface-2); border:1px solid var(--rule); color:var(--ink-2);
+}
+.chip:hover{border-color:var(--accent)}
+.chip[aria-pressed="true"]{background:var(--accent); border-color:var(--accent); color:var(--surface); font-weight:600}
+:root[data-theme="dark"] .chip[aria-pressed="true"],
+:root:not([data-theme="light"]) .chip[aria-pressed="true"]{color:#0E1313}
+@media (prefers-color-scheme: light){:root:not([data-theme="dark"]) .chip[aria-pressed="true"]{color:#fff}}
+#q{
+  font:inherit; font-size:13px; padding:5px 11px; border-radius:20px; min-width:170px; flex:1 1 170px;
+  background:var(--surface-2); border:1px solid var(--rule); color:var(--ink);
+}
+#q::placeholder{color:var(--faint)}
+.count{font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--muted); margin-left:auto}
+tr.era th{
+  background:var(--surface-2); font-family:"Noto Serif SC",serif; font-weight:700;
+  font-size:13px; color:var(--ink); letter-spacing:0; text-transform:none;
+  border-top:1px solid var(--rule); border-bottom:1px solid var(--rule); position:static;
+}
+tbody[hidden]{display:none}
+
+/* ---------- phases ---------- */
+.phases{margin:24px 0; border-left:2px solid var(--rule); padding-left:0}
+.phase{display:grid; grid-template-columns:34px 1fr; gap:14px; padding:0 0 20px 16px; position:relative}
+.phase:last-child{padding-bottom:0}
+.phase::before{
+  content:""; position:absolute; left:-6px; top:7px; width:10px; height:10px; border-radius:50%;
+  background:var(--paper); border:2px solid var(--accent);
+}
+.phase.now::before{background:var(--crit); border-color:var(--crit)}
+.pn{font-family:"IBM Plex Mono",monospace; font-size:11px; color:var(--muted); padding-top:2px; white-space:nowrap}
+.pb h4{margin:0 0 3px; font-size:15px}
+.pb .pcase{font-size:12.5px; color:var(--muted); font-family:"IBM Plex Mono",monospace}
+.pb .pfix{font-size:13.5px; color:var(--ink-2); margin-top:5px}
+.pb .pfix b{color:var(--accent); font-weight:600}
+
+/* ---------- layer stack ---------- */
+.stack{display:flex; flex-direction:column; gap:1px; background:var(--rule);
+  border:1px solid var(--rule); border-radius:10px; overflow:hidden; margin:24px 0}
+.layer{background:var(--surface); padding:13px 16px; display:grid;
+  grid-template-columns:30px 118px 1fr; gap:14px; align-items:baseline}
+.layer .ln{font-family:"IBM Plex Mono",monospace; font-size:13px; color:var(--accent); font-weight:600}
+.layer .lt{font-weight:700; font-size:14.5px}
+.layer .ld{font-size:13px; color:var(--muted)}
+.layer .ld b{color:var(--crit); font-weight:600}
+
+/* ---------- ranked list ---------- */
+.ranked{display:flex; flex-direction:column; gap:1px; background:var(--rule);
+  border:1px solid var(--rule); border-radius:10px; overflow:hidden; margin:22px 0}
+.rank{background:var(--surface); padding:14px 16px; display:grid;
+  grid-template-columns:30px 1fr; gap:14px}
+.rank .rn{font-family:"IBM Plex Mono",monospace; font-size:19px; font-weight:600; color:var(--accent); line-height:1.2}
+.rank .rt{font-weight:700; margin-bottom:3px}
+.rank .rw{font-size:13px; color:var(--muted)}
+
+/* ---------- misc ---------- */
+.why{display:grid; gap:16px; margin:22px 0}
+.why > div{background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:15px 17px}
+.why h4{margin:0 0 6px; font-family:"Noto Sans SC",sans-serif; font-size:14.5px}
+.why p{margin:0; font-size:13.5px; color:var(--ink-2)}
+.srcs{font-size:13px}
+.srcs td{line-height:1.8}
+.foot{padding-block:32px 0; font-size:12.5px; color:var(--muted); max-width:none}
+
+@media (max-width:640px){
+  .layer{grid-template-columns:26px 1fr; row-gap:2px}
+  .layer .ld{grid-column:2}
+  .phase{grid-template-columns:1fr; gap:2px}
+  .mast{padding-block:34px 26px}
+  section{padding-block:34px}
+}
+/* ---------- opening: stories ---------- */
+.stories{display:grid; gap:16px; margin:24px 0;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr))}
+.story{background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:16px 18px 14px}
+.story .sh{display:flex; flex-wrap:wrap; gap:6px 12px; align-items:baseline; margin-bottom:6px}
+.story .sh > div{flex:1 1 200px}
+.story .layer-tag{align-self:flex-start; margin-left:auto}
+.story .sn{font-family:"IBM Plex Mono",monospace; font-size:20px; font-weight:600; color:var(--crit); line-height:1}
+.story h4{margin:0; font-size:16px; line-height:1.45}
+.story .sm{font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--muted); margin-top:2px}
+.story .got{margin:8px 0 2px; padding:7px 10px; background:var(--crit-soft); border-radius:6px; font-size:13.5px; color:var(--ink)}
+.story .got b{color:var(--crit)}
+.story .alike{margin-top:12px; padding-top:8px; border-top:1px dashed var(--rule); font-size:12.5px; color:var(--muted); line-height:1.65}
+.story dl{margin:0}
+.story dt{font-size:11.5px; letter-spacing:.06em; color:var(--accent); font-weight:700; margin-top:12px}
+.story dd{margin:3px 0 0; font-size:13.5px; color:var(--ink-2); line-height:1.7}
+.story dd.us{color:var(--ink); border-left:2px solid var(--crit); padding-left:10px}
+.era-tbl td:nth-child(2){white-space:nowrap}
+details.more{margin:18px 0 0; background:var(--surface); border:1px solid var(--rule); border-radius:10px; padding:12px 16px}
+details.more summary{cursor:pointer; font-size:13.5px; color:var(--accent); font-weight:600}
+details.more .phases{margin:18px 0 6px}
+.gloss td:first-child{white-space:nowrap; width:1%}
+.gloss .en{font-weight:400; font-size:11.5px; color:var(--muted)}
+.stats.eight{grid-template-columns:repeat(4,1fr)}
+@media (max-width:900px){.stats.eight{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1500px){.stories{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.pies .pie-row{display:flex; align-items:center; gap:18px; flex-wrap:wrap}
+.donut{width:150px; height:150px; flex:0 0 150px}
+.donut .d-big{font-family:"IBM Plex Mono",monospace; font-size:22px; font-weight:600; fill:var(--ink)}
+.donut .d-small{font-size:10px; fill:var(--muted)}
+.pie-legend{list-style:none; margin:0; padding:0; flex:1 1 200px; min-width:200px; display:flex; flex-direction:column; gap:10px; font-size:13px}
+.pie-legend li{display:flex; gap:8px; align-items:flex-start}
+.pie-legend i{flex:0 0 10px; width:10px; height:10px; border-radius:2px; margin-top:6px}
+.pie-legend .lg{flex:1 1 auto; min-width:0; line-height:1.55}
+.pie-legend b{font-family:"IBM Plex Mono",monospace; margin-right:6px}
+.pie-legend small{display:block; font-size:11.5px; color:var(--muted)}
+.punch{margin:16px 0 4px; font-size:17px; font-weight:700; line-height:1.7}
+.punch span{display:block}
+.vs td:first-child{white-space:nowrap; font-weight:700}
+.vs td.w3{color:var(--ink)}
+.vs td.w3 b{color:var(--crit)}
+/* ---------- skill template ---------- */
+.skill{margin:20px 0; border:1px solid var(--rule); border-radius:10px; background:var(--surface); overflow:hidden}
+.skill-bar{display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px;
+  padding:8px 12px; background:var(--surface-2); border-bottom:1px solid var(--rule)}
+.skill-name{font-family:"IBM Plex Mono",monospace; font-size:11.5px; color:var(--muted)}
+.skill pre{margin:0; padding:14px 16px; overflow-x:auto; max-height:460px; font-size:12.5px; line-height:1.7; color:var(--ink-2)}
+.skill pre code{background:none; border:0; padding:0; font-size:inherit; white-space:pre}
+@media (prefers-reduced-motion:reduce){*{transition:none!important; animation:none!important}}
+</style>
+</head>
+<body>
+<div class="layout">
+<aside class="side">
+  <nav aria-label="目录">
+      <div class="grp"><div class="gl">开篇</div>
+        <a href="#s0"><span class="k">§0</span>怎么读</a>
+        <a href="#hook"><span class="k">①</span>被黑了会怎样</a>
+        <a href="#w"><span class="k">②</span>为什么比 Web2 重</a>
+        <a href="#st"><span class="k">③</span>六个故事</a>
+        <a href="#q4"><span class="k">④</span>设计时问四句话</a>
+        <a href="#skill" class="sub"><span class="k">↳</span>四问 AI skill</a>
+      </div>
+      <div class="grp"><div class="gl">证据</div>
+        <a href="#s1"><span class="k">§1</span>损失分布与趋势</a>
+        <a href="#s2"><span class="k">§2</span>事件清单</a>
+        <a href="#s3"><span class="k">§3</span>攻击演进</a>
+        <a href="#s4"><span class="k">§4</span>六条规律</a>
+      </div>
+      <div class="grp"><div class="gl">防范</div>
+        <a href="#s5"><span class="k">§5</span>防范框架</a>
+        <a href="#s6"><span class="k">§6</span>落地细则</a>
+        <a href="#s7"><span class="k">§7</span>五件事排序</a>
+        <a href="#s8"><span class="k">§8</span>三个误判</a>
+      </div>
+      <div class="grp"><div class="gl">附录</div>
+        <a href="#s9"><span class="k">§9</span>统计口径</a>
+        <a href="#gloss"><span class="k">附</span>名词解释</a>
+        <a href="#src"><span class="k">附</span>主要来源</a>
+      </div>
+  </nav>
+</aside>
+
+<div class="wrap" id="top">
+
+<div class="mast">
+  <div class="kicker">Incident Archive · 2010 → 2026</div>
+  <h1>加密资产资损事件<br>2010–2026 演进与防范体系</h1>
+  <p class="dek">先讲<strong>被黑了会怎样、为什么比 Web2 重、防线是怎么被绕过的、平台该怎么办</strong>；后面是全部证据：历年数据、事件清单、演进与规律、防范框架和细则。</p>
+  <div class="mast-meta">
+    <span>取数 <b>2026-11-06</b>（10–11 月事件已并入）</span>
+    <span>清单 <b>92 行 · 逾 100 起</b></span>
+    <span>细则 <b>50 条 + 附 6 条</b></span>
+    <span>来源 <b>慢雾 · Chainalysis · CertiK · PeckShield · Hacken · TRM · Elliptic · BlockSec · Check Point · Block Engineering · ScamSniffer · Halborn · Blockaid 等</b></span>
+  </div>
+</div>
+
+<div class="note amber" style="margin-top:28px">
+  <p class="lead">阅读须知</p>
+  <p>本文整理自公开报道与安全机构报告，取数截至 2026-11-06。2026 年下半年的多起事件仍在调查中，金额、根因与归因（包括对朝鲜关联团伙的归因）多来自事发后数日内的初步分析或媒体报道，之后可能修订。引用时请以各事件的原始来源为准。</p>
+  <p>文中对具体机构的描述均基于公开资料，不代表对任何机构的评价或指控。§5–§7 的防范框架与控制清单是行业参考做法，不代表任何机构的现状或承诺，也不构成法律、合规或投资建议。</p>
+</div>
+
+<section id="s0">
+  <div class="eyebrow">§0</div>
+  <h2>怎么读</h2>
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>章</th><th>内容</th><th>给谁</th></tr></thead>
+      <tbody>
+        <tr><td class="n">开篇 ①–④</td><td>被黑了会怎样 → 为什么比 Web2 重 → 防线怎么被绕过 → 平台该怎么办（附四问 AI skill 通用模板）</td><td>所有人，15 分钟读完</td></tr>
+        <tr><td class="n">§1–§2</td><td>损失分布与趋势 + 精选事件清单（按年，含小额）</td><td>需要事实底座的人</td></tr>
+        <tr><td class="n">§3–§4</td><td>攻击演进三个时期 + 六条规律</td><td>做威胁建模、写设计文档的人</td></tr>
+        <tr><td class="n">§5–§6</td><td>防范框架 + 落地细则</td><td>做方案与排期的人</td></tr>
+        <tr><td class="n">§7–§8</td><td>只能做五件事时的排序、最常见的误判</td><td>决策者</td></tr>
+        <tr><td class="n">§9</td><td>统计口径差异</td><td>要引用数字的人</td></tr>
+        <tr><td class="n">附</td><td>名词解释 28 个（社工、地址投毒、归集、所见即所签、熔断等）</td><td>遇到看不懂的词时查</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="hook">
+  <div class="eyebrow">开篇 ①</div>
+  <h2>被黑了会怎样</h2>
+  <p class="sub">2010 年以来公开披露的资损事件 <strong>2,351 起、约 $456.5 亿</strong>（慢雾）。其中交易所只占起数的 8%，<strong>却拿走了 46% 的钱</strong>。下面八个数字，按第一次听的人最先会问的顺序排列：<strong>上排是后果，下排是原因和与支付机构的关系</strong>。</p>
+
+  <div class="stats eight">
+    <div class="stat">
+      <div class="lbl">能有多严重</div>
+      <div class="big crit">$63<span style="font-size:15px;color:var(--muted)">亿</span></div>
+      <div class="fine">Binance 2026-10-29，<b>一个晚上约 4 小时</b>。是 2016 年孟加拉央行被盗 $8,100 万的 <b>78 倍</b></div>
+    </div>
+    <div class="stat">
+      <div class="lbl">会越来越严重吗</div>
+      <div class="big crit">30<span style="font-size:15px;color:var(--muted)">倍</span></div>
+      <div class="fine">"当年最大的一笔"从 2023 年的 $2 亿涨到 2026 年的 $63 亿；2023→2025 年事件起数却腰斩</div>
+    </div>
+    <div class="stat">
+      <div class="lbl">有多快</div>
+      <div class="big crit">128<span style="font-size:15px;color:var(--muted)">秒</span></div>
+      <div class="fine">Drift 2026-04 被抽走 <b>$2.85 亿</b>，从第一笔到抽空。任何人工审批都来不及</div>
+    </div>
+    <div class="stat">
+      <div class="lbl">追得回来吗</div>
+      <div class="big crit">≈0.3<span style="font-size:15px;color:var(--muted)">%</span></div>
+      <div class="fine">Bitget 被盗 $3.5–3.9 亿，两周后被冻结的只有 <b>约 $110 万</b>，其余已洗走</div>
+    </div>
+    <div class="stat">
+      <div class="lbl">谁来赔</div>
+      <div class="big">98<span style="font-size:15px;color:var(--muted)">%</span></div>
+      <div class="fine">没有保险兜底，<b>平台自己掏钱</b>：Binance 10-31 前补回 98% 受影响资产；Bitget 动用保护基金，再用公司资本补到 $3 亿以上</div>
+    </div>
+    <div class="stat">
+      <div class="lbl">是代码 bug 吗</div>
+      <div class="big">80<span style="font-size:15px;color:var(--muted)">%</span></div>
+      <div class="fine">五个来源的中位数：<b>约八成损失来自链下</b>，人、私钥、电脑、第三方系统；代码漏洞只占约两成（见 §1.1）</div>
+    </div>
+    <div class="stat">
+      <div class="lbl">谁干的</div>
+      <div class="big">57<span style="font-size:15px;color:var(--muted)">次</span></div>
+      <div class="fine">Binance 自述至少挨过 57 次疑似朝鲜攻击。2025 年朝鲜关联失窃 <b>$20.2 亿</b></div>
+    </div>
+    <div class="stat">
+      <div class="lbl">支付机构会被盯上吗</div>
+      <div class="big">3<span style="font-size:15px;color:var(--muted)">家</span></div>
+      <div class="fine">支付机构 CoinsPaid、Alphapo、Coinsbuy 先后被盗，合计约 <b>$1 亿</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="w">
+  <div class="eyebrow">开篇 ②</div>
+  <h2>为什么比 Web2 重得多</h2>
+  <p class="punch"><span>Web2 被黑，丢的多半是数据，钱还有机会追回。</span><span>Web3 被黑，丢的直接是钱，几分钟内就再也拿不回来。</span></p>
+  <p class="sub">Equifax 2017 年泄露 1.47 亿人的个人信息，丢的是数据；Binance 2026 年一个晚上 $63 亿，丢的是钱。</p>
+
+  <div class="note red">
+    <p class="lead">根本原因只有一个：Web3 没有中间人</p>
+    <p>在 Web2，钱记在银行的账上，转账是向银行<strong>发一个请求</strong>，银行、清算所、卡组织都可以拦下、延迟、退回。在 Web3，<strong>签名就是转账</strong>：网络只验证签名对不对，不问这笔钱该不该转，也没有人能叫停。</p>
+  </div>
+
+  <div class="note amber">
+    <p class="lead">Web2 里离 Web3 最近的一次：2016 年孟加拉央行被盗</p>
+    <p>黑客进入孟加拉央行的系统，通过 SWIFT 发出 35 笔转账指令，要从它在纽约联储的账户转走 <strong>$9.51 亿</strong>。他们选在孟加拉的周末动手，打印 SWIFT 报文的打印机也"恰好"坏了，员工到周日修好才发现；发出止付时，纽约又进入了周末。</p>
+    <p>即便如此，大部分钱还是被拦下了：据事后复盘，30 笔因收款地址里的 "Jupiter" 撞上制裁名单被纽约联储拦截；1 笔 $2,000 万转斯里兰卡的，中间行发现收款人把 "Foundation" 拼成了 "Fundation"，追问后作废。真正被偷走的是 4 笔、<strong>$8,100 万</strong>，经菲律宾赌场洗走。美国司法部 2018 年的起诉书把它归到朝鲜黑客名下。</p>
+    <p><strong>同样的攻击放到链上</strong>：没有中间行，没有制裁筛查，也没有人会因为一个拼写错误打电话来问。$9.51 亿会一笔不少地转走。</p>
+  </div>
+
+  <h3>没有中间人，带来五个直接后果</h3>
+  <div class="tw">
+    <table class="vs">
+      <thead><tr><th></th><th>Web2（银行、电商、传统支付）</th><th>Web3（链上资产）</th></tr></thead>
+      <tbody>
+        <tr><td>能不能撤回</td><td>有清算窗口，可以拦截、冲正、拒付</td><td class="w3">上链即终局，<b>没有撤回键</b>。只有 USDT / USDC 这类发行方能冻结，比特币、以太坊转走就追不回</td></tr>
+        <tr><td>有多少时间</td><td>跨行清算以小时到天计，有人工复核的余地</td><td class="w3">以秒到小时计：Coldcard 7,000 多个地址 <b>41 分钟</b>扫完；全年 7×24，攻击常挑深夜和周末</td></tr>
+        <tr><td>谁来兜底</td><td>银行、卡组织、保险、存款保障</td><td class="w3"><b>只有平台自己</b>：CoinDCX 1,599 万 USDT 由公司吸收</td></tr>
+        <tr><td>赃款怎么变现</td><td>要钱骡、要实名账户，链条长、容易被截</td><td class="w3">跨链、混币、换成门罗币，<b>几小时洗完</b>（Coinsbuy 攻击者直接换 Monero）</td></tr>
+        <tr><td>谁在看</td><td>事件可以几个月不对外披露</td><td class="w3">每一笔钱的去向<b>全网实时可查</b>：CoinDCX 否认被盗，链上侦探几小时内贴出转账记录</td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>同一个 bug，两种后果</h3>
+  <div class="tw">
+    <table class="compact vs">
+      <thead><tr><th>疏忽</th><th>在 Web2</th><th>在 Web3</th></tr></thead>
+      <tbody>
+        <tr><td>越权：用 A 的登录态操作 B 的账户</td><td>看到别人的订单，属于数据泄露</td><td class="w3"><b>把 B 的钱提走</b>，追不回</td></tr>
+        <tr><td>重复回调没做幂等</td><td>重复记一笔账，对账时冲正</td><td class="w3"><b>重复退款、重复出款</b>，钱已经转到链上</td></tr>
+        <tr><td>金额或精度算错</td><td>对账发现后冲正</td><td class="w3">多付的币已经在别人钱包里</td></tr>
+        <tr><td>收款地址被改</td><td>银行账户实名，可追可冻</td><td class="w3">地址不实名，<b>转错一次就永久丢失</b></td></tr>
+        <tr><td>校验时字段为空就跳过</td><td>产生一条脏数据</td><td class="w3"><b>没付钱的订单被当成已付款</b>，货发了、账入了</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note red">
+    <p class="lead">加密支付机构正好站在中间</p>
+    <p>这类机构的系统一头是 Web2 的商户接口、运营后台和法币渠道，另一头是链上的钱。<strong>用 Web2 的习惯写代码，承担的是 Web3 的后果。</strong>在这里，那个"可以叫停的中间人"只能是平台自己的代码和系统限制。</p>
+  </div>
+</section>
+
+<section id="st">
+  <div class="eyebrow">开篇 ③</div>
+  <h2>防线是怎么被绕过的：六个故事</h2>
+  <p class="sub">这些公司大多有安全团队、有风控、有多签。<strong>没有一起是因为"没做安全"，都是因为防线默认了某件事一定成立。</strong>每张卡片都写出了那个"默认"；右上角标的是被打穿的那一层，编号对应 §5 的防范框架，六张卡片覆盖了全部五层和贯穿项。</p>
+  <p class="sub" style="margin-top:6px">怎么选的：只选中心化平台的业务形态（支付机构、交易所、热钱包、充值地址），不选合约、跨链桥这类 DeFi 特有的；每个故事打穿不同的一层，按时间排列，金额从 $3,730 万的支付机构到 $63 亿的史上最大。</p>
+
+  <div class="stories">
+    <article class="story">
+      <div class="sh"><span class="sn">1</span><div><h4>Mt.Gox：被偷了两年多，账上一直是平的</h4><div class="sm">2011–2014 · 交易所 · 约 63 万 BTC 被盗</div></div><span class="tag hi layer-tag">打穿 ④ 观测层</span></div>
+      <div class="got">攻击者拿到的是：一个被复制走的热钱包私钥文件，以及<b>之后两年多没人对账的时间</b></div>
+      <dl>
+        <dt>发生了什么</dt>
+        <dd>2011 年 9 月，Mt.Gox 热钱包的私钥文件被人整个复制走。此后两年多，盗贼隔一阵就把热钱包里能动的币转走，到 2013 年年中累计约 <strong>63 万 BTC</strong>。交易所照常营业，直到 2014 年崩盘；事后调查显示，交易所直到崩盘前都没有发现主体失窃。</dd>
+        <dt>防线默认了什么</dt>
+        <dd><strong>默认"数据库里的余额就是真实余额"。</strong>没有人拿链上的真实余额去对账面余额，账上的数字一直"正常"，钱早就不在了。</dd>
+        <dt>对平台意味着什么</dt>
+        <dd class="us">"账平"要以链上真实余额为准：链上、渠道、账本三方每天对一次，差异当天就要有人知道、当天定位到单笔。没对上的那一天，就是损失开始累积的那一天。</dd>
+      </dl>
+      <div class="alike">类似案例：Coldcard 2026（随机数缺陷潜伏五年无人发现）· CoinDCX 2026（"停用"钱包里堆积的用户充值一年后被扫走，事前没人盯）</div>
+    </article>
+
+    <article class="story">
+      <div class="sh"><span class="sn">2</span><div><h4>CoinsPaid：一个高薪 offer，换走 3,730 万美元</h4><div class="sm">2023-07 · 支付机构 · $3,730 万</div></div><span class="tag hi layer-tag">打穿 ① 身份层</span></div>
+      <div class="got">攻击者拿到的是：一名员工的<b>合法身份</b>，和他那台电脑</div>
+      <dl>
+        <dt>发生了什么</dt>
+        <dd>攻击者花了 6 个月研究这家公司，然后给一名员工发了高薪工作邀请。面试过程中让他装了一个程序，那就是木马。攻击者借这台电脑，造出公司系统认可的出款授权请求，把钱转走。半年后又被打了一次（$750 万）。</dd>
+        <dt>防线默认了什么</dt>
+        <dd><strong>默认"内部合法身份发出的请求就可信"。</strong>全程没有利用任何系统漏洞，请求确实是从内部合法身份发出的，授权也齐全。</dd>
+        <dt>对平台意味着什么</dt>
+        <dd class="us">支付机构的出款、退款、提现如果只验"请求合法"，攻击者拿到一个内部身份就畅通无阻。招聘、面试、外包发来的文件，都是入口。</dd>
+      </dl>
+      <div class="alike">类似案例：Ronin 2022（假 LinkedIn 招聘拿到 5 个验证者私钥）· Radiant 2024（假前同事发 PDF 木马）· Coinbase 2025（据其披露，外包客服被收买）</div>
+    </article>
+
+    <article class="story">
+      <div class="sh"><span class="sn">3</span><div><h4>Bybit：签名的人看到的是假画面</h4><div class="sm">2025-02 · 交易所 · $14.6 亿</div></div><span class="tag hi layer-tag">打穿 ③ 执行层</span></div>
+      <div class="got">攻击者拿到的是：签名人<b>眼前的那个页面</b>：第三方 Safe 的签名界面</div>
+      <dl>
+        <dt>发生了什么</dt>
+        <dd>Bybit 用第三方 Safe 的多签钱包，大额转账要几个人一起签。攻击者先黑进 Safe 一名开发者的电脑，往签名网页里塞了一段代码。签名的人看到的是一笔正常的内部调拨，实际签下去的是"把钱包控制权交出去"。</dd>
+        <dt>防线默认了什么</dt>
+        <dd><strong>默认"签名人看到的页面就是要签的内容"。</strong>每个签名人都认真看了，但大家看的是同一个被篡改的页面。多人批准挡不住"所有人看到的都是假的"。</dd>
+        <dt>对平台意味着什么</dt>
+        <dd class="us">后台审批页显示的内容，和真正执行的内容是不是同一份数据？审批时要看到完整的收款地址、金额和链，而不是一个流水号。第三方工具也是资金链路的一部分。</dd>
+      </dl>
+      <div class="alike">类似案例：WazirX 2024（托管方界面显示与实际待签内容不一致，首例）· Radiant 2024（签名界面显示正常，多名签名者同时中招）</div>
+    </article>
+
+    <article class="story">
+      <div class="sh"><span class="sn">4</span><div><h4>Bitget：私钥没丢，钱照样被提走</h4><div class="sm">2026-09 · 交易所 · $3.5–3.9 亿</div></div><span class="tag hi layer-tag">打穿 ② 授权层</span></div>
+      <div class="got">攻击者拿到的是：负责发起提现的<b>那台生产服务器</b>，不是私钥</div>
+      <dl>
+        <dt>发生了什么</dt>
+        <dd>据公开调查，攻击者先利用一款第三方安全产品的漏洞，读到一个明文写在环境变量里的数据库密码；再冒用员工身份进入另一个管理后台，最后控制了负责发起提现的生产服务器。它伪造风控参数，走公司正常的提现流程，签名机照常签名。</dd>
+        <dt>防线默认了什么</dt>
+        <dd><strong>默认"从正确的服务器发来的请求就该签"。</strong>私钥和冷钱包都安全，签名机只认请求来源，不问这笔钱该不该出。用户提现关掉之后，签名服务又跑了两个半小时才停。</dd>
+        <dt>对平台意味着什么</dt>
+        <dd class="us">私钥安全 ≠ 资金安全。密码和密钥不能明文放在配置或环境变量里；风控结论不能由发请求的一方自己带过来；安全产品本身也会被攻破。</dd>
+      </dl>
+      <div class="alike">类似案例：Drift 2026（真实签名人被诱导预签，阈值下调后直接执行）· KelpDAO 2026（伪造跨链事件，桥照常放行）· Coinsbuy 2026（支付机构，团队判断私钥未泄漏）</div>
+    </article>
+
+    <article class="story">
+      <div class="sh"><span class="sn">5</span><div><h4>Binance：一次假面试，一晚 63 亿美元</h4><div class="sm">2026-10-29 · 交易所 · 约 $63 亿（史上最大）</div></div><span class="tag hi layer-tag">打穿 ⑥ 贯穿项：人与终端</span></div>
+      <div class="got">攻击者拿到的是：三名工程师的电脑，最后是<b>能控制热钱包的签名系统</b></div>
+      <dl>
+        <dt>发生了什么</dt>
+        <dd>据 Binance 自述与调查方的初步归因，攻击者（被归因为朝鲜关联团伙）冒充猎头，给一名做钱包系统的工程师面了两轮，然后发来一份"编程作业"。作业就是木马，公司的安全软件没发现。黑客从这台笔记本出发，用内部工具接管了另外两名同事的电脑，最终摸到能控制热钱包的系统。当晚约 4 小时，10 条链上的热钱包被搬空；约 $30 亿稳定币被发行方冻结，比特币、以太坊这类原生币追不回来。</dd>
+        <dt>防线默认了什么</dt>
+        <dd><strong>默认"员工电脑是可信的，安全软件能发现木马"。</strong>木马没被发现；一台电脑能通到同事的电脑，再通到签名系统，每一步用的都是真实员工的真实权限。</dd>
+        <dt>对平台意味着什么</dt>
+        <dd class="us">每个工程师的电脑都是资金系统的一部分。不要在工作电脑上运行陌生人发来的代码、作业、安装包。能碰到出款的权限要少、要分散、要有人复核。</dd>
+      </dl>
+      <div class="alike">类似案例：Ronin 2022、CoinsPaid 2023（同样是假招聘）· BitoPro 2025（运维员工被社工，云会话令牌被接管）· Munchables 2024（朝鲜背景开发者本人就是雇员）</div>
+    </article>
+
+    <article class="story">
+      <div class="sh"><span class="sn">6</span><div><h4>Mercado Bitcoin：宣布"已控制"之后，又被偷了 4 小时</h4><div class="sm">2026-11-02 · 巴西交易所 · $4,860 万</div></div><span class="tag hi layer-tag">打穿 ⑤ 止损层</span></div>
+      <div class="got">攻击者拿到的是：管理客户充值地址的系统，以及<b>宣布"已控制"之后的 4 个小时</b></div>
+      <dl>
+        <dt>发生了什么</dt>
+        <dd>攻击者进入了管理客户充值地址的系统。交易所在 12:56（UTC）对外宣布"已控制"，但链上记录显示，之后近 4 个小时里，36,042 个客户的充值地址被一个个扫空。</dd>
+        <dt>防线默认了什么</dt>
+        <dd><strong>默认"关掉入口就等于止住了"。</strong>关掉的是看得见的入口，后台还在跑的任务没有停。"控制住了"是一个判断，不是一个核实过的事实。</dd>
+        <dt>对平台意味着什么</dt>
+        <dd class="us">出事时，"已控制"只看一个指标：钱有没有停止往外流。充值归集、退款、提现、内部调拨这些后台任务，都要能一键全停，而且演练过。</dd>
+      </dl>
+      <div class="alike">类似案例：Bitget 2026（停了用户提现，签名服务又跑了 2.5 小时）· Drift 2026（128 秒抽空，人工来不及）</div>
+    </article>
+  </div>
+
+  <p class="prose" style="font-size:13px;color:var(--muted)">六起事件里，攻击者拿到的都是<strong>系统本来就信任的东西</strong>：私钥文件、员工身份、页面、服务器、电脑，还有时间。下一节的四个问题，就是用来把这些"默认"一条条翻出来的。</p>
+</section>
+
+<section id="q4">
+  <div class="eyebrow">开篇 ④</div>
+  <h2>该怎么办：设计时问自己四句话</h2>
+  <p class="sub">写任何和钱有关的功能，设计完、提测前，用这四个问题过一遍。每个问题专门翻出上一节里的一种"默认"。答不上来的地方，就是下一个故事的开头。</p>
+  <div class="ranked">
+    <div class="rank"><div class="rn">1</div><div>
+      <div class="rt">如果攻击者已经在内网、手里有一个合法账号，这道防线还管用吗？</div>
+      <div class="rw">翻出的默认："合法身份发出的请求就可信"。CoinsPaid、Binance 的攻击者全程用的是真实员工的身份</div></div></div>
+    <div class="rank"><div class="rn">2</div><div>
+      <div class="rt">钱已经转出去了，多久能知道？多久能让它停下？</div>
+      <div class="rw">翻出的默认："账上的数就是真的""关掉入口就止住了"。Mt.Gox 被抽了两年多才暴露；Mercado Bitcoin 宣布控制后又流了 4 小时</div></div></div>
+    <div class="rank"><div class="rn">3</div><div>
+      <div class="rt">有没有哪一个人、或者哪一台电脑，能独自把这件事从头做到尾？</div>
+      <div class="rw">翻出的默认："员工的电脑是可信的"。Binance 从一台工程师笔记本出发，一路通到签名系统</div></div></div>
+    <div class="rank"><div class="rn">4</div><div>
+      <div class="rt">请求完全合法、账号完全真实、签名完全有效时，它还拦得住吗？</div>
+      <div class="rw">翻出的默认："页面上看到的就是要签的""从正确的服务器来就该签"。Bybit、Bitget 的每一笔都是"合法"签出去的</div></div></div>
+  </div>
+  <div class="note red">
+    <p class="lead">第 4 题能答"能"的，只有四类控制</p>
+    <p>金额与速度上限 · 冷却期 · 多人批准（每个人从独立通道看到完整内容，否则就是 Bybit） · 换一条通道再确认一次。其余检查验的都是"请求是否合法"，而故事里的大多数攻击，恰恰是用合法请求完成的。</p>
+  </div>
+
+  <h3>以退款功能为例</h3>
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>问题</th><th>放到退款上，要能答出来的</th></tr></thead>
+      <tbody>
+        <tr><td class="n">1</td><td>拿到一个运营后台账号，能不能给任意订单发起退款？退款金额和收款地址是从哪里来的，请求方能不能自己填？</td></tr>
+        <tr><td class="n">2</td><td>今天退款总额突然是平时的 10 倍，多少分钟内有人知道？有没有一个开关能立刻停掉所有退款，包括后台任务和重试？</td></tr>
+        <tr><td class="n">3</td><td>同一个人能不能既改商户的退款收款地址，又批准这笔退款？</td></tr>
+        <tr><td class="n">4</td><td>每一步都合法的前提下，单笔、单日、单商户的退款有没有系统强制的上限？超过上限会不会自动停下，而不是靠人看到？</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose" style="font-size:13px;color:var(--muted)">把"退款"换成"提现""出款""修改收款地址"，同样四问再过一遍。</p>
+
+  <h3 id="skill">把四问装进 AI 助手</h3>
+  <p class="prose"><strong>建议每位工程师都把四问加进自己的 AI 编码助手 skill。</strong>四问只有在每次改动资金逻辑时都被问到才有用，靠人记不住。装进 skill 之后，写设计、做评审、提测前，AI 会按四问逐题检查这次改动，并标出答不上来的地方。下面是一份通用模板，可按自己的业务增删检查项。</p>
+  <div class="prose">
+    <ol>
+      <li>新建 skill 文件：Claude Code 放在 <code>~/.claude/skills/fund-four-questions/SKILL.md</code>，对所有项目生效；其他 AI 助手放进各自的规则文件。</li>
+      <li>复制下面的模板全文，粘贴保存。检查项可以增删，四个问题本身建议保留。</li>
+      <li>找一个资金相关的改动试一次，对 AI 说"用资金四问检查这次改动"。合格的回答应该逐题给出结论、代码位置和缺口。</li>
+    </ol>
+  </div>
+  <div class="skill">
+    <div class="skill-bar"><span class="skill-name">SKILL.md · fund-four-questions</span><button type="button" class="chip" id="copy-skill">复制全文</button></div>
+    <pre id="skill-text"><code>---
+name: fund-four-questions
+description: 资金四问。设计、评审或修改任何会让资金流动的功能时使用：出款、退款、提现、充值入账、归集、结算、修改收款或提款地址、调整限额或审批阈值、接入新的资金类下游接口。写设计文档、拆任务、代码评审、提测前触发；只改展示、不改变资金状态的改动不必触发。
+---
+
+# 资金四问
+
+写完设计、提测前、评审资金相关代码时，对这次改动逐题作答。答不上来的题，就是要补的控制，或者要去问的人。
+
+## 四个问题
+
+1. 内鬼题：如果攻击者已经在内网、手里有一个合法账号，这道防线还管用吗？
+   - 身份（用户、商户、账户标识）是否只取自登录态或验过签的上下文，而不是请求体？
+   - 金额、收款地址、币种是否由服务端从可信数据得出？请求方能不能自己填？
+   - 二次验证（交易密码、TOTP、短信或邮箱验证码）验的人，是不是这笔钱的主人？验证码是否原子消费、不能重放？
+2. 止损题：钱已经转出去了，多久能知道？多久能让它停下？
+   - 有没有按金额或频率的异常告警，能在分钟级发现？
+   - 有没有一个开关能停掉这条资金路径，包括后台任务、定时任务和重试？
+3. 单点题：有没有哪一个人、或者哪一台电脑，能独自把这件事从头做到尾？
+   - 改收款地址和批准出款，能不能由同一个账号完成？
+   - 审批页展示的是完整意图（主体、资产、金额、目的地址、链），还是只有流水号？
+4. 合法请求题：请求完全合法、账号完全真实、签名完全有效时，它还拦得住吗？
+   - 只有四类控制能答"能"：金额与速度上限、冷却期、多人批准（每人从独立通道看到完整内容）、换一条通道再确认。
+   - 写出单笔、单日、单主体上限的具体数字；答不出数字，按"没有上限"处理。
+
+## 同时检查的危险写法
+
+- 字段为空、依赖超时或下游报错时直接放行。资金判断一律失败即拒绝。
+- 回调、重试、消息重复投递没有幂等，可能重复出款或重复退款。
+- 风险分、"已审核"这类放行结论由调用方传进来。
+- 降级或备用路径的校验比主路径弱。
+- 金额用浮点数计算，或比较金额时没按数值比较（例如 Java 里用 equals 比较 BigDecimal）。
+
+## 输出格式
+
+每一题输出四项：结论（能 / 不能 / 不确定）、依据（代码位置 文件:行号、配置项或文档）、缺口与建议、需要谁确认。
+"不确定"要写出还缺哪条证据，不能当成"能"。
+
+## 边界
+
+- 只做分析和提问，不执行出款、退款、改地址、改限额等操作，也不调用生产资金接口。
+- 结论以代码和生产配置为准，不以文档描述或调用方的说法为准。
+</code></pre>
+  </div>
+  <div class="note amber">
+    <p class="lead">两点提醒</p>
+    <p><strong>skill 本身就是 AI 的配置，也是攻击面</strong>（规律 6、细则 6.2）。粘贴前先通读一遍；从聊天工具或别处转贴的版本，留意有没有夹带看不见的字符或多出来的指令。团队共用的版本放进代码仓库时，按生产代码评审。</p>
+    <p><strong>AI 的回答是提醒，不是结论。</strong>四问的答案要由人确认，尤其是第 4 题的上限数字。</p>
+  </div>
+</section>
+
+<section id="s1">
+  <div class="eyebrow">§1</div>
+  <h2>损失分布与趋势</h2>
+  <div class="note amber">
+    <p class="lead">⚠ 本节是统计数字，先看口径（详见 §9）</p>
+    <p>同一时段的"损失总额"，不同机构能差 2 倍以上（2026 上半年：慢雾 $9.56 亿，汇总口径 $22.1 亿）。<strong>任何用单一来源的年度数字做的风险决策都是不可靠的</strong>——本文所有数字都标了来源，请连来源一起引用。</p>
+  </div>
+
+  <h3>1.1 钱是怎么丢的：最常见的手法与最常被打的对象</h3>
+  <p class="prose"><strong>按起数，代码与协议漏洞是最常见的手法（约 45%），DeFi 协议是最常被打的对象（约 57%）。</strong>但只看起数会低估中心化平台的风险，见下方红框。</p>
+
+  <div class="charts pies">
+    <div class="chart">
+      <h4>攻击手法分布（按起数）</h4>
+      <div class="cap">五个来源的中位数，归一到 100%</div>
+      <div class="pie-row">
+        <svg class="donut" viewBox="0 0 160 160" role="img" aria-label="代码与协议漏洞 45%"><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--bar)" stroke-dasharray="152.68 186.61" stroke-dashoffset="0.00" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--crit)" stroke-dasharray="118.75 220.54" stroke-dashoffset="-152.68" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--warn)" stroke-dasharray="67.86 271.43" stroke-dashoffset="-271.43" transform="rotate(-90 80 80)"/><text x="80" y="78" text-anchor="middle" class="d-big">45%</text><text x="80" y="98" text-anchor="middle" class="d-small">代码与协议漏洞</text></svg>
+        <ul class="pie-legend">
+          <li><i style="background:var(--bar)"></i><div class="lg"><b>45%</b>代码与协议漏洞<small>各来源 33%–68%</small></div></li>
+          <li><i style="background:var(--crit)"></i><div class="lg"><b>35%</b>私钥、账户与基础设施失陷<small>各来源 11%–56%</small></div></li>
+          <li><i style="background:var(--warn)"></i><div class="lg"><b>20%</b>社工、钓鱼与诈骗<small>各来源 13%–24%</small></div></li>
+        </ul>
+      </div>
+    </div>
+    <div class="chart">
+      <h4>被攻击的对象（按起数）</h4>
+      <div class="cap">两个来源的平均值，归一到 100%</div>
+      <div class="pie-row">
+        <svg class="donut" viewBox="0 0 160 160" role="img" aria-label="DeFi 协议 57%"><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--bar)" stroke-dasharray="193.40 145.90" stroke-dashoffset="0.00" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--crit)" stroke-dasharray="88.22 251.08" stroke-dashoffset="-193.40" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--warn)" stroke-dasharray="30.54 308.76" stroke-dashoffset="-281.61" transform="rotate(-90 80 80)"/><circle r="54" cx="80" cy="80" fill="none" stroke-width="26" style="stroke:var(--bar-soft)" stroke-dasharray="27.14 312.15" stroke-dashoffset="-312.15" transform="rotate(-90 80 80)"/><text x="80" y="78" text-anchor="middle" class="d-big">57%</text><text x="80" y="98" text-anchor="middle" class="d-small">DeFi 协议</text></svg>
+        <ul class="pie-legend">
+          <li><i style="background:var(--bar)"></i><div class="lg"><b>57%</b>DeFi 协议与链上项目<small>慢雾 79% · 本页清单 34%</small></div></li>
+          <li><i style="background:var(--crit)"></i><div class="lg"><b>26%</b>交易所、支付机构等中心化平台<small>慢雾 11% · 本页清单 41%</small></div></li>
+          <li><i style="background:var(--warn)"></i><div class="lg"><b>9%</b>跨链桥<small>慢雾 6% · 本页清单 13%</small></div></li>
+          <li><i style="background:var(--bar-soft)"></i><div class="lg"><b>8%</b>钱包与个人用户<small>慢雾 4% · 本页清单 11%</small></div></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="note red">
+    <p class="lead">换成按金额看，结论正好反过来</p>
+    <p>交易所只占慢雾全部 2,351 起的 <strong>8%，却占全部损失的 46%</strong>；五家机构的中位数显示，<strong>约 80% 的损失来自链下</strong>（人、私钥、电脑、第三方系统），代码漏洞只占约 20%。起数说明"什么最常见"，金额说明"防御该投在哪"——两者冲突时，按金额投。</p>
+  </div>
+
+  <details class="more">
+    <summary>展开：各来源的原始数字与换算方法</summary>
+    <p class="prose" style="font-size:13px">各家分类口径不同，先映射到同一组类别；"其他"或未列出的类别剔除后，按已知类别归一；每一类取各来源的中位数，再整体归一到 100%；"被攻击的对象"只有两个来源，取平均。时段也不同（2024 至 2026，慢雾与本页清单为全历史），所以这里只看结构，不看绝对值。本页清单是为覆盖各类手法挑出来的，不是随机样本，只作为来源之一。</p>
+    <div class="tw"><table class="compact">
+      <thead><tr><th>攻击手法（按起数）</th><th>时段</th><th>代码与协议</th><th>私钥·账户·基础设施</th><th>社工·钓鱼·诈骗</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>慢雾</td><td class="t">全历史</td><td class="amt">48.5%</td><td class="amt">27.1%</td><td class="amt">24.4%</td><td>只公开前 10 类（1,449 / 2,351 起）：合约漏洞、智能合约漏洞、闪电贷、价格操纵归代码；账户失陷、私钥泄露、钱包被盗归私钥；Rug Pull、诈骗、钓鱼归诈骗</td></tr>
+        <tr><td>CertiK</td><td class="t">2026 H1</td><td class="amt">68.0%</td><td class="amt">11.0%</td><td class="amt">21.0%</td><td>代码漏洞 204 起、钱包失陷 33 起、钓鱼 63 起（共 344 起中已列出的 300 起）</td></tr>
+        <tr><td>TRM</td><td class="t">2025</td><td class="amt">63.1%</td><td class="amt">36.9%</td><td class="amt">—</td><td>代码漏洞 52 起 + 协议攻击 25 起，基础设施攻击 45 起；未单列钓鱼</td></tr>
+        <tr><td>Halborn</td><td class="t">2024</td><td class="amt">43.5%</td><td class="amt">55.6%</td><td class="amt">—</td><td>链下事件占 56.5%，其中账户失陷占全部事件 55.6%；未单列钓鱼</td></tr>
+        <tr><td>本页清单</td><td class="t">2010–2026</td><td class="amt">33.3%</td><td class="amt">53.3%</td><td class="amt">13.3%</td><td>105 起，按每行第一个标签归类；不含无损失与汇总行</td></tr>
+        <tr><td><strong>中位数 → 归一</strong></td><td></td><td class="amt"><strong>45%</strong></td><td class="amt"><strong>35%</strong></td><td class="amt"><strong>20%</strong></td><td>中位数 48.5 / 36.9 / 21.0，归一后</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tw"><table class="compact">
+      <thead><tr><th>被攻击的对象（按起数）</th><th>时段</th><th>DeFi 与链上项目</th><th>中心化平台</th><th>跨链桥</th><th>钱包与个人</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>慢雾</td><td class="t">全历史</td><td class="amt">79.0%</td><td class="amt">11.2%</td><td class="amt">5.5%</td><td class="amt">4.3%</td><td>按目标分类：交易所 189、跨链桥 93、钱包 72，各条公链生态合计 1,334 归 DeFi；NFT、公链本身与"其他"共 663 起剔除（已知 1,688 / 2,351 起）</td></tr>
+        <tr><td>本页清单</td><td class="t">2010–2026</td><td class="amt">34.3%</td><td class="amt">41.0%</td><td class="amt">13.3%</td><td class="amt">11.4%</td><td>105 起逐条归类。清单按"与中心化支付、交易平台相关"挑选，中心化平台明显偏多</td></tr>
+        <tr><td><strong>平均</strong></td><td></td><td class="amt"><strong>57%</strong></td><td class="amt"><strong>26%</strong></td><td class="amt"><strong>9%</strong></td><td class="amt"><strong>8%</strong></td><td>只有两个来源且分歧大，比例只作参考；慢雾样本更有代表性</td></tr>
+      </tbody>
+    </table></div>
+    <div class="tw"><table class="compact">
+      <thead><tr><th>根因（按金额，上方红框与开篇①的依据）</th><th>时段</th><th>链上：代码与协议</th><th>链下</th><th>说明</th></tr></thead>
+      <tbody>
+        <tr><td>TRM</td><td class="t">2025</td><td class="amt">22.2%</td><td class="amt">77.8%</td><td>代码漏洞 12.1% + 协议攻击 9.6%，基础设施攻击 76%（$22 亿）；其余 2.3% 剔除</td></tr>
+        <tr><td>Halborn</td><td class="t">2024</td><td class="amt">19.5%</td><td class="amt">80.5%</td><td>链下事件占损失 80.5%</td></tr>
+        <tr><td>Hacken</td><td class="t">2026 Q3</td><td class="amt">19.3%</td><td class="amt">80.7%</td><td>智能合约攻击 $2.28 亿，占 $11.8 亿</td></tr>
+        <tr><td>CertiK</td><td class="t">2026 H1</td><td class="amt">15.7%</td><td class="amt">84.3%</td><td>代码漏洞 11.5%，钱包失陷 33.8% + 钓鱼 27.8%；其余 26.9% 剔除</td></tr>
+        <tr><td>本页清单</td><td class="t">2010–2026</td><td class="amt">20.7%</td><td class="amt">79.3%</td><td>按金额；不含 7 行没有美元金额的事件（Mt.Gox、The DAO 等）</td></tr>
+        <tr><td><strong>中位数</strong></td><td></td><td class="amt"><strong>20%</strong></td><td class="amt"><strong>80%</strong></td><td>中位数 19.5 / 80.5</td></tr>
+      </tbody>
+    </table></div>
+  </details>
+
+  <h3>1.2 历年：起数腰斩，单笔暴涨</h3>
+  <p class="prose"><strong>2023 年起数见顶后两年腰斩，同期"当年最大的一笔"却从 $2 亿涨到 $63 亿，三年涨了 30 倍。</strong>防守确实在进步：2025 年钓鱼 drainer 造成的损失下降 83%，零散的小攻击越来越难得手。攻击者分成了两群：大量机会型的打小目标，少数国家级团伙集中打最值钱的目标——交易所、支付机构、托管方。</p>
+  <p class="prose" style="font-size:13px;color:var(--muted)">年度数据来自慢雾，本文取到的慢雾年度报告从 2021 年起；2010–2020 年的事件见 §2 清单。</p>
+  <div class="charts">
+    <div class="chart">
+      <h4>每年事件起数</h4>
+      <div class="cap">单位：起 · 慢雾</div>
+      <div class="rows">
+        <div class="row"><span class="yr">2021</span><div class="track"><div class="fill" style="width:49.8%"></div><span class="val">231</span></div></div>
+        <div class="row"><span class="yr">2022</span><div class="track"><div class="fill" style="width:65.3%"></div><span class="val">303</span></div></div>
+        <div class="row"><span class="yr">2023</span><div class="track"><div class="fill" style="width:100%"></div><span class="val">464</span></div></div>
+        <div class="row"><span class="yr">2024</span><div class="track"><div class="fill" style="width:88.4%"></div><span class="val">410</span></div></div>
+        <div class="row"><span class="yr">2025</span><div class="track"><div class="fill" style="width:43.1%"></div><span class="val">200</span></div></div>
+        <div class="row"><span class="yr">2026</span><div class="track"><div class="fill est" style="width:39.2%"></div><span class="val">182 <span style="color:var(--muted)">仅上半年</span></span></div></div>
+      </div>
+      <div class="chart-foot">2026 年只有上半年数据，全年起数很可能回升。</div>
+    </div>
+    <div class="chart">
+      <h4>当年最大的一笔</h4>
+      <div class="cap">单位：亿美元 · 本页清单中当年金额最大的一起</div>
+      <div class="rows">
+        <div class="row"><span class="yr">2021</span><div class="track"><div class="fill" style="width:9.7%"></div><span class="val">6.11 <span style="color:var(--muted)">Poly Network</span></span></div></div>
+        <div class="row"><span class="yr">2022</span><div class="track"><div class="fill" style="width:9.9%"></div><span class="val">6.25 <span style="color:var(--muted)">Ronin</span></span></div></div>
+        <div class="row"><span class="yr">2023</span><div class="track"><div class="fill" style="width:3.2%"></div><span class="val">2.0 <span style="color:var(--muted)">Mixin</span></span></div></div>
+        <div class="row"><span class="yr">2024</span><div class="track"><div class="fill" style="width:4.8%"></div><span class="val">3.05 <span style="color:var(--muted)">DMM Bitcoin</span></span></div></div>
+        <div class="row"><span class="yr">2025</span><div class="track"><div class="fill" style="width:23.2%"></div><span class="val">14.6 <span style="color:var(--muted)">Bybit</span></span></div></div>
+        <div class="row"><span class="yr">2026</span><div class="track"><div class="fill" style="width:100%; background:var(--crit)"></div><span class="val">63 <span style="color:var(--muted)">Binance</span></span></div></div>
+      </div>
+      <div class="chart-foot">2021–2022 年最大一笔约 $6 亿，2023 年回落到 $2 亿；2024 年 $3.05 亿，2025、2026 年各涨约 4–5 倍。</div>
+    </div>
+  </div>
+
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>年份</th><th>起数</th><th>损失</th><th>当年最大一笔</th><th>关键结构变化</th></tr></thead>
+      <tbody>
+        <tr><td class="n">2021</td><td class="amt num">231</td><td class="amt num">&gt;$98 亿※</td><td>Poly Network $6.11 亿</td><td>DeFi/DApp 170 起，占七成——攻击面从交易所转向协议</td></tr>
+        <tr><td class="n">2022</td><td class="amt num">303</td><td class="amt num">$37.77 亿</td><td>Ronin $6.25 亿</td><td><strong>跨链桥年</strong>：Ronin / Wormhole / BNB Bridge / Nomad 四起占近 $17 亿</td></tr>
+        <tr><td class="n">2023</td><td class="amt num">464</td><td class="amt num">$24.86 亿</td><td>Mixin $2 亿</td><td>起数峰值；<strong>凭据与社工上位</strong>，Lazarus 转打中心化目标</td></tr>
+        <tr><td class="n">2024</td><td class="amt num">410</td><td class="amt num">$20.13 亿</td><td>DMM Bitcoin $3.05 亿</td><td>个人钱包失陷占被盗总额 <strong>44%</strong>（2022 年仅 7.3%，Chainalysis）</td></tr>
+        <tr><td class="n">2025</td><td class="amt num">200</td><td class="amt num">$29.35 亿</td><td>Bybit $14.6 亿</td><td>起数腰斩、金额 +46%——<strong>单点巨额化</strong>；Bybit 约是当年平均单起损失的 100 倍</td></tr>
+        <tr><td class="n">2026 H1</td><td class="amt num">182</td><td class="amt num">$9.56 亿</td><td>KelpDAO $2.92 亿</td><td>对比 2025 上半年：起数 +50%、单均 −73%——上半年看似重新碎片化</td></tr>
+        <tr class="s2"><td class="n">2026 1–10 月 ※</td><td class="amt">—</td><td class="amt num">≈$86 亿</td><td><strong>Binance ~$63 亿</strong></td><td><strong>下半年三起把全年拉回极端</strong>：Bitget $3.5–3.9 亿、Liquid Network $3.2 亿（9 月，后返还 $2.85 亿）、Binance（10 月）。前 10 起占 92.3%</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose" style="font-size:13px;color:var(--muted)">※ 与慢雾不同口径：2021 的 $98 亿含诈骗 / 跑路；2026 1–10 月为 PeckShield 未扣冻结的总额，仅示量级。</p>
+  <div class="note red">
+    <p class="lead">对平台的含义</p>
+    <p>"今年出事的少了"不代表风险小了。<strong>真正该问的是：如果那一笔落到自己头上，最多能丢多少？</strong>这个数字必须由系统硬性限制（限额、冷却、多人批准），而不是靠"概率很低"。</p>
+  </div>
+
+  <h3>1.3 2026 全年逐月（CertiK 同一口径，截至 11-06）</h3>
+  <p class="prose"><strong>每月 52–96 起，下半年略有上升；金额由三个尖峰决定</strong>：4 月 Drift + KelpDAO，9 月 Bitget + Liquid Network，10 月 Binance。只看上半年会得出"碎片化"的结论，放到全年看，金额集中度反而更高。</p>
+
+  <div class="charts">
+    <div class="chart">
+      <h4>每月事件起数</h4>
+      <div class="cap">单位：起 · CertiK</div>
+      <div class="rows">
+        <div class="row"><span class="yr">1 月</span><div class="track"><div class="fill" style="width:58.3%"></div><span class="val">56</span></div></div>
+        <div class="row"><span class="yr">2 月</span><div class="track"><div class="fill" style="width:54.2%"></div><span class="val">52</span></div></div>
+        <div class="row"><span class="yr">3 月</span><div class="track"><div class="fill" style="width:79.2%"></div><span class="val">76</span></div></div>
+        <div class="row"><span class="yr">4 月</span><div class="track"><div class="fill" style="width:77.1%"></div><span class="val">74</span></div></div>
+        <div class="row"><span class="yr">5 月</span><div class="track"><div class="fill" style="width:72.9%"></div><span class="val">70</span></div></div>
+        <div class="row"><span class="yr">6 月</span><div class="track"><div class="fill" style="width:81.3%"></div><span class="val">78</span></div></div>
+        <div class="row"><span class="yr">7 月</span><div class="track"><div class="fill" style="width:78.1%"></div><span class="val">75</span></div></div>
+        <div class="row"><span class="yr">8 月</span><div class="track"><div class="fill" style="width:87.5%"></div><span class="val">84</span></div></div>
+        <div class="row"><span class="yr">9 月</span><div class="track"><div class="fill" style="width:100%"></div><span class="val">96</span></div></div>
+        <div class="row"><span class="yr">10 月</span><div class="track"><div class="fill" style="width:99%"></div><span class="val">95</span></div></div>
+        <div class="row"><span class="yr">11 月</span><div class="track"><div class="fill est" style="width:11.5%"></div><span class="val">11 <span style="color:var(--muted)">至 11-06</span></span></div></div>
+      </div>
+      <div class="chart-foot">1–10 月合计 756 起。CertiK 计数口径比慢雾宽（同为 H1，CertiK 406 起、慢雾 182 起），两家的起数不能混用。</div>
+    </div>
+
+    <div class="chart">
+      <h4>每月损失（扣除冻结 / 返还后）</h4>
+      <div class="cap">单位：亿美元 · CertiK 调整后口径</div>
+      <div class="rows">
+        <div class="row"><span class="yr">1 月</span><div class="track"><div class="fill" style="width:11.2%"></div><span class="val">4.11</span></div></div>
+        <div class="row"><span class="yr">2 月</span><div class="track"><div class="fill" style="width:1.3%"></div><span class="val">0.49</span></div></div>
+        <div class="row"><span class="yr">3 月</span><div class="track"><div class="fill" style="width:3.9%"></div><span class="val">1.41</span></div></div>
+        <div class="row"><span class="yr">4 月</span><div class="track"><div class="fill" style="width:17.5%"></div><span class="val">6.40</span></div></div>
+        <div class="row"><span class="yr">5 月</span><div class="track"><div class="fill" style="width:1.8%"></div><span class="val">0.66</span></div></div>
+        <div class="row"><span class="yr">6 月</span><div class="track"><div class="fill" style="width:2.4%"></div><span class="val">0.88</span></div></div>
+        <div class="row"><span class="yr">7 月</span><div class="track"><div class="fill" style="width:7.2%"></div><span class="val">2.65</span></div></div>
+        <div class="row"><span class="yr">8 月</span><div class="track"><div class="fill" style="width:3.4%"></div><span class="val">1.26</span></div></div>
+        <div class="row"><span class="yr">9 月</span><div class="track"><div class="fill" style="width:13.3%"></div><span class="val">4.88</span></div></div>
+        <div class="row"><span class="yr">10 月</span><div class="track"><div class="fill" style="width:100%"></div><span class="val">36.6 <span style="color:var(--muted)">总额 65.4</span></span></div></div>
+        <div class="row"><span class="yr">11 月</span><div class="track"><div class="fill est" style="width:4.7%"></div><span class="val">1.72 <span style="color:var(--muted)">至 11-06</span></span></div></div>
+      </div>
+      <div class="chart-foot">CertiK 月表只给调整后口径。10 月总额 $65.4 亿，冻结与返还约 $29 亿后为 $36.6 亿；1 月–11-06 调整后合计约 $61 亿。</div>
+    </div>
+  </div>
+
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>季度</th><th>起数</th><th>总额</th><th>调整后</th><th>主要事件</th></tr></thead>
+      <tbody>
+        <tr><td class="n">Q1</td><td class="amt num">184</td><td class="amt">—</td><td class="amt num">$6.01 亿</td><td>Step Finance、Truebit、Resolv、BtcTurk</td></tr>
+        <tr><td class="n">Q2</td><td class="amt num">222</td><td class="amt num">$8.22 亿</td><td class="amt num">$7.94 亿</td><td>Drift $2.85 亿、KelpDAO $2.92 亿</td></tr>
+        <tr class="s1"><td class="n">Q3</td><td class="amt num">255</td><td class="amt num">$12.8 亿</td><td class="amt num">$8.79 亿</td><td>Bitget、Liquid Network、Coldcard、Tectonic（待核实）</td></tr>
+        <tr class="s2"><td class="n">Q4 至 11-06</td><td class="amt num">106</td><td class="amt num">≈$67.2 亿</td><td class="amt num">$38.3 亿</td><td>Binance $63.4 亿、CoinDCX、Mercado Bitcoin、CryptoBills（待核实）</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose" style="font-size:13px;color:var(--muted)">Q1 与 Q4 的起数、调整后金额由 CertiK 月表相加得出；Q1 总额看板未给。Hacken 的 Q3 口径为 107 起 / $11.8 亿，其中 <strong>77% 来自被攻陷的供应商与开发工具、已披露未部署的修复、审计范围外的基础设施</strong>。</p>
+
+</section>
+
+<section id="s2">
+  <div class="eyebrow">§2</div>
+  <h2>事件清单：精选 92 起（2010–2026）</h2>
+  <p class="sub">慢雾库全量 2,351 起无法在一份文档列尽（全量见 <a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">hacked.slowmist.io</a>）。下表的取法是：<strong>覆盖所有出现过的"攻击模式"</strong>，并保留每种模式的首发案例与小额案例——<strong>小额事件往往是新手法的首次公开亮相</strong>，约 $17.5 万的 AI agent 注入比 $2 亿的重复剧本更值得看。按年分组，组名标出它属于 §3 的哪个时期。标签可多选，显示命中任一标签的事件。</p>
+
+  <div class="filters">
+    <button class="chip" data-tag="key" aria-pressed="false" type="button">私钥与凭据</button>
+    <button class="chip" data-tag="auth" aria-pressed="false" type="button">授权与签名</button>
+    <button class="chip" data-tag="code" aria-pressed="false" type="button">合约与数值</button>
+    <button class="chip" data-tag="chain" aria-pressed="false" type="button">供应链</button>
+    <button class="chip" data-tag="human" aria-pressed="false" type="button">社工与人</button>
+    <button class="chip" data-tag="infra" aria-pressed="false" type="button">第三方与基础设施</button>
+    <button class="chip" data-tag="bridge" aria-pressed="false" type="button">跨链桥</button>
+    <button class="chip" data-tag="oracle" aria-pressed="false" type="button">价格源与治理</button>
+    <input id="q" type="search" placeholder="搜索事件、根因、关键词…" aria-label="搜索事件清单">
+    <span class="count" id="count">92 / 92</span>
+  </div>
+
+  <div class="legend">
+    <span><i class="sw" style="background:var(--crit)"></i>最值得逐字读：与支付机构业务同构，或打穿方式最典型</span>
+    <span><i class="sw" style="background:var(--warn)"></i>该模式的定义性案例</span>
+  </div>
+
+  <div class="tw">
+    <table id="inv">
+      <thead><tr><th>时间</th><th>事件</th><th>损失</th><th>根因</th><th>模式</th></tr></thead>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2010–2019 · 时期一 代码与钱包：协议漏洞、热钱包</th></tr>
+        <tr class="s1" data-tags="code"><td class="t">2010-08-15</td><td><strong>比特币协议本身</strong>（价值溢出事件）</td><td class="amt">凭空生成 <strong>1,844 亿 BTC</strong><br><span style="color:var(--muted)">链分叉作废，无实际损失</span></td><td>交易校验<strong>没考虑多个输出金额相加后溢出</strong>，区块 74638 被全网接受；5 小时内发布修复，新链在区块 74691 反超后作废（CVE-2010-5139）</td><td><span class="tag mid">数值溢出 · 第一起</span></td></tr>
+        <tr data-tags="key human"><td class="t">2011–2014</td><td><strong>Mt.Gox</strong></td><td class="amt">约 63 万 BTC 被盗<br><span style="color:var(--muted)">总缺口约 85 万 BTC</span></td><td>2011-09 热钱包私钥被复制，此后两年多被持续抽走，直到 2014 年破产才暴露</td><td><span class="tag mid">无对账</span></td></tr>
+        <tr data-tags="code"><td class="t">2016-06</td><td>The DAO</td><td class="amt">360 万 ETH</td><td>重入</td><td><span class="tag">合约逻辑</span></td></tr>
+        <tr data-tags="key infra"><td class="t">2016-08</td><td>Bitfinex</td><td class="amt">119,756 BTC</td><td>多签托管方案配置</td><td><span class="tag">多签实现</span></td></tr>
+        <tr class="s1" data-tags="code auth"><td class="t">2017-07</td><td>Parity 多签</td><td class="amt">153,037 ETH</td><td>库合约 <code>initWallet</code> 可被任意调用</td><td><span class="tag mid">特权函数无白名单</span></td></tr>
+        <tr data-tags="code"><td class="t">2017-11</td><td>Parity 冻结</td><td class="amt">513,000 ETH</td><td>误触 <code>kill</code> 冻结全部资产</td><td><span class="tag">不可逆操作无护栏</span></td></tr>
+        <tr class="s1" data-tags="human key"><td class="t">2018-01</td><td><strong>Coincheck</strong></td><td class="amt">~$5.34 亿</td><td>钓鱼邮件 → 恶意软件 → 热钱包</td><td><span class="tag mid">人是入口</span></td></tr>
+        <tr data-tags="key"><td class="t">2018-02/06/09</td><td>BitGrail / Bithumb / Zaif</td><td class="amt">$1.7 亿 / $3,100 万 / $6,000 万</td><td>热钱包与内控</td><td><span class="tag">冷热分层缺失</span></td></tr>
+        <tr class="s1" data-tags="key auth"><td class="t">2019-05</td><td><strong>Binance</strong></td><td class="amt">7,000 BTC（~$4,000 万）</td><td>API key + 2FA + 钓鱼组合，<strong>绕过风控放行</strong></td><td><span class="tag mid">凭据组合拳</span></td></tr>
+        <tr class="s1" data-tags="key infra"><td class="t">2019-11</td><td><strong>Upbit</strong></td><td class="amt">342,000 ETH（~$4,900 万）</td><td>冷热调拨过程中被劫</td><td><span class="tag mid">调拨窗口是薄弱期</span></td></tr>
+      </tbody>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2020–2021 · 时期一 代码与钱包：DeFi 组合性与治理</th></tr>
+        <tr data-tags="oracle code"><td class="t">2020-02</td><td>bZx</td><td class="amt">$95 万</td><td><strong>闪电贷首次实战</strong></td><td><span class="tag">无成本资金杠杆</span></td></tr>
+        <tr data-tags="code"><td class="t">2020-04</td><td>Lendf.me</td><td class="amt">$2,500 万</td><td>ERC-777 回调重入</td><td><span class="tag">代币标准交互</span></td></tr>
+        <tr data-tags="key"><td class="t">2020-09</td><td>KuCoin</td><td class="amt">~$2.81 亿</td><td>热钱包私钥泄漏（约 84% 追回）</td><td><span class="tag">私钥泄漏</span></td></tr>
+        <tr data-tags="oracle"><td class="t">2020-10</td><td>Harvest Finance</td><td class="amt">$2,400 万</td><td>闪电贷 + 预言机操纵</td><td><span class="tag">价格源</span></td></tr>
+        <tr data-tags="code"><td class="t">2021-04/05</td><td>Uranium / PancakeBunny</td><td class="amt">$5,000 万 / $4,500 万</td><td>迁移错误 / 闪电贷铸币</td><td><span class="tag">升级与经济模型</span></td></tr>
+        <tr class="s1" data-tags="code bridge auth"><td class="t">2021-08</td><td><strong>Poly Network</strong></td><td class="amt"><strong>$6.11 亿</strong></td><td><code>_executeCrossChainTx</code> 的 <code>_toContract</code> <strong>由入参控制</strong></td><td><span class="tag mid">特权函数参数可控</span></td></tr>
+        <tr data-tags="key"><td class="t">2021-08</td><td>Liquid</td><td class="amt">$9,700 万</td><td>热钱包</td><td><span class="tag">私钥</span></td></tr>
+        <tr data-tags="oracle"><td class="t">2021-10</td><td>Cream Finance</td><td class="amt">$1.3 亿</td><td>预言机 + 闪电贷</td><td><span class="tag">价格源</span></td></tr>
+        <tr class="s1" data-tags="chain infra"><td class="t">2021-12</td><td><strong>BadgerDAO</strong></td><td class="amt"><strong>$1.2 亿</strong></td><td><strong>Cloudflare API key 泄漏 → 前端注入恶意授权脚本</strong></td><td><span class="tag mid">前端供应链</span></td></tr>
+        <tr data-tags="key"><td class="t">2021-12</td><td>BitMart / Vulcan Forged / AscendEX</td><td class="amt">$1.96 亿 / $1.4 亿 / $7,700 万</td><td>热钱包私钥</td><td><span class="tag">私钥集中</span></td></tr>
+      </tbody>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2022 · 时期二 人：跨链桥与假招聘</th></tr>
+        <tr class="s1" data-tags="auth key"><td class="t">2022-01</td><td>Crypto.com</td><td class="amt">$3,400 万</td><td><strong>2FA 校验被绕过，提现仍放行</strong></td><td><span class="tag mid">控制点存在但不生效</span></td></tr>
+        <tr data-tags="bridge code"><td class="t">2022-01</td><td>Qubit Bridge</td><td class="amt">$8,000 万</td><td>存款校验缺失</td><td><span class="tag">桥</span></td></tr>
+        <tr class="s1" data-tags="bridge code"><td class="t">2022-02</td><td><strong>Wormhole</strong></td><td class="amt"><strong>$3.26 亿</strong></td><td>Solana VAA 验证<strong>未校验 guardian 账户</strong>，走了废弃函数</td><td><span class="tag mid">死代码仍可达</span></td></tr>
+        <tr class="s2" data-tags="human key bridge"><td class="t">2022-03</td><td><strong>Ronin</strong></td><td class="amt"><strong>$6.25 亿</strong></td><td><strong>假 LinkedIn 招聘 → 高级工程师 → 5 个验证者私钥</strong></td><td><span class="tag hi">社工直达密钥持有人</span></td></tr>
+        <tr data-tags="oracle"><td class="t">2022-04</td><td>Beanstalk</td><td class="amt">$1.82 亿</td><td>提前一天提交恶意提案 → 用闪电贷借来投票权，在同一笔交易里达到紧急执行门槛</td><td><span class="tag mid">投票权不做快照</span></td></tr>
+        <tr data-tags="key bridge auth"><td class="t">2022-06</td><td>Harmony Bridge</td><td class="amt">$1 亿</td><td>2-of-5 多签被攻破</td><td><span class="tag mid">多签阈值过低</span></td></tr>
+        <tr class="s1" data-tags="bridge code"><td class="t">2022-08</td><td><strong>Nomad</strong></td><td class="amt"><strong>$1.9 亿</strong></td><td>升级把 trusted root 初始化为 <code>0x00</code>，<strong>与"未信任"同值</strong> ⇒ 任意消息通过</td><td><span class="tag mid">配置语义与安全语义重叠</span></td></tr>
+        <tr data-tags="chain infra"><td class="t">2022-08</td><td>Curve 前端</td><td class="amt">$57 万</td><td>域名注册商 nameserver 被改</td><td><span class="tag">DNS 劫持</span></td></tr>
+        <tr class="s1" data-tags="key infra"><td class="t">2022-08</td><td>Slope Wallet</td><td class="amt">~$400–800 万</td><td>钱包<strong>把助记词明文发到日志服务</strong></td><td><span class="tag mid">日志即泄漏</span></td></tr>
+        <tr class="s1" data-tags="key code"><td class="t">2022-09</td><td><strong>Wintermute</strong></td><td class="amt">$1.6 亿</td><td><strong>Profanity 靓号地址生成器熵不足</strong></td><td><span class="tag mid">弱随机性</span></td></tr>
+        <tr data-tags="chain infra"><td class="t">2022-09</td><td>Celer Bridge 前端</td><td class="amt">$23.5 万</td><td><strong>BGP 劫持</strong> Amazon IP 段</td><td><span class="tag">网络层劫持</span></td></tr>
+        <tr data-tags="bridge code"><td class="t">2022-10</td><td>BNB Bridge</td><td class="amt">$5.7 亿</td><td>IAVL 证明伪造</td><td><span class="tag">桥</span></td></tr>
+        <tr data-tags="oracle"><td class="t">2022-10</td><td>Mango Markets</td><td class="amt">$1.14 亿</td><td>预言机操纵后超额借贷</td><td><span class="tag">价格源</span></td></tr>
+        <tr class="s1" data-tags="human"><td class="t">2022-11</td><td>FTX</td><td class="amt">$4.77 亿</td><td>破产当夜被抽走，攻击者身份未有定论</td><td><span class="tag mid">交接期失控</span></td></tr>
+      </tbody>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2023 · 时期二 人：凭据、社工与工具链</th></tr>
+        <tr data-tags="oracle"><td class="t">2023-02</td><td>BonqDAO</td><td class="amt">名义 $1.2 亿</td><td>预言机可被任意写入</td><td><span class="tag">价格源</span></td></tr>
+        <tr data-tags="code"><td class="t">2023-03</td><td><strong>Euler</strong></td><td class="amt"><strong>$1.97 亿</strong></td><td><code>donateToReserves</code> 未做健康度检查</td><td><span class="tag">合约逻辑</span></td></tr>
+        <tr class="s1" data-tags="key infra"><td class="t">2023-06</td><td><strong>Atomic Wallet</strong></td><td class="amt"><strong>&gt;$1 亿</strong>，5,500 用户</td><td>官方至今未公布根因</td><td><span class="tag mid">钱包厂商侧失陷</span></td></tr>
+        <tr class="s1" data-tags="chain code"><td class="t">2023-07</td><td><strong>Curve（Vyper）</strong></td><td class="amt"><strong>$7,350 万</strong></td><td><strong>Vyper 编译器 0.2.15–0.3.0 重入锁失效</strong></td><td><span class="tag mid">编译器本身是攻击面</span></td></tr>
+        <tr class="s2" data-tags="key"><td class="t">2023-07</td><td><strong>Alphapo</strong> <span class="tag hi">支付机构</span></td><td class="amt">~$6,000 万</td><td>热钱包私钥泄漏</td><td><span class="tag hi">同类业务</span></td></tr>
+        <tr class="s2" data-tags="human auth"><td class="t">2023-07</td><td><strong>CoinsPaid</strong> <span class="tag hi">支付机构</span></td><td class="amt"><strong>$3,730 万</strong></td><td><strong>6 个月社工 → 假 offer → 员工装恶意程序 → 构造出被系统认可的授权请求</strong>。全程未利用漏洞</td><td><span class="tag hi">与支付业务最同构</span></td></tr>
+        <tr data-tags="key"><td class="t">2023-09</td><td>CoinEx / Stake.com</td><td class="amt">$7,000 万 / $4,100 万</td><td>热钱包私钥（均归因 Lazarus）</td><td><span class="tag">私钥</span></td></tr>
+        <tr class="s1" data-tags="infra key"><td class="t">2023-09</td><td><strong>Mixin</strong></td><td class="amt"><strong>$2 亿</strong></td><td><strong>云服务商数据库被入侵</strong>，其中含用户私钥</td><td><span class="tag mid">云供应商</span></td></tr>
+        <tr data-tags="key"><td class="t">2023-11</td><td>Poloniex / HTX / Heco</td><td class="amt">$1.26 亿 / $1.15 亿</td><td>热钱包私钥</td><td><span class="tag">私钥</span></td></tr>
+        <tr data-tags="code"><td class="t">2023-11</td><td>KyberSwap</td><td class="amt">$5,470 万</td><td>集中流动性 tick 边界计算</td><td><span class="tag">数值边界</span></td></tr>
+        <tr class="s1" data-tags="chain"><td class="t">2023-12</td><td><strong>Ledger Connect Kit</strong></td><td class="amt">~$60 万</td><td><strong>前员工 npm 账号被钓 → 发布恶意版本 → 所有集成 DApp 用户被 drain</strong></td><td><span class="tag mid">npm 发布凭据 = 全量用户</span></td></tr>
+      </tbody>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2024 · 时期二 人：托管方、内部人与开发机</th></tr>
+        <tr class="s1" data-tags="human key"><td class="t">2024-01</td><td><strong>CoinsPaid 第二次</strong></td><td class="amt"><strong>$750 万</strong></td><td>半年内二次被打</td><td><span class="tag mid">未根治即复发</span></td></tr>
+        <tr data-tags="bridge key"><td class="t">2024-01</td><td>Orbit Chain</td><td class="amt">$8,100 万</td><td>多签验证者失陷</td><td><span class="tag">桥</span></td></tr>
+        <tr data-tags="key"><td class="t">2024-01</td><td>Ripple 联创个人钱包</td><td class="amt">$1.12 亿</td><td>密码管理器泄漏链条</td><td><span class="tag">个人密钥</span></td></tr>
+        <tr class="s2" data-tags="human"><td class="t">2024-03</td><td><strong>Munchables</strong></td><td class="amt"><strong>$6,250 万</strong></td><td><strong>朝鲜背景开发者本人是雇员</strong>，预留后门</td><td><span class="tag hi">招聘即攻击面</span></td></tr>
+        <tr data-tags="key"><td class="t">2024-05</td><td><strong>DMM Bitcoin</strong></td><td class="amt"><strong>$3.05 亿</strong></td><td>归因 TraderTraitor，疑私钥 / 地址投毒</td><td><span class="tag">私钥</span></td></tr>
+        <tr data-tags="key"><td class="t">2024-06</td><td>BtcTurk</td><td class="amt">$5,500 万</td><td>热钱包</td><td><span class="tag">私钥</span></td></tr>
+        <tr class="s2" data-tags="auth infra"><td class="t">2024-07</td><td><strong>WazirX</strong></td><td class="amt"><strong>$2.35 亿</strong></td><td><strong>托管方 Liminal 界面显示与实际待签内容不一致</strong>，签名人被骗批准</td><td><span class="tag hi">所见非所签（首例）</span></td></tr>
+        <tr data-tags="code key"><td class="t">2024-09</td><td>Penpie / Indodax / BingX</td><td class="amt">$2,730 万 / $2,200 万 / $4,400 万</td><td>重入 / 提现流程 / 热钱包</td><td><span class="tag">混合</span></td></tr>
+        <tr class="s1" data-tags="human key auth"><td class="t">2024-10</td><td><strong>Radiant Capital</strong></td><td class="amt"><strong>$5,300 万</strong></td><td><strong>Telegram 假前同事发 PDF → 恶意软件 → 多个签名者私钥</strong>；签名界面显示正常</td><td><span class="tag mid">多签被同时打穿</span></td></tr>
+      </tbody>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2025 · 时期三 授权流程：签名界面、第三方 API</th></tr>
+        <tr data-tags="key"><td class="t">2025-01</td><td>Phemex</td><td class="amt">~$8,500 万</td><td>热钱包私钥</td><td><span class="tag">私钥</span></td></tr>
+        <tr class="s2" data-tags="auth chain infra"><td class="t">2025-02</td><td><strong>Bybit</strong></td><td class="amt"><strong>$14.6 亿</strong>（2026-10 前最大）</td><td><strong>Safe{Wallet} 开发机失陷 → 签名界面注入 JS，签名者看到正常交易、底层目的地已换</strong></td><td><span class="tag hi">所见非所签 + 第三方基础设施</span></td></tr>
+        <tr class="s1" data-tags="auth"><td class="t">2025-02</td><td>Infini</td><td class="amt">$4,950 万</td><td><strong>部署后未回收的开发者特权</strong></td><td><span class="tag mid">临时权限永久化</span></td></tr>
+        <tr data-tags="code"><td class="t">2025-02</td><td>zkLend</td><td class="amt">$950 万</td><td>舍入误差</td><td><span class="tag">数值边界</span></td></tr>
+        <tr class="s1" data-tags="human infra"><td class="t">2025-05</td><td><strong>BitoPro</strong></td><td class="amt"><strong>$1,150 万</strong></td><td><strong>云运维员工被社工 → AWS 会话令牌接管 → 借热钱包升级窗口提币</strong></td><td><span class="tag mid">变更窗口 + 云会话</span></td></tr>
+        <tr class="s2" data-tags="human"><td class="t">2025-05</td><td><strong>Coinbase 内部人泄密</strong></td><td class="amt"><strong>成本 $1.8–4 亿</strong></td><td>据 Coinbase 披露，<strong>外包客服被收买</strong>，69,461 名用户资料外流后用于社工</td><td><span class="tag hi">外包与客服权限</span></td></tr>
+        <tr data-tags="code"><td class="t">2025-05</td><td>Cetus</td><td class="amt">$2.23 亿</td><td>溢出检查可被绕过（$1.62 亿冻结追回）</td><td><span class="tag">数值边界</span></td></tr>
+        <tr class="s1" data-tags="key"><td class="t">2025-06</td><td>Nobitex</td><td class="amt">$9,000 万</td><td>政治动机，资金<strong>被销毁而非窃取</strong></td><td><span class="tag mid">动机不是牟利时，止损逻辑失效</span></td></tr>
+        <tr class="s1" data-tags="chain code infra"><td class="t">2025-07</td><td>GMX / CoinDCX / <strong>BigONE</strong></td><td class="amt">$4,200 万 / $4,420 万 / $2,700 万</td><td>重入 / 服务端入侵 / <strong>CI/CD 供应链</strong></td><td><span class="tag mid">CI/CD</span></td></tr>
+        <tr data-tags="auth code"><td class="t">2025-08</td><td>CrediX / Odin.fun</td><td class="amt">$450 万 / $700 万</td><td>权限过大铸币 / 合约缺陷</td><td><span class="tag">权限</span></td></tr>
+        <tr data-tags="key"><td class="t">2025-08</td><td>BtcTurk</td><td class="amt">~$4,800 万</td><td>热钱包，第二次</td><td><span class="tag">私钥</span></td></tr>
+        <tr class="s2" data-tags="infra chain"><td class="t">2025-09</td><td><strong>SwissBorg</strong></td><td class="amt"><strong>$4,150 万</strong></td><td><strong>质押服务商 Kiln 的工程师 GitHub token 泄漏 → Kiln Connect API 被植入恶意逻辑</strong></td><td><span class="tag hi">第三方 API 即资金通道</span></td></tr>
+        <tr data-tags="key"><td class="t">2025-09</td><td>Seedify</td><td class="amt">$170 万</td><td>跨链 OFT 合约私钥</td><td><span class="tag">私钥</span></td></tr>
+        <tr data-tags="code"><td class="t">2025-10</td><td>Garden Finance / Abracadabra</td><td class="amt">$1,100 万 / $170 万</td><td>合约</td><td><span class="tag">合约</span></td></tr>
+        <tr class="s1" data-tags="code"><td class="t">2025-11</td><td><strong>Balancer V2</strong></td><td class="amt"><strong>$1.28 亿</strong></td><td><code>_upscaleArray</code> <strong>精度损失</strong>：余额被压到 8–9 wei 时整数除法偏差每次可达 10%</td><td><span class="tag mid">审计过的合约死于数值</span></td></tr>
+        <tr class="s1" data-tags="key code"><td class="t">2025-11</td><td><strong>Upbit</strong></td><td class="amt">~$3,600 万</td><td><strong>钱包软件生成的签名数据弱 / 可预测</strong></td><td><span class="tag mid">私钥没丢，随机性丢了</span></td></tr>
+      </tbody>
+
+      <tbody data-era>
+        <tr class="era"><th colspan="5">2026 · 时期三 授权流程：授权链路本身</th></tr>
+        <tr data-tags="key"><td class="t">2026-01</td><td>Step Finance</td><td class="amt">$2,730 万</td><td>国库与手续费钱包私钥</td><td><span class="tag">私钥</span></td></tr>
+        <tr class="s1" data-tags="code"><td class="t">2026-01</td><td><strong>Truebit</strong></td><td class="amt"><strong>$2,640 万</strong></td><td><strong>上线近五年的合约里的整数溢出</strong></td><td><span class="tag mid">存量合约不是安全合约</span></td></tr>
+        <tr data-tags="auth code"><td class="t">2026-01</td><td>Resolv</td><td class="amt">$2,500 万</td><td>无抵押铸币（权限缺陷）</td><td><span class="tag">权限</span></td></tr>
+        <tr class="s1" data-tags="key"><td class="t">2026-01</td><td>BtcTurk</td><td class="amt">金额待核实</td><td>热钱包，<strong>19 个月内第三次</strong>（2024-06、2025-08 之后）</td><td><span class="tag mid">未根治即复发</span></td></tr>
+        <tr class="s2" data-tags="auth human"><td class="t">2026-04-01</td><td><strong>Drift Protocol</strong></td><td class="amt"><strong>$2.85 亿</strong></td><td><strong>3/27 多签改为 2-of-5 且 timelock=0</strong> → 攻击者数周前用 <strong>durable nonce 诱导 Security Council 预签名</strong> → 4/1 广播，<strong>128 秒抽空</strong></td><td><span class="tag hi">预授权无过期 + 阈值下调无冷却</span></td></tr>
+        <tr class="s1" data-tags="human"><td class="t">2026-04-15</td><td>Zerion</td><td class="amt">~$10 万</td><td><strong>AI 辅助的长期社工</strong></td><td><span class="tag mid">AI 加持社工</span></td></tr>
+        <tr class="s2" data-tags="infra bridge"><td class="t">2026-04-18</td><td><strong>KelpDAO</strong></td><td class="amt"><strong>$2.92 亿</strong></td><td><strong>攻陷 2 个内部 RPC 节点 + DDoS 外部节点 → 桥的验证器故障转移到被污染的内部节点 → 伪造 burn 事件放行 116,500 rsETH</strong></td><td><span class="tag hi">故障转移路径 = 攻击面</span></td></tr>
+        <tr data-tags="oracle"><td class="t">2026-04</td><td>Rhea Finance</td><td class="amt">$760 万</td><td>自建假代币 + 加流动性操纵喂价</td><td><span class="tag">价格源</span></td></tr>
+        <tr data-tags="bridge"><td class="t">2026-07-22/23</td><td>AFX Trade + Verus</td><td class="amt">合计 $3,150 万</td><td>同日两起桥攻击</td><td><span class="tag">桥</span></td></tr>
+        <tr class="s2" data-tags="chain code key"><td class="t">2026-07-30</td><td><strong>Coldcard</strong></td><td class="amt"><strong>$8,800 万–$1.3 亿</strong><br><span style="color:var(--muted)">1,082–1,596 BTC / 约 7,300 地址</span></td><td><strong>构建脚本判断宏"是否定义"而非"是否启用"</strong> → 硬件 RNG 静默退回软件 PRNG，熵降至 40/72 bit，<strong>潜伏五年</strong>；41 分钟内被批量扫空</td><td><span class="tag hi">静默降级 + 长潜伏</span></td></tr>
+        <tr data-tags="oracle"><td class="t">2026-07 / 08</td><td>BonkDAO / Term Labs</td><td class="amt">$2,000 万 / $850 万</td><td>治理提案攻击</td><td><span class="tag mid">治理复辟</span></td></tr>
+        <tr class="s2" data-tags="auth key"><td class="t">2026-08-09</td><td><strong>Coinsbuy</strong> <span class="tag hi">支付机构</span></td><td class="amt"><strong>$807 万</strong></td><td>一小时内 TRON 8 个 + ETH 3 个钱包被清空；<strong>团队 24h 内按原额补回 ⇒ 判断私钥未泄漏</strong>；根因未公布</td><td><span class="tag hi">同类业务，疑似授权层</span></td></tr>
+        <tr class="s1" data-tags="code bridge"><td class="t">2026-09</td><td><strong>Liquid Network</strong></td><td class="amt"><strong>4,000 BTC（~$3.2 亿）</strong><br><span style="color:var(--muted)">谈判后返还 $2.85 亿</span></td><td><strong>Elements 软件缺陷</strong>被利用提走 BTC，运营方暂停桥操作</td><td><span class="tag mid">底层软件即攻击面</span></td></tr>
+        <tr data-tags="code"><td class="t">2026 Q3</td><td>Tectonic Finance</td><td class="amt">$7,400 万–$1.2 亿</td><td>根因待核实（PeckShield 与 Hacken 金额不一致）</td><td><span class="tag">待核实</span></td></tr>
+        <tr class="s2" data-tags="auth infra"><td class="t">2026-09-24</td><td><strong>Bitget</strong></td><td class="amt"><strong>$3.516–3.875 亿</strong><br><span style="color:var(--muted)">11 条链 12 个温 / 热地址</span></td><td><strong>第三方安全产品 0day → 读到环境变量里的明文数据库密码 → 以员工身份进第二个产品的管理台（留有 web shell）→ 生产钱包任务服务器 → 提现工具伪造风控参数、走正常提现流程，签名机照签</strong>。用户提现 19:05 UTC 已停，签名到 21:44 才停。Mandiant：无私钥失陷证据</td><td><span class="tag hi">不要私钥也能提款</span> <span class="tag hi">安全产品即 tier 0</span></td></tr>
+        <tr class="s1" data-tags="key infra"><td class="t">2026-10-20</td><td><strong>CoinDCX</strong></td><td class="amt">1,599 万 USDT</td><td><strong>2025-07 事件后"停用"的旧钱包仍在收钱</strong>：自动归集故障期间用户充值堆积在该地址；ZachXBT 指出其中一个充值地址事后 10 个月仍被流动性方使用。官方起初否认被盗，数日后确认</td><td><span class="tag mid">退役资产未清零</span> <span class="tag mid">同一根因复发</span></td></tr>
+        <tr class="s2" data-tags="human auth key"><td class="t">2026-10-29</td><td><strong>Binance</strong></td><td class="amt"><strong>~$63 亿</strong>（史上最大）<br><span style="color:var(--muted)">约 $30 亿稳定币被冻结</span></td><td><strong>假招聘的"编程作业"植入钱包组工程师笔记本（安全工具未检出）→ 用内部工具接管另两名钱包组工程师电脑 → 拿到能控制热钱包的系统</strong>。约 20:05–23:56 UTC、10 条链；以太坊上用 <strong>50 条预签 EIP-7702 授权</strong>把热钱包委托给攻击者代码（初步分析）。据报道，FBI 与链上调查方初步归因朝鲜</td><td><span class="tag hi">社工直达签名系统</span> <span class="tag hi">委托授权未被当成出款</span></td></tr>
+        <tr data-tags="auth human"><td class="t">2026-10</td><td>CryptoBills（Ledger 用户 drainer）</td><td class="amt">$9,300 万–$9,900 万</td><td>Ledger 用户资产被 drainer 盗走；根因待核实</td><td><span class="tag">待核实</span></td></tr>
+        <tr class="s1" data-tags="infra chain"><td class="t">2026-10-30</td><td><strong>Chainalysis</strong></td><td class="amt">无直接资金损失</td><td>外部攻击者用 <strong>"offensive agentic techniques"</strong> 入侵，取走用户名、口令哈希与<strong>在用 token</strong>；涉及 Reactor（执法客户在用）、KYT 登录与地址筛查，后称 AitM 中间人攻击</td><td><span class="tag mid">合规 / KYT 供应商本身被打</span></td></tr>
+        <tr class="s2" data-tags="infra key"><td class="t">2026-11-02</td><td><strong>Mercado Bitcoin</strong></td><td class="amt"><strong>$4,860 万</strong><br><span style="color:var(--muted)">10 条链，初报 $4,000 万</span></td><td>攻击者进入<strong>管理客户充值地址的系统</strong>；交易所 <strong>12:56 UTC 宣布"已控制"后</strong>，以太坊上 <strong>36,042 个客户充值地址</strong>仍被持续扫到 16:46；Tether / Circle / Chainalysis 协助冻结 &gt;$1,500 万</td><td><span class="tag hi">宣布止损 ≠ 已止损</span></td></tr>
+        <tr class="s1" data-tags="auth chain"><td class="t">2026-05</td><td>Grok-Bankr AI agent</td><td class="amt">约 $17.5 万<br><span style="color:var(--muted)">各家报道 $15–20 万</span></td><td><strong>先送一个会员 NFT 扩大 Grok 钱包的转账权限，再发摩尔斯电码帖子</strong> → Grok 解码后公开 @ Bankrbot → Bankrbot 照做转账</td><td><span class="tag mid">AI agent 成为签名代理</span></td></tr>
+        <tr data-tags="human"><td class="t">2026</td><td>Kraken 某用户</td><td class="amt">$1,800 万</td><td>定向社工</td><td><span class="tag">个人</span></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <h3>贯穿全期、不按单起统计的手法</h3>
+  <div class="tw">
+    <table>
+      <thead><tr><th>手法</th><th>规模</th><th>关键特性</th></tr></thead>
+      <tbody>
+        <tr><td><strong>地址投毒</strong></td><td>Blockaid 从 2025-01 起一年多标记 <strong>6,540 万笔</strong>（日均 16 万+），约 <strong>31.6 万笔</strong>真的转错 ⇒ 成功率约 <strong>1/200</strong>；2026-01-30 单人损失 4,556 ETH（$1,240 万），攻击者已投毒两个月</td><td>不需要任何权限，只需要用户复制粘贴</td></tr>
+        <tr><td><strong>Permit / Permit2 签名钓鱼</strong></td><td>2025 年单笔最大 $650 万；全年钓鱼 drainer 损失 $8,385 万、约 10.6 万个钱包，比上年下降 83%（钱包告警与撤销工具见效）</td><td><strong>离链签名、不花 gas、链上无痕</strong>；Permit2 可设长有效期，<strong>数周后再收割</strong></td></tr>
+        <tr><td><strong>EIP-7702 委托钓鱼</strong></td><td>约 158 万次委托中 <strong>48%（768,275 次）被标记涉罪</strong>，其中 97%+ 指向同一段 sweeper 字节码；2026-10 起<strong>交易所热钱包</strong>也被这样委托（Binance，初步分析）</td><td><strong>一个签名交出整个 EOA 的控制权</strong></td></tr>
+        <tr><td><strong>npm / PyPI 供应链</strong></td><td>Shai-Hulud / CHAINDROP 蠕虫波及 <strong>1,300+ 包版本 / 月下载 20 亿</strong>；TrapDoor 跨 npm + PyPI + Crates.io</td><td><strong>窃 SSH key / 云凭据 / 仓库 token / 钱包 keystore</strong>；TrapDoor 还用<strong>零宽字符往 AI 助手配置里注入隐藏指令</strong></td></tr>
+        <tr class="s2"><td><strong>朝鲜 IT worker 渗透</strong></td><td>2025 年 DPRK 关联失窃 <strong>$20.2 亿（+51% YoY）</strong>，历史累计下限 $67.5 亿；Binance 事件前，TRM 统计 2026 年 Drift、KelpDAO 两起占当年失窃额 <strong>76%</strong>；据报道，10 月 Binance 一起 $63 亿也被 FBI 初步归因朝鲜</td><td><strong>不是外部攻击，是把人放进来</strong>；已出现从伊朗 / 黎巴嫩雇"面试替身"的分工</td></tr>
+        <tr><td><strong>个人钱包失陷</strong></td><td>2024 年占被盗总额 <strong>44%</strong>（2022 年仅 7.3%，Chainalysis）</td><td>战场从协议转向个人：私钥、助记词、电脑被盗</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="s3">
+  <div class="eyebrow">§3</div>
+  <h2>攻击手段演进：三个时期</h2>
+  <p class="sub"><strong>攻击者打的地方一路往后移：先打代码，再打人，现在打授权流程本身。</strong>时期按"当时损失最大的打法"划分，边界是模糊的：2018 年 Coincheck 已经是从人进来的，2024 年 WazirX 已经是篡改签名界面。每往后移一步，上一步有效的防法就失效一部分。旧手法也没有消失：2026 年 Step Finance、BtcTurk 的热钱包私钥被盗，和 2018 年 Coincheck 是同一件事。</p>
+
+  <div class="tw">
+    <table class="era-tbl">
+      <thead><tr><th>时期</th><th>打的是</th><th>典型手法</th><th>代表案例</th><th>那时什么能防</th></tr></thead>
+      <tbody>
+        <tr><td class="t">2010–2021</td><td><strong>代码与钱包</strong></td><td>协议与合约漏洞、热钱包私钥泄漏</td><td>比特币溢出、Mt.Gox、The DAO、Coincheck、Poly Network</td><td>审计、冷热钱包分层、余额上限</td></tr>
+        <tr><td class="t">2022–2024</td><td><strong>人</strong></td><td>假招聘、社工、攻陷开发者电脑</td><td>Ronin、CoinsPaid、Radiant、Munchables</td><td>审计防不住；靠人员与终端管控</td></tr>
+        <tr class="s2"><td class="t">2025 至今</td><td><strong>授权流程本身</strong></td><td>篡改签名界面、伪造风控参数、诱导预签名</td><td>Bybit、Drift、Bitget、Binance</td><td><strong>前两种都防不住；只能靠授权与执行分离、系统硬上限</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+
+  <details class="more">
+    <summary>展开：细分为十个阶段</summary>
+  <div class="phases">
+    <div class="phase"><div class="pn">2010</div><div class="pb">
+      <h4>协议数值边界</h4><div class="pcase">比特币价值溢出</div>
+      <div class="pfix">→ <b>金额上限与求和溢出校验</b>（同类错误 2025–26 仍在发生）</div></div></div>
+    <div class="phase"><div class="pn">2011–14</div><div class="pb">
+      <h4>托管无对账</h4><div class="pcase">Mt.Gox</div>
+      <div class="pfix">→ <b>对账与审计</b></div></div></div>
+    <div class="phase"><div class="pn">2016–17</div><div class="pb">
+      <h4>合约逻辑</h4><div class="pcase">The DAO / Parity</div>
+      <div class="pfix">→ <b>审计、重入锁、特权函数白名单</b></div></div></div>
+    <div class="phase"><div class="pn">2018–19</div><div class="pb">
+      <h4>热钱包 + 人</h4><div class="pcase">Coincheck / Binance</div>
+      <div class="pfix">→ <b>冷热分层、余额上限</b></div></div></div>
+    <div class="phase"><div class="pn">2020–21</div><div class="pb">
+      <h4>DeFi 组合性</h4><div class="pcase">闪电贷 / 预言机 / 治理</div>
+      <div class="pfix">→ <b>经济模型审计、timelock</b></div></div></div>
+    <div class="phase"><div class="pn">2021–22</div><div class="pb">
+      <h4>跨链桥</h4><div class="pcase">Ronin / Wormhole / Nomad</div>
+      <div class="pfix">→ <b>验证逻辑、多签阈值、"社工进攻击面"</b></div></div></div>
+    <div class="phase"><div class="pn">2023–24</div><div class="pb">
+      <h4>凭据与社工</h4><div class="pcase">CoinsPaid / Radiant</div>
+      <div class="pfix">→ <b>不依赖凭据有效性的硬约束</b></div></div></div>
+    <div class="phase"><div class="pn">2024–25</div><div class="pb">
+      <h4>所见非所签</h4><div class="pcase">WazirX / Bybit</div>
+      <div class="pfix">→ <b>展示层与构造层分离</b></div></div></div>
+    <div class="phase"><div class="pn">2025–26</div><div class="pb">
+      <h4>数学与随机性</h4><div class="pcase">Balancer / Upbit / Coldcard</div>
+      <div class="pfix">→ <b>数值边界、熵、降级路径</b></div></div></div>
+    <div class="phase now"><div class="pn">2025–</div><div class="pb">
+      <h4>授权链路本身</h4><div class="pcase">Drift / KelpDAO / Bitget / Binance</div>
+      <div class="pfix">→ <b>授权与执行分离、预授权过期、故障转移可信度</b></div></div></div>
+  </div>
+  </details>
+</section>
+
+<section id="s4">
+  <div class="eyebrow">§4</div>
+  <h2>六条规律</h2>
+  <p class="sub">跨很多案例反复出现的模式。每条先给结论，再给证据，最后说对平台意味着什么。</p>
+
+  <h3>规律 1：私钥安全 ≠ 资金安全</h3>
+  <p class="prose">Bybit 有多签，Bitget 私钥没丢，Drift 用的是真实签名人的真实签名，Binance 的转账由自己的签名系统放行。加密硬件和多签保护的是"钥匙不被偷"，保护不了"用真钥匙签了一笔恶意交易"。</p>
+  <div class="note red"><p><strong>启示：</strong>不能因为"密钥在 HSM / 托管方手里"就认为资金安全。该问的是：谁能让签名系统签字，签之前有没有独立于请求方的限额和复核。</p></div>
+
+  <h3>规律 2：看单笔上限，不看平均值</h3>
+  <p class="prose">2025 年最大一笔（Bybit $14.6 亿）约是当年平均单起损失的 100 倍，3 起占全年损失 69%；2026 年 1–10 月前 10 起占 92.3%，Binance 一起占 10 月损失 96.8%（趋势见 §1.2）。</p>
+  <div class="note red"><p><strong>启示：</strong>"年均损失""出事概率"这类数字会系统性低估风险。要能答出"最坏情况下单次最多丢多少"，而且这个数必须由系统强制，不是统计出来的。</p></div>
+
+  <h3>规律 3：签名和动钱可以隔几周</h3>
+  <p class="prose">离链授权签名（Permit / Permit2）、Drift 的预签名交易，共同点是：<strong>签名那一刻链上什么都没发生，钱在几天甚至几周后才被转走。</strong>钱包委托（EIP-7702）是另一种形态：委托一旦生效会一直保留，直到被替换；据初步分析，Binance 以太坊热钱包就是被这样委托出去的。</p>
+  <div class="note red"><p><strong>启示：</strong>只盯"链上异常转账"的监控，在签名那一刻完全没反应；当时没损失，不代表安全。授权本身要能登记、能过期、能撤销、能列清单。</p></div>
+
+  <h3>规律 4：降级和故障切换的路径最薄弱</h3>
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>案例</th><th>降级发生在哪</th></tr></thead>
+      <tbody>
+        <tr><td><strong>KelpDAO</strong></td><td>DDoS 打掉外部 RPC → 验证器<strong>故障转移</strong>到被污染的内部节点</td></tr>
+        <tr><td><strong>Coldcard</strong></td><td>硬件随机数不可用 → <strong>悄悄退回</strong>软件随机数</td></tr>
+        <tr><td><strong>Wormhole</strong></td><td>走了<strong>废弃但仍可达</strong>的验证函数</td></tr>
+        <tr><td><strong>Nomad</strong></td><td>升级把校验<strong>降级成恒真</strong></td></tr>
+        <tr><td><strong>Upbit 2019 / BitoPro 2025</strong></td><td><strong>冷热调拨 / 系统升级窗口</strong>——正常路径暂时让位</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note red"><p><strong>启示：</strong>主路径人人都在审，降级路径没人审，但它们同样能动钱。依赖不可用时要失败即拒绝（fail-closed），或者至少大声告警；任何"退而求其次"的路径，校验强度都要和主路径一样。</p></div>
+
+  <h3>规律 5：第三方是资金通道的一部分</h3>
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>受害方以为的边界</th><th>实际打穿点</th></tr></thead>
+      <tbody>
+        <tr><td>Bybit：用 Safe 多签</td><td><strong>Safe 的开发机</strong></td></tr>
+        <tr><td>WazirX：用 Liminal 托管</td><td><strong>Liminal 的界面</strong></td></tr>
+        <tr><td>SwissBorg：用 Kiln 质押</td><td><strong>Kiln 工程师的 GitHub token</strong></td></tr>
+        <tr><td>Mixin：用云数据库</td><td><strong>云服务商</strong></td></tr>
+        <tr><td>Ledger 生态：用官方 SDK</td><td><strong>前员工的 npm 账号</strong></td></tr>
+        <tr><td>BigONE：有 CI/CD</td><td><strong>CI/CD 本身</strong></td></tr>
+        <tr><td>Bitget：部署了安全产品</td><td><strong>安全产品自己的 0day</strong></td></tr>
+        <tr><td>行业：KYT 交给 Chainalysis 等供应商</td><td><strong>KYT 供应商被入侵、在用 token 外泄</strong></td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note red"><p><strong>启示：</strong>供应商的安全等级就是平台的安全等级，而平台审计不了它。唯一能做的是独立校验它的输出：托管方的回调、渠道的到账通知、KYT 的结果，都不能因为"是对方发来的"就免检。</p></div>
+
+  <h3>规律 6：AI 让社工变便宜，也给团队添了一个会被骗的同事</h3>
+  <p class="prose">攻击方已经在用 AI：Zerion 2026-04 被 AI 辅助的长期社工盗走约 $10 万，Chainalysis 2026-10 被对方用自主运行的 AI 攻击程序入侵。被攻击的一方也多了新入口：Grok 把一条摩尔斯电码帖子解码后，转给了能动钱的 Bankrbot，后者照做转出约 $17.5 万；TrapDoor 用零宽字符往 AI 助手的配置里藏人眼看不见的指令。</p>
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>变化</th><th>证据</th><th>落到平台身上</th></tr></thead>
+      <tbody>
+        <tr><td><strong>社工变便宜、能批量做</strong></td><td>Zerion、Chainalysis；Binance 自述至少挨过 57 次疑似朝鲜攻击</td><td>伪造招聘方、编面试题、模仿同事口吻的成本大幅下降，假招聘会从少数大目标扩散到中小体量的公司</td></tr>
+        <tr><td><strong>AI 助手会被指令骗</strong></td><td>Grok-Bankr，约 $17.5 万</td><td>它读的网页、issue、依赖包 README、日志，都可能夹带指令</td></tr>
+        <tr><td><strong>AI 的配置文件就是攻击面</strong></td><td>TrapDoor 零宽字符注入</td><td>AI 助手的配置文件（如 <code>CLAUDE.md</code>、<code>.cursorrules</code>），谁改了它们，谁就在指挥所有人的 AI</td></tr>
+        <tr><td><strong>AI 拿着开发者的权限</strong></td><td>Binance、CoinsPaid 的入口都是开发者电脑</td><td>AI 助手能跑命令、装依赖、读本地配置、连测试库，这台电脑上多了一个分辨不了指令真假的执行者</td></tr>
+        <tr><td><strong>代码审查容易变松</strong></td><td>—</td><td>AI 写得快、写得像样，人就容易少看；"字段为空就跳过校验"这类 fail-open 写法更不容易被注意到</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="note red"><p><strong>启示：</strong>把 AI 助手当成"可能被骗的同事"：交给它做的事，必须是它被骗了也不会出大事的。出款、密钥、生产配置留给人和系统硬性限制；AI 助手配置文件（如 <code>CLAUDE.md</code>、<code>.cursorrules</code>）的改动按生产代码审；不让 AI 在工作电脑上运行来路不明的代码（细则 6.2、6.8）。</p></div>
+</section>
+
+<section id="s5">
+  <div class="eyebrow">§5</div>
+  <h2>防范框架：五层防线 + 一个贯穿项</h2>
+  <p class="sub"><strong>目标只有一个：任何一层被攻破，钱都不应该丢。</strong>做到这一点的前提是每一层靠不同的东西守住；如果两层靠的是同一个账号、同一台服务器，攻破一处就是两层一起倒。</p>
+
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>层</th><th>管什么</th><th>必须做到</th><th>失守案例</th><th>开篇④ · §6 细则</th></tr></thead>
+      <tbody>
+        <tr><td class="n">①&nbsp;身份层</td><td>请求是谁发的</td><td>身份只从验过签的通道取，不信请求里自己填的；内部接口一样要验身份</td><td>CoinsPaid（故事 2）· Ronin · BitoPro</td><td class="n">第 1 问 · 1.1–1.8</td></tr>
+        <tr class="s2"><td class="n">②&nbsp;授权层</td><td>这个人能不能动这笔钱、能动多少<br><strong>最关键的一层</strong></td><td><strong>账号是真的也照样受限</strong>：限额、冷却期、多人批准；该不该放行，不能由发请求的一方自己说了算</td><td>Bitget（故事 4）· Drift</td><td class="n">第 3、4 问 · 2.1–2.11</td></tr>
+        <tr><td class="n">③&nbsp;执行层</td><td>钱实际怎么转出去、怎么算到账</td><td>签名只认授权凭证，不认业务请求；审批人看到的和实际签出去的是同一份数据</td><td>Bybit（故事 3）· WazirX</td><td class="n">第 4 问 · 3.1–3.11</td></tr>
+        <tr><td class="n">④&nbsp;观测层</td><td>出了事多久能知道</td><td>以链上真实余额为准，链上、渠道、账本每天对平；地址变更、异常出款要有告警</td><td>Mt.Gox（故事 1）· Coldcard</td><td class="n">第 2 问前半 · 4.1–4.6</td></tr>
+        <tr><td class="n">⑤&nbsp;止损层</td><td>多久能让钱停止外流</td><td>自动熔断，不等人；"已控制"看钱是否停止外流；所有后台出款任务能一键全停</td><td>Mercado Bitcoin（故事 6）· Bitget</td><td class="n">第 2 问后半 · 5.1–5.6</td></tr>
+        <tr><td class="n">⑥&nbsp;贯穿项</td><td>人、工作电脑、第三方工具与依赖：横穿以上五层</td><td>工程师电脑按资金系统保护；陌生代码不进工作电脑；第三方工具算作资金链路的一部分</td><td>Binance（故事 5）· CoinsPaid · Bybit 的起点</td><td class="n">第 1、3 问 · 6.1–6.8</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p class="prose" style="font-size:13px;color:var(--muted)">"失守案例"第一个是开篇③ 对应的故事卡片，后面是类似案例；Bitget 两层都失守过：授权层放行了伪造请求，止损层在停掉用户提现后又让签名服务跑了 2.5 小时。</p>
+
+  <div class="note red">
+    <p class="lead">"两层一起倒"长什么样</p>
+    <p><strong>Bitget：</strong>签名机只看请求是不是从那台服务器来的。授权判断依赖的是发请求的服务器没被攻破，攻破一台服务器，②就跟着失守。<strong>Binance：</strong>审批和执行用的是同一批员工的电脑，⑥一破，①②③一起倒。检验办法：假设某一层已经被攻破，看剩下的层能不能单独拦住。</p>
+  </div>
+
+  <h3>怎么验收</h3>
+  <p class="prose">每一层设计完，用<a href="#q4">开篇④ 的四个问题</a>过一遍，表格最后一列是对应关系。第 4 问能答"能"的四类控制（速度与金额上限、冷却期、多人批准、换通道确认）都落在授权层，对应细则 2.2–2.6；多人批准还必须配合执行层 3.3「所见即所签」，否则就是 Bybit。</p>
+</section>
+
+<section id="s6">
+  <div class="eyebrow">§6</div>
+  <h2>落地细则</h2>
+  <p class="sub">以下是行业参考做法，不代表任何机构的现状或承诺。正文 50 条，按五层 + 一个贯穿项组织。每条给出<strong>验收</strong>（怎么证明做到了）和<strong>出处</strong>（哪起事件的教训，"—"表示是通用做法）。左侧<strong style="color:var(--crit)">红条</strong>是 <a href="#s7">§7「只能做五件事」</a>包含的条目，<strong style="color:var(--warn)">橙条</strong>是其次要做的。另有 6 条离中心化平台业务较远（钱包端提示、硬件随机数、构建工具链），作为附录折叠在最后。</p>
+
+  <h3>① 身份层</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th><th>验收</th><th>出处</th></tr></thead>
+    <tbody>
+      <tr class="s2"><td class="n">1.1</td><td><strong>身份只从不可伪造的通道取</strong>（mTLS 证书 / 网关验签后注入的上下文），<strong>永不取自请求体</strong></td><td>用 A 的凭据、请求体里填 B 的商户号发起出款 → 必须拒绝</td><td>—</td></tr>
+      <tr class="s2"><td class="n">1.2</td><td><strong>二次验证的主体必须与业务主体绑定</strong>：验证的人必须是这笔钱的所有者</td><td>自己的 2FA + 别人的账户标识 → 必须拒绝</td><td>—</td></tr>
+      <tr><td class="n">1.3</td><td>验证码<strong>原子消费</strong>（<code>GETDEL</code> 类），不是"先验后删"</td><td>同一个码并发提交两次 → 只能成功一次</td><td>—</td></tr>
+      <tr><td class="n">1.4</td><td>抗钓鱼因子（FIDO2 / Passkey）优先于 TOTP；谷歌验证码服务端要记录已用过的码</td><td>30 秒窗口内重复使用同一个码 → 必须拒绝</td><td>—</td></tr>
+      <tr><td class="n">1.5</td><td>API 凭据<strong>默认没有出款权</strong>，要显式开启，且独立权限 / 独立额度 / IP 白名单 / 速率限制</td><td>只读的查询密钥发起出款 → 必须拒绝</td><td>Binance 2019（API 密钥与 2FA 被盗）</td></tr>
+      <tr><td class="n">1.6</td><td>内部接口<strong>不能依赖"内网可信"</strong>：<code>/internal/**</code> 同样要验调用方身份</td><td>集群内任一 Pod 直接调出款接口 → 必须拒绝</td><td>Binance 2026（从一台电脑一路通到签名系统）</td></tr>
+      <tr><td class="n">1.7</td><td><strong>云会话令牌短时效 + 绑定来源</strong>，运维通道强制走堡垒机并录屏</td><td>令牌换一台机器使用 → 必须失效</td><td>BitoPro 2025（AWS 会话令牌被接管）</td></tr>
+      <tr><td class="n">1.8</td><td><strong>外包 / 客服权限最小化 + 逐条审计</strong>，批量导出用户资料要独立审批并告警</td><td>客服账号短时间查看大量用户资料 → 必须告警</td><td>Coinbase 2025（客服被收买，最高 $4 亿损失）</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>② 授权层（最关键）</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th><th>验收</th><th>出处</th></tr></thead>
+    <tbody>
+      <tr class="s1"><td class="n">2.1</td><td><strong>放行结论由授权侧自己算</strong>：风险分、"已审核"这类结论不能由发请求的系统带过来；风险引擎只出分数，策略引擎只做决定，两者分开</td><td>请求里自带"低风险 / 已审核"字段 → 授权侧必须忽略、自己重新判断</td><td>Bitget 2026（签名机只认请求来源）</td></tr>
+      <tr class="s2"><td class="n">2.2</td><td><strong>绝对上限不依赖风险分</strong>：单笔 / 日 / 月限额、速度上限、冷却期、多人批准，风控完全失效时照样生效</td><td>把风险分全部改成 0，问单次最多能损失多少：<strong>必须答得出具体数字</strong></td><td>Drift 2026（128 秒抽空，人工来不及）</td></tr>
+      <tr class="s2"><td class="n">2.3</td><td><strong>提款地址白名单 + 新增冷却</strong>：提币类 24 小时（Binance / OKX / Crypto.com 一致），结算类可取 48 小时</td><td>新增地址后立即大额提现 → 必须被冷却拒绝</td><td>—</td></tr>
+      <tr class="s2"><td class="n">2.4</td><td><strong>冷却期内必须能撤销</strong>，变更<strong>一提交</strong>就双通道（邮件 + 短信）通知，不等生效。冷却是给受害者反应的时间，只延迟不给撤销，等于只拖慢攻击</td><td>冷却期内点撤销 → 变更作废，钱没有动</td><td>—</td></tr>
+      <tr><td class="n">2.5</td><td>加白名单 / 改地址只限最高角色，且该角色必须已开抗钓鱼 2FA</td><td>普通运营账号修改提款地址 → 必须拒绝</td><td>—</td></tr>
+      <tr><td class="n">2.6</td><td><strong>超过阈值要多人批准</strong>，审批页展示<strong>完整交易意图</strong>（主体 + 资产 + 金额 + 目的地址 + 链 + 原因），不是流水号</td><td>审批页只显示流水号 → 不允许上线</td><td>WazirX 2024 · Bybit 2025</td></tr>
+      <tr class="s1"><td class="n">2.7</td><td><strong>策略与安全参数的变更本身也要审批</strong>：收紧可以走快路；放宽限额、降低多人批准门槛、缩短或取消等待期，<strong>必须走比业务变更更强的审批 + 强制等待期</strong></td><td>调高单日限额 → 必须走加强审批，并等待期满才生效</td><td>Drift 2026（3/27 改成 2-of-5、等待期归零，4/1 被打）</td></tr>
+      <tr class="s2"><td class="n">2.8</td><td><strong>授权凭证必须有过期时间</strong>；离链签名、预签名这类"签了先不用"的授权要单独登记</td><td>能随时列出"当前有效但还没用掉的授权"清单</td><td>Drift 2026（数周前诱导预签名）</td></tr>
+      <tr><td class="n">2.9</td><td>每笔一个<strong>唯一授权凭证</strong>：Nonce + 限时 + 逐字段绑定（主体 / 资产 / 金额 / 目的地址 / 链），<strong>执行前再复验一次</strong></td><td>重放同一凭证、授权后改金额或地址再执行 → 都必须拒绝</td><td>—</td></tr>
+      <tr><td class="n">2.10</td><td><strong>临时 / 部署期特权必须自动到期</strong>，不靠人记得回收</td><td>部署完成后，部署账号的特权自动失效</td><td>Infini 2025（部署后没回收的开发者权限，$4,950 万）</td></tr>
+      <tr class="s1"><td class="n">2.11</td><td><strong>委托类授权按出款同级审批</strong>：EIP-7702 委托、Permit / Permit2、合约 approve 这些"授权别人动钱"的签名，签名端必须解析出意图，走和转账一样的限额与多人批准</td><td>用热钱包签一笔委托 → 必须触发与同额转账相同的审批</td><td>Binance 2026（据初步分析，以太坊热钱包被委托出去，见规律 3）</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>③ 执行层</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th><th>验收</th><th>出处</th></tr></thead>
+    <tbody>
+      <tr class="s1"><td class="n">3.1</td><td><strong>业务代码禁止直连钱包 / 签名接口</strong>，必须走授权凭证。只要存在 <code>if (amount &lt; X) { wallet.transfer() }</code> 这样的代码，前面所有风控都是装饰</td><td>代码扫描：钱包客户端的调用方只能有一个</td><td>—</td></tr>
+      <tr><td class="n">3.2</td><td><strong>签名网关不含业务逻辑</strong>：只校验凭证签名 + 全字段与待签交易一致 + Nonce 未用 + 未过期</td><td>签名请求任一字段与授权凭证不一致 → 必须拒绝</td><td>—</td></tr>
+      <tr class="s1"><td class="n">3.3</td><td><strong>所见即所签</strong>：展示内容与实际待签内容由<strong>独立通道</strong>校验一致，不能由同一个可被攻破的前端既负责展示又负责构造</td><td>篡改前端 → 签名端必须发现不一致</td><td>Bybit 2025 · WazirX 2024</td></tr>
+      <tr><td class="n">3.4</td><td><strong>冷热分层 + 每个热钱包独立余额上限</strong>，由系统强制</td><td>上限之外的资金，任何一层失守都动不了</td><td>—</td></tr>
+      <tr><td class="n">3.5</td><td><strong>热钱包自动补充必须能一键停</strong>，否则出事时还在持续输血</td><td>演练：一键停止后不再出现补充交易</td><td>—</td></tr>
+      <tr><td class="n">3.6</td><td>到账以<strong>链上事件日志</strong>为准，不以"交易状态 + 入参"为准</td><td>转账返回 <code>false</code> 而不 revert 的代币 → 不计入到账</td><td>—</td></tr>
+      <tr><td class="n">3.7</td><td>币种以<strong>代币合约地址白名单</strong>为准，<code>symbol</code> 只用于展示；<strong>白名单按最高级配置管理</strong>：往里加一个地址，就是在定义什么算钱</td><td>自铸同名代币转入 → 不计入到账；白名单变更要重新认证 + 冷却 + 审计</td><td>—</td></tr>
+      <tr class="s1"><td class="n">3.8</td><td><strong>降级 / 故障切换一律失败即拒绝（fail-closed）</strong>：外部数据源不可用时<strong>停止放行</strong>，不得自动切到可信度更低的源</td><td>断开外部数据源 → 放行必须停止，而不是切到备用源</td><td>KelpDAO 2026（外部节点被 DDoS → 切到被污染的内部节点）</td></tr>
+      <tr class="s1"><td class="n">3.9</td><td><strong>冷热调拨、系统升级、密钥轮换这些"变更窗口"按最高风险时段处理</strong>：窗口内加倍审批、收紧限额、全程录制</td><td>变更窗口有单独的审批与限额配置</td><td>Upbit 2019 · BitoPro 2025</td></tr>
+      <tr class="s1"><td class="n">3.10</td><td><strong>退役钱包与地址要走完下线流程</strong>：余额清零、停止对外展示、关闭归集与充值入口，注销前持续监控余额</td><td>列出所有"已停用"地址：余额都为零，且都在监控里</td><td>CoinDCX 2026（停用钱包里堆积的充值被扫走 1,599 万 USDT）</td></tr>
+      <tr><td class="n">3.11</td><td><strong>收银台收款地址防投毒</strong>：显示完整地址，对"首尾相似、中间不同"的地址强提示</td><td>构造首尾相同的相似地址 → 必须强提示</td><td>地址投毒（成功率约 1/200，足以让攻击者持续投入）</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>④ 观测层</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th><th>验收</th><th>出处</th></tr></thead>
+    <tbody>
+      <tr class="s2"><td class="n">4.1</td><td><strong>资金不变量监控优先级最高</strong>：链上 ↔ 托管 ↔ 账本三方差异、余额突变、异常出款、<strong>收款地址变更</strong></td><td>三方对账<strong>每日清零</strong>，差异定位到单笔</td><td>Mt.Gox（两年多没人对账）</td></tr>
+      <tr class="s2"><td class="n">4.2</td><td><strong>配置台账</strong>：全部收款 / 提款地址 + 指纹 + 最后变更时间与变更人</td><td>抽查 10 个商户，1 分钟内答出"最近一次变更是谁、何时、从什么改成什么"</td><td>—</td></tr>
+      <tr><td class="n">4.3</td><td><strong>告警分级 + 值班</strong>，P0 打电话；<strong>不能把 P0 埋在 warn 日志里</strong></td><td>误报率 &lt; 20%，否则等于没有告警</td><td>—</td></tr>
+      <tr><td class="n">4.4</td><td><strong>"既不推进也不拒绝"的静默卡单必须告警</strong></td><td>构造卡单 → 必须出 P0</td><td>—</td></tr>
+      <tr><td class="n">4.5</td><td><strong>审计日志不可篡改</strong>（只能追加、不能改删），与应用日志分开存</td><td>管理员账号也删改不了审计记录</td><td>—</td></tr>
+      <tr><td class="n">4.6</td><td><strong>敏感数据禁止进入任何日志 / 遥测通道</strong></td><td>扫描日志：没有密钥、助记词、token 明文</td><td>Slope Wallet 2022（助记词被发到日志服务）</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>⑤ 止损层</h3>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th><th>验收</th><th>出处</th></tr></thead>
+    <tbody>
+      <tr class="s2"><td class="n">5.1</td><td><strong>资金熔断</strong>：单位时间出款量偏离基线 / 三方对账差异超阈值 / 同一收款地址被多个账户高频使用 → <strong>自动暂停</strong>。衡量它的是从触发到钱真正停住的秒数，不是发现得多快</td><td>演练实测：从触发到停止用了多少秒</td><td>Drift 2026（全程 128 秒，人工来不及）</td></tr>
+      <tr class="s2"><td class="n">5.2</td><td><strong>"已控制"以出向归零为准</strong>，不以"入口已关"为准：停用户提现之外，还要停签名服务、充值归集与所有内部出款任务</td><td>演练：按下停止后，所有出向交易数归零</td><td>Bitget 2026（停提现后签名又跑 2.5 小时）· Mercado Bitcoin 2026（宣布已控制后又被扫近 4 小时）</td></tr>
+      <tr><td class="n">5.3</td><td><strong>全局总开关（kill switch）必须存在：停下来要快，恢复要严</strong>。值班人员单人就能按停；恢复放行必须多方授权，开关本身不能成为单点</td><td>单个值班账号能停；单个管理员无法独自恢复</td><td>—</td></tr>
+      <tr class="s1"><td class="n">5.4</td><td><strong>资产能否冻结决定止损时限</strong>：稳定币发行方可冻结，原生币与隐私币不可。<strong>资金从可冻结换成不可冻结的那一刻，止损窗口就结束了</strong></td><td>预置发行方紧急联络路径，并演练过</td><td>Cetus 2025（靠冻结追回 $1.62 亿）· Coinsbuy 2026（攻击者直接换成 Monero）</td></tr>
+      <tr><td class="n">5.5</td><td><strong>失陷恢复预案成文</strong>（参照 NIST SP 800-57 的密钥失陷恢复要求）：通知谁、谁执行、怎么换密钥、<strong>全部密钥清单</strong>、人员培训、吊销检查、换密钥过程有人监督</td><td>每年至少一次桌面推演</td><td>—</td></tr>
+      <tr><td class="n">5.6</td><td><strong>复发防线</strong>：同一根因第二次发生，按 P0 治理事故处理</td><td>每次事故复盘都要回答"同类根因以前发生过吗"</td><td>CoinsPaid（半年两次）· BtcTurk（19 个月三次）</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>⑥ 贯穿项：人、工作电脑、第三方与依赖</h3>
+  <p class="prose">§1.1 里各机构口径的中位数：约 <strong>80%</strong> 的被盗金额不是因为代码漏洞；TRM 统计 2025 年基础设施类攻击占 <strong>76%（$22 亿）</strong>。</p>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th><th>验收</th><th>出处</th></tr></thead>
+    <tbody>
+      <tr class="s1"><td class="n">6.1</td><td><strong>开发者电脑按最高等级保护</strong>：磁盘加密、EDR、凭据不落盘、<code>.env</code> 禁止进仓库</td><td>抽查工程师电脑：加密开启、EDR 在线、仓库里没有凭据</td><td>Ronin / CoinsPaid / Radiant / Bybit / SwissBorg 的起点都在这里</td></tr>
+      <tr><td class="n">6.2</td><td><strong>受保护的变更范围要包括开发规范文件、AI 助手配置、CI 配置、依赖锁文件</strong></td><td>改这些文件 → 必须触发和生产代码同级的评审</td><td>TrapDoor（用零宽字符往 AI 助手配置里注入隐藏指令）</td></tr>
+      <tr><td class="n">6.3</td><td><strong>引入依赖要查来源与发布者历史</strong>；CI 与开发机<strong>禁止无条件执行 install 脚本</strong></td><td>新依赖没有来源记录 → 不允许合入</td><td>Shai-Hulud / CHAINDROP（波及 1,300+ 包版本、月下载 20 亿）</td></tr>
+      <tr class="s1"><td class="n">6.4</td><td><strong>发布类凭据（npm / 应用商店 / 镜像仓库 / CDN）单独按最高级管理</strong>：一旦泄露，影响的是全部用户</td><td>发布凭据单独保管、定期轮换、每次使用有审计</td><td>Ledger Connect Kit · BadgerDAO（Cloudflare key）</td></tr>
+      <tr><td class="n">6.5</td><td><strong>招聘链路也是攻击面</strong>：防冒名入职，也防员工在外部"面试"中被植入木马；已出现雇第三国"面试替身"的分工</td><td>入职前完成实名与视频核验；工作电脑不做外部面试作业</td><td>Munchables 2024（后门作者就是自家开发者）· 美国司法部 2025-06 搜查 29 个 laptop farm（16 州）；其中一案冒用 80 多名美国人的身份，在 100 多家美国公司拿到远程岗位</td></tr>
+      <tr class="s1"><td class="n">6.6</td><td><strong>对第三方零信任</strong>：托管方、渠道、operator 返回的一切都要独立校验，不单信回调或界面。<strong>安全、风控、合规类供应商（安全产品、KYT、EDR）按最高等级对待</strong>，其凭据能随时轮换；密钥类配置<strong>不放环境变量明文</strong></td><td>伪造一条渠道回调 → 必须被独立校验拦下；任一供应商凭据当天能完成轮换</td><td>Bitget 2026（根因链中的一环）· Chainalysis（在用 token 外泄）</td></tr>
+      <tr><td class="n">6.7</td><td><strong>对手方风险</strong>：渠道方自己被攻击会拖累平台，需要<strong>渠道敞口盘点 + 降级预案</strong></td><td>能列出每个渠道上的资金敞口，以及停用后的替代路径</td><td>Bitget 2026（事发后全站停提）</td></tr>
+      <tr class="s1"><td class="n">6.8</td><td><strong>能碰到资金或密钥的 AI agent，按"可被提示词注入的签名人"对待</strong>：默认只读、不授权出款类工具、所有工具调用留痕</td><td>AI agent 的工具清单里没有出款、改地址类操作</td><td>Grok-Bankr 2026-05（被摩尔斯电码指令骗出转账）</td></tr>
+    </tbody>
+  </table></div>
+
+  <details class="more">
+    <summary>展开：离中心化平台业务较远的 6 条</summary>
+  <div class="tw"><table>
+    <thead><tr><th>#</th><th>细则</th></tr></thead>
+    <tbody>
+      <tr><td class="n">A1</td><td><strong>关键密码学能力（RNG / 签名 / 加密）启动自检 + 运行时断言</strong>，检测不到硬件源就<strong>拒绝启动</strong>，而不是降级</td></tr>
+      <tr><td class="n">A2</td><td><strong>构建产物可复现，构建开关要断言"已启用"而不只是"已定义"</strong>：Coldcard 的 <code>#ifdef</code> 与 Vyper 编译器 bug 是同一类，<strong>工具链本身没被当成攻击面</strong></td></tr>
+      <tr><td class="n">A3</td><td><strong>签名请求可读化</strong>：把 Permit / Permit2 / EIP-7702 委托解析成人话："你正在授权 X 在未来 N 天内转走你的 Y"</td></tr>
+      <tr><td class="n">A4</td><td><strong>授权有效期与额度可见、可一键撤销</strong>；默认拒绝无限额度与超长有效期</td></tr>
+      <tr><td class="n">A5</td><td><strong>EIP-7702 委托请求单独强提示</strong>：它的效果不体现在用户常看的交易字段里</td></tr>
+      <tr><td class="n">A6</td><td>提示用户<strong>手输域名也可能被历史污染重定向</strong>，官方入口应通过书签 / App 而非搜索</td></tr>
+    </tbody>
+  </table></div>
+  </details>
+</section>
+
+<section id="s7">
+  <div class="eyebrow">§7</div>
+  <h2>只能做五件事时的排序</h2>
+  <p class="sub"><strong>排序标准：假设攻击者手里的账号、电脑、签名全都是真的，这件事还能不能限制损失。</strong>能限制的排前面；同样能限制的，成本低的排前面。五件事合起来覆盖了开篇④ 的四个问题。</p>
+  <div class="ranked">
+    <div class="rank"><div class="rn">1</div><div>
+      <div class="rt">不看风险分的硬上限：单笔 / 单日限额、速度上限、冷却期、超额多人批准</div>
+      <div class="rw">账号、电脑、签名全是真的时，<strong>唯一还能给损失封顶的东西</strong>。能回答"最坏情况下最多丢多少钱"，其余四件事才有意义。多人批准必须配合细则 3.3「所见即所签」，否则就是 Bybit</div>
+      <div class="rw" style="margin-top:4px;color:var(--faint)">细则 2.2 · ② 授权层 · 对应故事：Bitget、Binance（都是合法签名放行）· 开篇④ 第 3、4 问</div></div></div>
+    <div class="rank"><div class="rn">2</div><div>
+      <div class="rt">自动熔断，"已控制"以钱停止外流为准</div>
+      <div class="rw">Drift 128 秒被抽空，Bitget 停提现后签名又跑了 2.5 小时，Mercado Bitcoin 宣布"已控制"后又被扫近 4 小时。<strong>卡点不在发现，而在停下来，而且人工来不及</strong>。要演练实测：从触发到钱停住用了多少秒</div>
+      <div class="rw" style="margin-top:4px;color:var(--faint)">细则 5.1、5.2 · ⑤ 止损层 · 对应故事：Mercado Bitcoin、Bitget · 开篇④ 第 2 问</div></div></div>
+    <div class="rank"><div class="rn">3</div><div>
+      <div class="rt">三方对账每日清零 + 配置台账 + 未用授权清单</div>
+      <div class="rw">慢慢流失的损失，什么时候发现就在什么时候止住：Mt.Gox 两年多没对账。没有台账，就没法证明收款地址"没被改过"；没有授权清单，就不知道还有多少"签了没用"的授权，比如 Drift 那种数周前诱导签下的预签名</div>
+      <div class="rw" style="margin-top:4px;color:var(--faint)">细则 4.1、4.2、2.8 · ④ 观测层 · 对应故事：Mt.Gox · 开篇④ 第 2 问</div></div></div>
+    <div class="rank"><div class="rn">4</div><div>
+      <div class="rt">收款 / 提款地址白名单 + 新增冷却 + 冷却期内可撤销 + 双通道通知</div>
+      <div class="rw">账号被盗不等于钱被盗：改地址要等 24 小时才生效，期间真正的主人收到通知、能撤销。行业取值一致（Binance / OKX / Crypto.com 都是 24 小时），落地阻力小</div>
+      <div class="rw" style="margin-top:4px;color:var(--faint)">细则 2.3、2.4 · ② 授权层 · 对应：开篇④「拿退款试一下」第 3 问（改收款地址）</div></div></div>
+    <div class="rank"><div class="rn">5</div><div>
+      <div class="rt">身份只从验过签的通道取，二次验证的人必须是这笔钱的主人</div>
+      <div class="rw"><strong>成本最低</strong>：一次归属校验，就能关掉"用自己的凭据操作别人账户"这一整类问题（OWASP API 安全十大风险里排第一的"对象级授权失效"）。排最后不是因为不重要，而是它挡的是"冒用别人的身份"，挡不住"用真身份作恶"</div>
+      <div class="rw" style="margin-top:4px;color:var(--faint)">细则 1.1、1.2 · ① 身份层 · 开篇④ 第 1 问</div></div></div>
+  </div>
+  <div class="note">
+    <p class="lead">为什么没有"保护员工电脑"</p>
+    <p>六个故事里最贵的一起（Binance $63 亿）就是从工程师电脑开始的，⑥ 的细则照样要做。但电脑和人不可能防到 100%；这五件事的作用是：<strong>电脑被攻破之后，损失仍有上限，而且能很快被发现、被停下</strong>。同理，"所见即所签"（3.3）没有单列，因为它是第 1 件里多人批准的前提。</p>
+  </div>
+</section>
+
+<section id="s8">
+  <div class="eyebrow">§8</div>
+  <h2>最常见的三个误判</h2>
+  <p class="sub">三个误判有一个共同点：<strong>拿一个容易拿出来的东西（审计报告、多签、平均值），代替了真正该问的问题：最坏情况下能丢多少、谁能让钱动。</strong></p>
+  <div class="tw">
+    <table class="compact">
+      <thead><tr><th>误判</th><th>为什么错</th><th>反例</th><th>该问什么</th></tr></thead>
+      <tbody>
+        <tr><td><strong>审计过、测过、评审过，就安全</strong></td><td>审计只看代码，而约 <strong>80%</strong> 的被盗金额根因不在代码里（§1.1）。代码本身也查不全：数值精度、随机数、多年前上线的老代码，都是审计常漏的地方</td><td><strong>Balancer V2</strong>：经多家机构审计，仍因精度损失被盗 $1.28 亿<br><strong>Coldcard</strong>：随机数缺陷潜伏五年<br><strong>Truebit</strong>：上线近五年的合约被打<br><strong>Bybit / Bitget / Binance</strong>：根因都不在代码里</td><td>审计报告是"查过哪些"的清单，不是"安全"的证明。要问：审计范围之外的部分谁在管？第三方拿出审计报告或认证也一样（细则 6.6）</td></tr>
+        <tr><td><strong>有多签、私钥没丢，钱就安全</strong></td><td>多签和加密硬件保护的是"钥匙不被偷"，保护不了"用真钥匙签了一笔恶意交易"</td><td><strong>Bybit</strong>：每个签名人都看了，看的是同一个假页面<br><strong>Bitget</strong>：私钥没丢，钱照样被提走<br><strong>Drift</strong>：真实签名人的真实签名</td><td>谁能让签名系统签字？签之前有没有独立于请求方的上限和复核？（规律 1，细则 2.2、3.3）</td></tr>
+        <tr><td><strong>平均每起损失不大，风险可控</strong></td><td>损失由极少数大事件决定：2025 年 3 起占全年 69%；2026 年 1–10 月前 10 起占 92.3%</td><td><strong>Bybit</strong> $14.6 亿，约为 2025 年平均单起的 100 倍<br><strong>Binance</strong> 一起占 2026 年 10 月损失 96.8%</td><td>最坏情况下单次最多丢多少？这个数必须由系统强制，不是统计出来的（规律 2，§7 第 1 件）</td></tr>
+      </tbody>
+    </table>
+  </div>
+</section>
+
+<section id="s9">
+  <div class="eyebrow">§9</div>
+  <h2>统计口径差异（引用前必读）</h2>
+  <p class="sub">同一时段，不同机构给出的数字可以差 2 倍以上。原因有四种，见表下「差异从哪来」。</p>
+  <div class="tw"><table class="compact">
+    <thead><tr><th>时段</th><th>来源</th><th>起数</th><th>损失</th><th>算哪些事件</th><th>是否扣除冻结 / 返还</th></tr></thead>
+    <tbody>
+      <tr><td class="t" rowspan="3">2026 H1</td><td>慢雾</td><td class="amt num">182</td><td class="amt num">$9.56 亿</td><td>公开披露的区块链安全事件</td><td>未注明</td></tr>
+      <tr><td>CertiK</td><td class="amt num">344</td><td class="amt num">$13.16 亿</td><td>"黑客、诈骗与漏洞利用"，分类含钱包失陷、钓鱼、代码漏洞</td><td>未扣；扣除后 $12.0 亿 ※</td></tr>
+      <tr><td>Coinpedia 等汇总</td><td class="amt num">288</td><td class="amt num">$22.1 亿</td><td>再加上协议失效、中介机构事件</td><td>未注明</td></tr>
+      <tr><td class="t" rowspan="2">2026 Q3</td><td>CertiK</td><td class="amt num">255</td><td class="amt num">$12.8 亿</td><td>漏洞利用、钱包 / 私钥失陷、钓鱼、诈骗、跑路（rug pull）、线下胁迫等（看板分类）</td><td>未扣；扣除后 $8.79 亿</td></tr>
+      <tr><td>Hacken</td><td class="amt num">107</td><td class="amt num">$11.8 亿</td><td>只算黑客攻击</td><td>未注明</td></tr>
+      <tr><td class="t" rowspan="2">2026-10</td><td>CertiK</td><td class="amt num">95</td><td class="amt num">$65.4 亿</td><td>同上；10 月 97% 是 Binance 一起（"漏洞利用"类）</td><td>未扣；扣除后 $36.6 亿</td></tr>
+      <tr><td>PeckShield</td><td class="amt num">56</td><td class="amt num">$64.8 亿</td><td>只算"重大"攻击</td><td>未扣</td></tr>
+    </tbody>
+  </table></div>
+  <p class="prose" style="font-size:13px;color:var(--muted)">※ CertiK H1 报告（07-06）：344 起，总额 $13.16 亿，冻结与返还 $1.15 亿，扣除后 $12.0 亿。到 11 月的看板上，同样是 1–6 月，起数已补录到 406 起，各月扣除后金额相加为 $13.95 亿（见 §1.3），比报告时多出约 $1.95 亿。CertiK 看板上"扣除后 = 总额 − 冻结与返还"，但没有说明仍处于冻结状态、尚未返还的资金算不算在扣除项里。DefiLlama 只算 DeFi 协议，2026 Q1 为 $1.37–1.69 亿，时段不同，没有放进表里。</p>
+
+  <h3>差异从哪来</h3>
+  <div class="tw"><table class="compact">
+    <thead><tr><th>原因</th><th>表现</th><th>本表里的例子</th></tr></thead>
+    <tbody>
+      <tr><td><strong>算哪些事件</strong></td><td>只算黑客攻击，还是把钓鱼、钱包失陷、协议失效一起算</td><td>2026 H1：慢雾 $9.56 亿 vs 汇总口径 $22.1 亿，相差 2.3 倍</td></tr>
+      <tr><td><strong>门槛</strong></td><td>只算"重大"事件，小额不计</td><td>2026-10：PeckShield 56 起 vs CertiK 95 起，金额却几乎一样，因为钱集中在 Binance 一起</td></tr>
+      <tr><td><strong>扣不扣追回与冻结</strong></td><td>"总额"和"扣除冻结 / 返还后"是两个数</td><td>CertiK 2026-10：$65.4 亿 vs $36.6 亿</td></tr>
+      <tr><td><strong>事后修订</strong></td><td>同一家机构会补录、改数</td><td>CertiK 2026 H1：报告 344 起、扣除后 $12.0 亿，四个月后看板 406 起、$13.95 亿<br>CertiK 2026 Q3：10-02 媒体报道 247 起 / $12.6 亿，11-06 看板 255 起 / $12.8 亿</td></tr>
+    </tbody>
+  </table></div>
+
+  <div class="note red">
+    <p class="lead">引用数字的三条规矩</p>
+    <p><strong>① 趋势看同一家、同一口径的序列</strong>（§1.2 用慢雾，§1.3 用 CertiK），不要把两家的数字连成一条线。<strong>② 绝对值看具体事件</strong>，不要拿单一来源的年度总额当基线。<strong>③ 引用时写全：来源 + 总额还是扣除后 + 取数日期</strong>，例如"CertiK 看板，扣除后，截至 11-06"。</p>
+  </div>
+
+  <h3>本页数字用的口径</h3>
+  <div class="tw"><table class="compact">
+    <thead><tr><th>位置</th><th>数字</th><th>口径</th></tr></thead>
+    <tbody>
+      <tr><td>开篇①</td><td>2,351 起、约 $456.5 亿；交易所占起数 8%、金额 46%</td><td>慢雾历史累计，取数 11-06</td></tr>
+      <tr><td>§1.1</td><td>手法与对象分布、按金额的根因占比</td><td>多家机构 + 本页清单，取中位数（方法见 §1.1 折叠表）</td></tr>
+      <tr><td>§1.2</td><td>历年起数；当年最大一笔</td><td>起数用慢雾；最大一笔用单起事件金额</td></tr>
+      <tr><td>§1.3</td><td>2026 逐月、逐季</td><td>CertiK 看板，扣除冻结 / 返还后，截至 11-06</td></tr>
+      <tr><td>§2 与故事卡片</td><td>单起事件金额</td><td>各事件出处见"主要来源"；初步数字已标注</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="gloss">
+  <div class="eyebrow">附</div>
+  <h2>名词解释</h2>
+  <p class="sub">页面里出现的术语，用一句大白话解释，并给出本页对应的例子。每组先列和中心化支付、交易平台直接相关的；标「DeFi 特有」的是去中心化金融（DeFi）或跨链特有的，中心化平台基本不会遇到，读故事时知道意思即可。</p>
+
+  <h3>攻击手法</h3>
+  <div class="tw"><table class="gloss">
+    <thead><tr><th>名词</th><th>大白话</th><th>本页例子</th></tr></thead>
+    <tbody>
+      <tr><td><strong>社工攻击<br><span class="en">social engineering</span></strong></td><td>不攻击系统，攻击人：冒充招聘方、同事、客服，骗人装软件、交出密码、点开链接。拿到的是"合法身份"，所以系统很难分辨</td><td>CoinsPaid、Binance、Ronin 的假招聘</td></tr>
+      <tr><td><strong>供应链攻击<br><span class="en">supply chain attack</span></strong></td><td>不直接打目标，而是打目标依赖的东西：开源包、SDK、CI、供应商。一处得手，所有用它的人一起中招</td><td>Bybit（Safe）、Ledger Connect Kit、npm 蠕虫</td></tr>
+      <tr><td><strong>零日<br><span class="en">0day</span></strong></td><td>厂商自己还不知道、还没有补丁的漏洞。被利用时防守方"零天"准备，打补丁也来不及</td><td>Bitget：第三方安全产品的 0day 是第一环</td></tr>
+      <tr><td><strong>钓鱼 / drainer<br><span class="en">phishing / drainer</span></strong></td><td>仿冒网站或消息诱导用户签名。drainer 是卖给钓鱼团伙的"一键清空钱包"工具包</td><td>2025 年 drainer 造成的损失下降 83%</td></tr>
+      <tr><td><strong>地址投毒<br><span class="en">address poisoning</span></strong></td><td>攻击者生成一个首尾几位和你常用地址一样的地址，给你转一笔零额或小额，让它混进你的交易记录。你下次从记录里复制地址时，复制成了它的</td><td>每 200 笔投毒约有 1 笔得手；2026-01 有人一次转错 $1,240 万</td></tr>
+      <tr><td><strong>提示词注入<br><span class="en">prompt injection</span></strong></td><td>把指令藏在 AI 要读的内容里（网页、文档、消息，甚至摩尔斯电码），让 AI 把它当成主人的命令去执行</td><td>Grok-Bankr 被摩尔斯电码指令骗出转账；TrapDoor 用零宽字符往 AI 助手配置里藏指令</td></tr>
+      <tr><td><strong>闪电贷<br><span class="en">flash loan</span></strong><br><span class="tag" style="margin-top:4px">DeFi 特有</span></td><td>DeFi 里"同一笔交易内借、同一笔交易内还"的无抵押借款，金额可以上亿；还不上，整笔交易作废。它本身不是漏洞，但让攻击者零成本拿到巨额资金，去操纵价格或投票</td><td>bZx 2020 首次实战；Beanstalk、Harvest</td></tr>
+      <tr><td><strong>循环贷<br><span class="en">looping</span></strong><br><span class="tag" style="margin-top:4px">DeFi 特有</span></td><td>存入抵押品 → 借出资产 → 再存回去当抵押 → 再借，反复几轮把杠杆放大。价格一波动就可能连环清算，攻击者也常用它放大头寸</td><td>本页事件未单独列出</td></tr>
+      <tr><td><strong>重入<br><span class="en">reentrancy</span></strong><br><span class="tag" style="margin-top:4px">DeFi 特有</span></td><td>合约给对方转钱时，对方合约趁机反复回调取款函数，在余额更新之前多取几次</td><td>The DAO、Lendf.me</td></tr>
+      <tr><td><strong>治理攻击<br><span class="en">governance attack</span></strong><br><span class="tag" style="margin-top:4px">DeFi 特有</span></td><td>DeFi 项目靠持币投票做决定。攻击者临时借来或买来多数票，当场通过一个"把钱转给我"的提案</td><td>Beanstalk、BonkDAO</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>链上概念</h3>
+  <div class="tw"><table class="gloss">
+    <thead><tr><th>名词</th><th>大白话</th><th>本页例子</th></tr></thead>
+    <tbody>
+      <tr><td><strong>私钥<br><span class="en">private key</span></strong></td><td>钱包的唯一控制凭证。谁有私钥谁就能动钱；泄露了无法撤销，只能把钱尽快转走</td><td>Mt.Gox、Coincheck、热钱包被盗的大多数</td></tr>
+      <tr><td><strong>热钱包 / 冷钱包<br><span class="en">hot / cold wallet</span></strong></td><td>热钱包联网、能自动出款，方便但暴露在外；冷钱包离线保存，安全但慢。交易所通常大头放冷、小头放热</td><td>Bitget：冷钱包没事，热钱包被提走 $3.5–3.9 亿</td></tr>
+      <tr><td><strong>多签<br><span class="en">multisig</span></strong></td><td>链上的一笔转账要 N 个人里的 M 个签名才生效，比如 5 个人里要 3 个</td><td>Harmony 只要 2-of-5；Bybit 多签被假画面绕过</td></tr>
+      <tr><td><strong>托管方<br><span class="en">custodian</span></strong></td><td>替别人保管私钥、代为签名的机构或服务。用了托管方，它的界面和系统就成了自己资金链路的一部分</td><td>WazirX：托管方 Liminal 的界面显示与实际待签内容不一致</td></tr>
+      <tr><td><strong>归集<br><span class="en">sweep</span></strong></td><td>给每个用户或订单分配单独的充值地址，钱到账后，系统定时把这些零散地址里的钱汇总到主钱包。归集是后台自动跑的任务</td><td>Mercado Bitcoin：管充值地址的系统被控；CoinDCX：归集故障，充值堆在停用钱包里</td></tr>
+      <tr><td><strong>稳定币冻结<br><span class="en">stablecoin freeze</span></strong></td><td>USDT、USDC 的发行方可以冻结某个地址上的币；比特币、以太坊这类原生币没有人能冻结</td><td>Binance 约 $30 亿稳定币被冻结</td></tr>
+      <tr><td><strong>离链授权 / 委托<br><span class="en">Permit / EIP-7702</span></strong></td><td>用户只签一个名、不发交易，就授权别人以后动自己的钱（Permit）；EIP-7702 甚至能把整个钱包的执行逻辑交给别人的合约</td><td>Binance 以太坊热钱包被委托（初步分析）</td></tr>
+      <tr><td><strong>智能合约<br><span class="en">smart contract</span></strong></td><td>部署在链上、按代码自动执行的程序。部署后通常改不了，bug 也一起上链</td><td>The DAO、Balancer、Truebit</td></tr>
+      <tr><td><strong>跨链桥<br><span class="en">bridge</span></strong><br><span class="tag" style="margin-top:4px">DeFi 特有</span></td><td>把资产从一条链"搬"到另一条链：在 A 链锁住原币，在 B 链发等量的映射币。锁住的钱很多、验证逻辑复杂，按慢雾统计平均每起损失在各类里最高</td><td>Ronin、Wormhole、Nomad、KelpDAO</td></tr>
+      <tr><td><strong>预言机<br><span class="en">oracle</span></strong><br><span class="tag" style="margin-top:4px">DeFi 特有</span></td><td>把链外数据（主要是价格）喂给链上合约的服务。合约照它给的价格算抵押和清算；价格被操纵，合约就按假价格放钱</td><td>Mango、Cream、Harvest</td></tr>
+    </tbody>
+  </table></div>
+
+  <h3>防御概念</h3>
+  <div class="tw"><table class="gloss">
+    <thead><tr><th>名词</th><th>大白话</th><th>本页例子</th></tr></thead>
+    <tbody>
+      <tr><td><strong>所见即所签<br><span class="en">what you see is what you sign</span></strong></td><td>签名或审批的人在屏幕上看到的内容，必须和实际签出去的是同一份数据，并且由独立通道核对过</td><td>Bybit、WazirX 都是看到的和签的不一致；细则 3.3</td></tr>
+      <tr><td><strong>多人批准<br><span class="en">four-eyes</span></strong></td><td>业务系统里的审批：一笔操作要两个以上的人分别批准。和多签的区别：多签在链上，多人批准在业务系统里</td><td>细则 2.6；没有"所见即所签"配合，几个人一起看假页面也没用（Bybit）</td></tr>
+      <tr><td><strong>时间锁<br><span class="en">timelock</span></strong></td><td>关键变更提交后要等一段时间才生效，留出发现和撤销的窗口</td><td>Drift 被打前 5 天把时间锁改成 0</td></tr>
+      <tr><td><strong>冷却期<br><span class="en">cooldown</span></strong></td><td>新增提款地址后，一段时间内不能向它大额提款，期间主人能撤销。业内常见 24 小时</td><td>细则 2.3、2.4</td></tr>
+      <tr><td><strong>三方对账<br><span class="en">reconciliation</span></strong></td><td>把链上实际余额、渠道或托管方的记录、平台自己的账本三份数据逐笔对齐，差异当天定位到单笔</td><td>Mt.Gox 两年多没对账；细则 4.1</td></tr>
+      <tr><td><strong>熔断 / 总开关<br><span class="en">circuit breaker / kill switch</span></strong></td><td>熔断：出款量异常时系统自动暂停；总开关：人工一键停掉所有出款。衡量它们只看一件事：钱多久真正停下来</td><td>Drift 128 秒被抽空；Mercado Bitcoin 宣布已控制后又被扫近 4 小时；细则 5.1–5.3</td></tr>
+      <tr><td><strong>KYT<br><span class="en">Know Your Transaction</span></strong></td><td>交易风险筛查：检查一笔链上资金是否来自或流向被盗、受制裁、混币等高风险地址</td><td>Chainalysis 在用 token 外泄（细则 6.6）</td></tr>
+      <tr><td><strong>失败即拒绝 / 失败即放行<br><span class="en">fail-closed / fail-open</span></strong></td><td>出错或依赖不可用时，默认拒绝 / 默认放行。资金相关的判断必须默认拒绝</td><td>KelpDAO 故障切换到被污染的节点；Coldcard 硬件随机数不可用时悄悄退回软件随机数</td></tr>
+    </tbody>
+  </table></div>
+</section>
+
+<section id="src">
+  <div class="eyebrow">附</div>
+  <h2>主要来源</h2>
+  <p class="sub">按页面结构分组，最后一列是这些来源在正文里用在哪。取数截至 2026-11-06；标"初步"的来源是事发后几天内的分析，结论可能修订。</p>
+  <h3>统计与报告</h3>
+  <div class="tw"><table class="srcs compact">
+    <thead><tr><th>主题</th><th>来源</th><th>用在哪</th></tr></thead>
+    <tbody>
+      <tr><td>慢雾事故库与年度 / 中期报告</td><td><a href="https://hacked.slowmist.io/" target="_blank" rel="noopener">慢雾 Hacked 事故库</a> · <a href="https://slowmist.medium.com/slowmist-2026-mid-year-blockchain-security-and-aml-report-75e0862179ef" target="_blank" rel="noopener">慢雾 2026 中期报告</a> · <a href="https://slowmist.medium.com/2025-blockchain-security-and-aml-annual-report-9f85183d5461" target="_blank" rel="noopener">慢雾 2025 年度报告</a> · <a href="https://www.slowmist.com/report/2024-Blockchain-Security-and-AML-Annual-Report(EN).pdf" target="_blank" rel="noopener">慢雾 2024 年度报告</a> · <a href="https://www.slowmist.com/report/2023-Blockchain-Security-and-AML-Annual-Report(EN).pdf" target="_blank" rel="noopener">慢雾 2023 年度报告</a> · <a href="https://slowmist.medium.com/our-review-of-the-blockchain-security-industry-in-2021-with-global-losses-exceeding-9-8-billion-60d93efbfca3" target="_blank" rel="noopener">慢雾 2021 年度回顾</a></td><td>开篇① 累计数字 · §1.2 历年起数 · §9</td></tr>
+      <tr><td>攻击手法与根因分布</td><td><a href="https://www.halborn.com/reports/top-100-defi-hacks-2025" target="_blank" rel="noopener">Halborn: Top 100 DeFi Hacks</a> · <a href="https://www.trmlabs.com/reports-and-whitepapers/2026-crypto-crime-report" target="_blank" rel="noopener">TRM: 2026 Crypto Crime Report</a> · <a href="https://www.certik.com/skynet-report/certik-hack3d-h1-2026-report" target="_blank" rel="noopener">CertiK Hack3D H1 2026</a> · <a href="https://panews.io/articles/01a13f1d-d4e0-7615-bccc-734aaee80e65" target="_blank" rel="noopener">PANews / Hacken Q3 2026</a> · <a href="https://hacked.slowmist.io/statistics/?c=all" target="_blank" rel="noopener">慢雾 Hacked 统计</a></td><td>§1.1 两张环形图与根因占比</td></tr>
+      <tr><td>2026 逐月 / Q3 / 10 月</td><td><a href="https://www.certik.com/certik-report/dashboard" target="_blank" rel="noopener">CertiK 看板（取数 11-06，11-09 复核）</a> · <a href="https://www.certik.com/blog/certik-hack3d-h1-2026-report" target="_blank" rel="noopener">CertiK H1 2026 报告博客（07-06）</a> · <a href="https://www.coininsider.org/news/crypto-lost-1-26-billion-to-hacks-in-q3-even-as-bitcoin-posted-its-best-quarter-since-2024/" target="_blank" rel="noopener">CoinInsider: Q3 $12.6 亿</a> · <a href="https://incrypted.com/en/losses-from-hacker-attacks-in-october-reached-6-48-billion-745-more-than-in-september/" target="_blank" rel="noopener">Incrypted / PeckShield: 10 月与 1–10 月</a> · <a href="https://panews.io/articles/01a13f1d-d4e0-7615-bccc-734aaee80e65" target="_blank" rel="noopener">PANews / Hacken: Q3</a> · <a href="https://tokenpost.com/news/technology/48165" target="_blank" rel="noopener">TokenPost: 10 月各家口径</a></td><td>§1.3 · §9</td></tr>
+      <tr><td>年度资金流与归因</td><td><a href="https://www.chainalysis.com/blog/crypto-hacking-stolen-funds-2026/" target="_blank" rel="noopener">Chainalysis: 2025 Crypto Theft Reaches $3.4B</a> · <a href="https://www.trmlabs.com/resources/blog/north-korea-stole-76-of-all-crypto-hack-value-in-2026-with-just-two-attacks" target="_blank" rel="noopener">TRM Labs: North Korea Stole 76% of 2026 Hack Value</a> · <a href="https://www.trmlabs.com/resources/blog/north-korea-and-the-industrialization-of-cryptocurrency-theft" target="_blank" rel="noopener">TRM: Industrialization of Crypto Theft</a></td><td>开篇①「谁干的」· §2 侧表 · ⑥ 导语</td></tr>
+    </tbody>
+  </table></div>
+  <h3>六个故事（按卡片顺序）</h3>
+  <div class="tw"><table class="srcs compact">
+    <thead><tr><th>主题</th><th>来源</th><th>用在哪</th></tr></thead>
+    <tbody>
+      <tr><td>1 Mt.Gox</td><td><a href="https://blog.wizsec.jp/2017/07/breaking-open-mtgox-1.html" target="_blank" rel="noopener">WizSec: Breaking open the MtGox case</a> · <a href="https://blog.wizsec.jp/2017/07/comments-on-mark-karpeles-trial.html" target="_blank" rel="noopener">WizSec: Comments on Karpelès trial</a></td><td>故事 1 · 细则 4.1</td></tr>
+      <tr><td>2 CoinsPaid / Alphapo</td><td><a href="https://coinspaid.com/tpost/0zx28tmj51-coinspaid-is-back-to-processing-after-be/" target="_blank" rel="noopener">CoinsPaid 官方复盘</a> · <a href="https://github.com/tayvano/lazarus-bluenoroff-research/blob/main/hacks-and-thefts/alphapo_coinspaid.md" target="_blank" rel="noopener">Lazarus 研究档案</a></td><td>故事 2 · 细则 5.6</td></tr>
+      <tr><td>3 Bybit / WazirX / SwissBorg</td><td><a href="https://www.sygnia.co/blog/sygnia-investigation-bybit-hack/" target="_blank" rel="noopener">Sygnia: Bybit 调查</a> · <a href="https://en.wikipedia.org/wiki/2024_WazirX_hack" target="_blank" rel="noopener">Wikipedia: 2024 WazirX hack</a> · <a href="https://swissborg.com/blog/swissborg-security-update-kiln-breach" target="_blank" rel="noopener">SwissBorg: Kiln Breach</a></td><td>故事 3 · 规律 5 · 细则 3.3</td></tr>
+      <tr><td>4 Bitget</td><td><a href="https://www.coindesk.com/markets/2026/09/25/bitget-s-usd351-million-hack-happened-via-spoofed-transfers-not-private-keys-ceo-gray-chen-says" target="_blank" rel="noopener">CoinDesk: spoofed transfers, not private keys</a> · <a href="https://dfns.co/article/the-bitget-hack" target="_blank" rel="noopener">DFNS: The Bitget Hack（引 Mandiant / 慢雾中期报告）</a></td><td>故事 4 · 细则 2.1、6.6</td></tr>
+      <tr><td>5 Binance</td><td><a href="https://techcrunch.com/2026/11/03/researchers-warned-of-north-korean-hacking-tactics-years-before-record-6-3b-binance-heist" target="_blank" rel="noopener">TechCrunch: 入侵路径（Binance 自述）</a> · <a href="https://shieldworkz.com/blogs/threat-intelligence-report-on-the-binance-hot-wallet-infrastructure" target="_blank" rel="noopener">Shieldworkz: 时间线与 EIP-7702 细节（厂商初步分析）</a> · <a href="https://ctvnews.ca/business/article/worlds-biggest-crypto-heist-hackers-steal-us63-billion-from-binance" target="_blank" rel="noopener">CTV / Reuters</a></td><td>故事 5 · 开篇① · 规律 3</td></tr>
+      <tr><td>6 Mercado Bitcoin</td><td><a href="https://www.pymnts.com/cryptocurrency/2026/mercado-bitcoin-hack-8-million-larger-than-first-reported/" target="_blank" rel="noopener">PYMNTS: Mercado Bitcoin</a> · <a href="https://www.coindesk.com/business/2026/11/05/mercado-bitcoin-hack-continued-hours-after-exchange-said-attack-was-contained-report-finds" target="_blank" rel="noopener">CoinDesk: 宣布已控制后仍持续数小时</a></td><td>故事 6 · 细则 5.2</td></tr>
+    </tbody>
+  </table></div>
+  <h3>其他重点事件</h3>
+  <div class="tw"><table class="srcs compact">
+    <thead><tr><th>主题</th><th>来源</th><th>用在哪</th></tr></thead>
+    <tbody>
+      <tr><td>Drift / KelpDAO 2026</td><td><a href="https://www.coindesk.com/tech/2026/04/19/2026-s-biggest-crypto-exploit-kelp-dao-hit-for-usd292-million-with-wrapped-ether-stranded-across-20-chains" target="_blank" rel="noopener">CoinDesk: Kelp DAO $292M</a> · <a href="https://chainup.com/blog/north-korea-crypto-hack-report-2026-drift-kelpdao-exploits/" target="_blank" rel="noopener">ChainUp: Drift &amp; KelpDAO 复盘</a></td><td>开篇①「有多快」· 细则 2.7、3.8</td></tr>
+      <tr><td>Coldcard 熵事件</td><td><a href="https://engineering.block.xyz/blog/predictable-rng-fallback-and-32-bit-reseed-in-coldcard-firmware" target="_blank" rel="noopener">Block Engineering: Predictable RNG Fallback</a> · <a href="https://blog.coinkite.com/entropy-technical-backgrounder/" target="_blank" rel="noopener">Coinkite 官方技术背景</a> · <a href="https://blocksec.com/blog/coldcard-entropy-failure-seed-recovery" target="_blank" rel="noopener">BlockSec 分析</a></td><td>开篇② · 规律 4 · 附录 A1–A2</td></tr>
+      <tr><td>CoinDCX 2026</td><td><a href="https://theblock.co/news/business/2026-10-25-coindcx-confirms-16-million-loss-from-retired-wallets-days-after-ceo-called-breach-reports-a-false-alarm-431617" target="_blank" rel="noopener">The Block: CoinDCX 退役钱包</a></td><td>细则 3.10</td></tr>
+      <tr><td>Chainalysis 2026</td><td><a href="https://www.theregister.com/cyber-crime/2026/11/05/october-crypto-tracker-hack-access-cracked-law-enforcement-tokens-packed/5307852" target="_blank" rel="noopener">The Register: Chainalysis 入侵</a></td><td>细则 6.6</td></tr>
+      <tr><td>Coinsbuy 2026（支付机构）</td><td><a href="https://www.coindesk.com/business/2026/08/10/crypto-exchange-coinsbuy-loses-usd8-million-in-coordinated-two-blockchain-attack" target="_blank" rel="noopener">CoinDesk</a> · <a href="https://forklog.com/en/experts-reveal-details-of-8-million-coinsbuy-hack/" target="_blank" rel="noopener">ForkLog 细节</a></td><td>故事 4 类似案例 · 细则 5.4</td></tr>
+      <tr><td>BitoPro / Coinbase</td><td><a href="https://www.bleepingcomputer.com/news/security/bitopro-exchange-links-lazarus-hackers-to-11-million-crypto-heist/" target="_blank" rel="noopener">BleepingComputer: BitoPro</a> · <a href="https://thehackernews.com/2025/05/coinbase-agents-bribed-data-of-1-users.html" target="_blank" rel="noopener">The Hacker News: Coinbase 客服受贿</a></td><td>细则 1.7、1.8</td></tr>
+      <tr><td>BtcTurk 2025</td><td><a href="https://www.halborn.com/blog/post/explained-the-btcturk-hack-august-2025" target="_blank" rel="noopener">Halborn: BtcTurk 2025-08</a></td><td>§2 清单 · 细则 5.6</td></tr>
+      <tr><td>Grok-Bankr 2026-05</td><td><a href="https://giskard.ai/knowledge/how-grok-got-prompt-injected-an-x-user-drained-150-000-from-an-ai-wallet" target="_blank" rel="noopener">Giskard: 攻击过程复盘</a> · <a href="https://www.cequence.ai/blog/ai/encoded-prompt-injection-action-layer/" target="_blank" rel="noopener">Cequence: 编码型提示词注入</a>（金额各家报道 $15–20 万）</td><td>§2 清单 · 规律 6 · 细则 6.8</td></tr>
+      <tr><td>Balancer V2</td><td><a href="https://research.checkpoint.com/2025/how-an-attacker-drained-128m-from-balancer-through-rounding-error-exploitation/" target="_blank" rel="noopener">Check Point Research</a> · <a href="https://blocksec.com/blog/in-depth-analysis-the-balancer-v2-exploit" target="_blank" rel="noopener">BlockSec 深度分析</a></td><td>§8</td></tr>
+      <tr><td>跨链桥根因</td><td><a href="https://www.certik.com/blog/poly-network-incident-analysis" target="_blank" rel="noopener">CertiK: Poly Network</a> · <a href="https://www.elliptic.co/blog/analysis/nomad-loses-156-million-in-seventh-major-crypto-bridge-exploit-of-2022" target="_blank" rel="noopener">Elliptic: Nomad</a> · <a href="https://www.elliptic.co/insights/the-top-crypto-hacks-of-2022/" target="_blank" rel="noopener">Elliptic: Top crypto hacks of 2022</a></td><td>§2 清单 · §3</td></tr>
+      <tr><td>早期事件史</td><td><a href="https://en.bitcoin.it/wiki/Value_overflow_incident" target="_blank" rel="noopener">Bitcoin Wiki: Value overflow incident（2010）</a> · <a href="https://hacken.io/discover/crypto-hacks/" target="_blank" rel="noopener">Hacken: Biggest Crypto Hacks &amp; Their Causes</a> · <a href="https://crystalintelligence.com/investigations/the-10-biggest-crypto-hacks-in-history/" target="_blank" rel="noopener">Crystal: 10 Biggest Crypto Hacks in History</a></td><td>§2 清单 2010–2021</td></tr>
+    </tbody>
+  </table></div>
+  <h3>手法与专题</h3>
+  <div class="tw"><table class="srcs compact">
+    <thead><tr><th>主题</th><th>来源</th><th>用在哪</th></tr></thead>
+    <tbody>
+      <tr><td>地址投毒</td><td><a href="https://blockaid.io/blog/address-poisoning-the-growing-threat-draining-millions-from-crypto-users" target="_blank" rel="noopener">Blockaid 2026-03-09：6,540 万笔、约 31.6 万笔得手</a> · <a href="https://docs.blockaid.io/docs/security-incidents/12m-address-poisoning-jan-30-2026" target="_blank" rel="noopener">Blockaid 事件页：2026-01-30 损失 4,556 ETH</a></td><td>§2 侧表 · 细则 3.11 · 名词解释</td></tr>
+      <tr><td>Web3 钓鱼</td><td><a href="https://slowmist.medium.com/slowmist-analysis-of-web3-phishing-techniques-ceb1a41d1bd5" target="_blank" rel="noopener">SlowMist: Analysis of Web3 Phishing Techniques</a> · <a href="https://deepstrike.io/blog/crypto-wallet-drainer-statistics" target="_blank" rel="noopener">DeepStrike 汇总的 ScamSniffer 年度统计</a></td><td>§2 侧表</td></tr>
+      <tr><td>供应链（npm / PyPI / AI 配置）</td><td><a href="https://www.microsoft.com/en-us/security/blog/2026/08/04/chaindrop-supply-chain-compromise-anatomy-self-propagating-worm/" target="_blank" rel="noopener">Microsoft: ChainDrop 蠕虫解剖</a> · <a href="https://unit42.paloaltonetworks.com/npm-supply-chain-attack/" target="_blank" rel="noopener">Unit 42: Shai-Hulud</a> · <a href="https://phoenix.security/accelerating-supply-chain-attacks-npm-pypi-vsx-ai-enabled-2026/" target="_blank" rel="noopener">Phoenix Security: 2026 供应链全景</a> · <a href="https://www.ledger.com/blog/security-incident-report" target="_blank" rel="noopener">Ledger 安全事件报告</a> · <a href="https://labs.cloudsecurityalliance.org/research/csa-research-note-trapdoor-multi-ecosystem-supply-chain-ai-t" target="_blank" rel="noopener">CSA 研究笔记：TrapDoor 零宽字符写入 CLAUDE.md / .cursorrules</a> · <a href="https://phoenix.security/trapdoor-supply-chain-ai-poisoning-npm-pypi-crates/" target="_blank" rel="noopener">Phoenix Security: TrapDoor 跨 npm / PyPI / Crates.io</a></td><td>细则 6.2–6.4 · 规律 6 · §2 侧表</td></tr>
+      <tr><td>前端 / DNS / BGP 劫持</td><td><a href="https://cointelegraph.com/explained/what-is-dns-hijacking-how-it-took-down-curve-finances-website" target="_blank" rel="noopener">Cointelegraph: Curve DNS 劫持</a> · <a href="https://protos.com/compound-finance-and-celer-network-websites-compromised-in-front-end-attacks/" target="_blank" rel="noopener">Protos: Compound 与 Celer 前端</a></td><td>§2 清单</td></tr>
+      <tr><td>朝鲜 IT worker</td><td><a href="https://www.state.gov/releases/office-of-the-spokesperson/2026/07/alert-to-countries-companies-and-other-entities-regarding-north-korean-it-workers" target="_blank" rel="noopener">美国国务院 2026-07 联合警报</a> · <a href="https://thehackernews.com/2026/08/researchers-built-fake-crypto-startup.html" target="_blank" rel="noopener">The Hacker News: 假创业公司钓出三名 DPRK 求职者</a> · <a href="https://www.justice.gov/opa/pr/justice-department-announces-coordinated-nationwide-actions-combat-north-korean-remote" target="_blank" rel="noopener">美国司法部 2025-06-30 新闻稿：29 个 laptop farm、80 多人身份被冒用</a></td><td>§2 侧表 · 细则 6.5</td></tr>
+      <tr><td>AI 相关攻击</td><td><a href="https://cointelegraph.com/news/phishing-deepfakes-supply-chain-attacks-to-fuel-2026-s-biggest-crypto-hacks-certik" target="_blank" rel="noopener">Cointelegraph / CertiK: 2026 展望</a> · <a href="https://chainup.com/blog/crypto-hacks-2026-infrastructure-security-ai-attacks/" target="_blank" rel="noopener">ChainUp: AI 攻击转向基础设施</a> · <a href="https://cointelegraph.com/news/north-korean-hackers-use-ai-enabled-social-engineering-latest-attack" target="_blank" rel="noopener">Cointelegraph: Zerion 2026-04 遭 AI 辅助社工</a></td><td>规律 6</td></tr>
+    </tbody>
+  </table></div>
+  <h3>Web2 对照</h3>
+  <div class="tw"><table class="srcs compact">
+    <thead><tr><th>主题</th><th>来源</th><th>用在哪</th></tr></thead>
+    <tbody>
+      <tr><td>Equifax / 孟加拉央行</td><td><a href="https://www.ftc.gov/enforcement/refunds/equifax-data-breach-settlement" target="_blank" rel="noopener">FTC: Equifax Data Breach Settlement</a> · <a href="https://fortune.com/2016/05/15/swift-responsible-bangladesh-heist" target="_blank" rel="noopener">Fortune / Reuters: 孟加拉央行 $9.51 亿指令、4 笔 $8,100 万得手</a> · <a href="https://connortumbleson.com/2018/11/12/the-greatest-bank-heist/" target="_blank" rel="noopener">The Greatest Bank Heist（复盘：打印机、Jupiter、拼写错误）</a> · <a href="https://law.com/legaltechnews/2018/09/11/how-hackers-executed-one-of-the-biggest-bank-heists-in-history" target="_blank" rel="noopener">Law.com: 司法部起诉书归因朝鲜</a></td><td>开篇②</td></tr>
+    </tbody>
+  </table></div>
+
+  <p class="prose" style="font-size:13px;color:var(--muted)">§2 事件清单 92 行没有逐行列出处，可在慢雾事故库按名称检索。</p>
+
+  <div class="foot">
+    <strong>使用纪律</strong>：这些数据适合用来定控制的取值和优先级，<strong>不能用来证明某个平台有没有某个问题</strong>。一个平台的现状，只能以它自己的代码和生产日志为准。
+  </div>
+</section>
+
+</div>
+</div>
+
+<script>
+(function(){
+  var tbodies = Array.prototype.slice.call(document.querySelectorAll('#inv tbody[data-era]'));
+  var rows = Array.prototype.slice.call(document.querySelectorAll('#inv tbody tr[data-tags]'));
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip[data-tag]'));
+  var q = document.getElementById('q');
+  var count = document.getElementById('count');
+  var total = rows.length;
+  var active = [];
+
+  rows.forEach(function(r){ r._text = r.textContent.toLowerCase(); });
+
+  function apply(){
+    var term = (q.value || '').trim().toLowerCase();
+    var shown = 0;
+    rows.forEach(function(r){
+      var tags = r.getAttribute('data-tags').split(' ');
+      var okTag = active.length === 0 || active.some(function(t){ return tags.indexOf(t) !== -1; });
+      var okTerm = !term || r._text.indexOf(term) !== -1;
+      var vis = okTag && okTerm;
+      r.hidden = !vis;
+      if (vis) shown++;
+    });
+    tbodies.forEach(function(tb){
+      var any = Array.prototype.slice.call(tb.querySelectorAll('tr[data-tags]'))
+        .some(function(r){ return !r.hidden; });
+      tb.hidden = !any;
+    });
+    count.textContent = shown + ' / ' + total;
+  }
+
+  chips.forEach(function(c){
+    c.addEventListener('click', function(){
+      var t = c.getAttribute('data-tag');
+      var i = active.indexOf(t);
+      if (i === -1){ active.push(t); c.setAttribute('aria-pressed','true'); }
+      else { active.splice(i,1); c.setAttribute('aria-pressed','false'); }
+      apply();
+    });
+  });
+  q.addEventListener('input', apply);
+  apply();
+})();
+</script>
+<script>
+(function(){
+  var btn = document.getElementById('copy-skill');
+  var pre = document.getElementById('skill-text');
+  if (!btn || !pre) return;
+  function selectText(){
+    var r = document.createRange(); r.selectNodeContents(pre);
+    var s = window.getSelection(); s.removeAllRanges(); s.addRange(r);
+  }
+  function done(msg){
+    btn.textContent = msg;
+    setTimeout(function(){ btn.textContent = '复制全文'; }, 2000);
+  }
+  btn.addEventListener('click', function(){
+    var text = pre.textContent;
+    try {
+      navigator.clipboard.writeText(text).then(function(){ done('已复制'); }, function(){ selectText(); done('已选中，按 Ctrl/⌘+C 复制'); });
+    } catch (e) { selectText(); done('已选中，按 Ctrl/⌘+C 复制'); }
+  });
+})();
+</script>
+
+<script>
+(function(){
+  var links = Array.prototype.slice.call(document.querySelectorAll('.side nav a[href^="#"]'));
+  var items = links.map(function(a){ return { a:a, el:document.getElementById(a.getAttribute('href').slice(1)) }; })
+                   .filter(function(x){ return x.el; });
+  var nav = document.querySelector('.side nav');
+  var current = null, ticking = false;
+  function update(){
+    ticking = false;
+    var offset = window.innerHeight * 0.25, pick = items[0];
+    for (var i = 0; i < items.length; i++){
+      if (items[i].el.getBoundingClientRect().top <= offset) pick = items[i];
+    }
+    if (!pick || pick === current) return;
+    if (current) current.a.removeAttribute('aria-current');
+    pick.a.setAttribute('aria-current', 'true');
+    current = pick;
+    if (nav && nav.scrollWidth > nav.clientWidth + 4){
+      nav.scrollLeft = pick.a.offsetLeft - nav.offsetLeft - nav.clientWidth / 2 + pick.a.clientWidth / 2;
+    } else {
+      var side = document.querySelector('.side');
+      if (side && side.scrollHeight > side.clientHeight){
+        var r = pick.a.getBoundingClientRect(), s = side.getBoundingClientRect();
+        if (r.top < s.top + 40 || r.bottom > s.bottom - 40) side.scrollTop += r.top - s.top - side.clientHeight / 2;
+      }
+    }
+  }
+  window.addEventListener('scroll', function(){ if (!ticking){ ticking = true; requestAnimationFrame(update); } }, { passive:true });
+  window.addEventListener('resize', update);
+  update();
+})();
+</script>
+</body>
+</html>
 
