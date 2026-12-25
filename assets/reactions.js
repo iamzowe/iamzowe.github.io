@@ -1,6 +1,6 @@
 // 访问数和点赞。页面里需要：
 //   <p data-rx-meta hidden></p>      标题下方的小字
-//   <div data-rx-like hidden></div>  悬浮点赞按钮
+//   <div data-rx-like hidden></div>  悬浮点赞按钮，目录页不放
 //   <script defer src=".../assets/reactions.js" data-page-key="页面标识"></script>
 // 接口连不上时两处都保持隐藏，不影响阅读。
 (function () {
@@ -106,8 +106,9 @@
 
   function render() {
     if (meta) {
-      meta.textContent = line(state.viewCount) + "次访问 · " + line(state.likeCount) + "赞";
-      meta.title = full(state.viewCount) + " 次访问 · " + full(state.likeCount) + " 赞";
+      // 没有点赞按钮的页面（目录页）只显示访问数
+      meta.textContent = line(state.viewCount) + "次访问" + (box ? " · " + line(state.likeCount) + "赞" : "");
+      meta.title = full(state.viewCount) + " 次访问" + (box ? " · " + full(state.likeCount) + " 赞" : "");
       meta.hidden = false;
     }
     if (box) {

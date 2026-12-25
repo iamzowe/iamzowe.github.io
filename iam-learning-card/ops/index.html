@@ -55,10 +55,19 @@ pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;paddi
 pre code{background:none;padding:0}
 hr{border:0;border-top:1px solid var(--line);margin:28px 0}
 code{background:var(--panel);padding:1px 5px;border-radius:4px}
+/* 点赞按钮：宽屏给右下角按钮留空位，窄屏放进顶部目录栏右端 */
+@media (min-width:901px){main{padding-right:76px}}
+@media (max-width:900px){
+ body [data-rx-like]{top:9px;bottom:auto}
+ body .rx-btn{flex-direction:row;gap:5px;width:auto;height:34px;padding:0 13px}
+ body .rx-btn svg{width:16px;height:16px}
+ body .rx-tip{right:0;top:calc(100% + 12px);transform:none}
+}
 </style>
 </head>
 <body>
 <button class="toc-toggle" onclick="document.querySelector('nav.toc').classList.toggle('open')">目录</button>
+<div data-rx-like hidden></div>
 <div class="layout">
 <nav class="toc"><a class="toc-home" href="../index.html">← 系列首页</a><div class="toc-title">目录</div>
 <a class="toc-l2" href="#s1">开始之前</a>
@@ -116,6 +125,7 @@ code{background:var(--panel);padding:1px 5px;border-radius:4px}
 </nav>
 <main>
 <h1>刷 U 的生意：U 卡平台怎么运营</h1>
+<p data-rx-meta hidden></p>
 
 <h2 id="s1">开始之前</h2>
 
@@ -399,6 +409,8 @@ code{background:var(--panel);padding:1px 5px;border-radius:4px}
   links.forEach(function(a){a.addEventListener('click',function(){if(window.innerWidth<=900)document.querySelector('nav.toc').classList.remove('open');});});
 })();
 </script>
+<script defer src="../../assets/posthog.js"></script>
+<script defer src="../../assets/reactions.js" data-page-key="iam-learning-card/ops"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a8b060362a474240bd50fec1d8728cd1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

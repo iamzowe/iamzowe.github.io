@@ -21,11 +21,13 @@ h1{font-size:28px;line-height:1.35;margin:0 0 12px}
 .order{margin:28px 0 0;font-size:15px}
 footer{margin-top:40px;padding-top:16px;border-top:1px solid var(--line);color:var(--muted);font-size:13px}
 footer a{color:var(--link)}
+h1+[data-rx-meta]{margin:0 0 12px}
 </style>
 </head>
 <body>
 <main>
 <h1>从刷卡到刷 U：U 卡系列文章</h1>
+<p data-rx-meta hidden></p>
 <p class="lead">三篇文章从同一笔 100 美元出发：先讲清卡怎么转、钱怎么走，再讲平台要搭哪些系统、这门生意怎么运营。</p>
 
 <a class="card" href="intro/index.html">
@@ -50,6 +52,8 @@ footer a{color:var(--link)}
 
 <footer>正文和插图采用 CC BY-NC-ND 4.0 许可协议，见 <a href="LICENSE">LICENSE</a>。</footer>
 </main>
+<script defer src="../assets/posthog.js"></script>
+<script defer src="../assets/reactions.js" data-page-key="iam-learning-card"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a8b060362a474240bd50fec1d8728cd1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>

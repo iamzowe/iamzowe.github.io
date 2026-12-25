@@ -49,10 +49,19 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
  .toc-toggle{display:block;position:sticky;top:0;z-index:5;width:100%;padding:12px 16px;border:0;border-bottom:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-weight:600;text-align:left}
  main{padding:20px 16px 60px}
 }
+/* 点赞按钮：宽屏给右下角按钮留空位，窄屏放进顶部目录栏右端 */
+@media (min-width:901px){main{padding-right:76px}}
+@media (max-width:900px){
+ body [data-rx-like]{top:9px;bottom:auto}
+ body .rx-btn{flex-direction:row;gap:5px;width:auto;height:34px;padding:0 13px}
+ body .rx-btn svg{width:16px;height:16px}
+ body .rx-tip{right:0;top:calc(100% + 12px);transform:none}
+}
 </style>
 </head>
 <body>
 <button class="toc-toggle" onclick="document.querySelector('nav.toc').classList.toggle('open')">目录</button>
+<div data-rx-like hidden></div>
 <div class="layout">
 <nav class="toc"><a class="toc-home" href="../index.html">← 系列首页</a><div class="toc-title">目录</div>
 <a class="toc-l2" href="#s1">导读</a>
@@ -92,6 +101,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </nav>
 <main>
 <h1>从刷卡到刷 U：传统卡与 U 卡的信息流和资金流</h1>
+<p data-rx-meta hidden></p>
 <h2 id="s1">导读</h2>
 <p><strong>现实场景</strong>：Bob 在街角咖啡店给团队买了 20 杯咖啡，共 100 美元。他刷的是 U 卡，App 里少了 100 USDT，咖啡店收到的却是美元。</p>
 <p><strong>疑问</strong>：谁把 USDT 换成了美元？钱又是怎么到咖啡店手里的？</p>
@@ -1329,6 +1339,8 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
   links.forEach(function(a){a.addEventListener('click',function(){if(window.innerWidth<=900)document.querySelector('nav.toc').classList.remove('open');});});
 })();
 </script>
+<script defer src="../../assets/posthog.js"></script>
+<script defer src="../../assets/reactions.js" data-page-key="iam-learning-card/intro"></script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a8b060362a474240bd50fec1d8728cd1"}'></script><!-- End Cloudflare Web Analytics -->
 </body>
 </html>
