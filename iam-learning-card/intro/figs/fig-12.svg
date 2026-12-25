@@ -17,7 +17,7 @@
     </linearGradient>
   </defs>
   <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">A 预充值法币：充值那一刻就换成美元，之后和预付卡一样</text>
-  <text x="24" y="47" font-size="10.5" fill="#5d6066">代表产品：Crypto.com VISA 预付卡（充值时换汇，加密资产不能直接充进卡）</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">代表产品：Crypto.com Visa 预付卡（充值时换汇，加密资产不能直接充进卡）</text>
   <text x="24" y="61" font-size="10.5" fill="#5d6066">假设 1 U = 1 美元，不计手续费</text>
   <g stroke="#e1dfd9" stroke-width="1">
     <line x1="24" y1="98" x2="736" y2="98"/>
@@ -92,7 +92,7 @@
       <rect x="436" y="306" width="140" height="36" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
       <rect x="434" y="304" width="140" height="36" rx="10" fill="url(#ma-g-n)" stroke="#b9b6ad" stroke-width="1.25" stroke-dasharray="none"/>
     </g>
-    <text x="504" y="326" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">VISA 结算</text>
+    <text x="504" y="326" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">Visa 结算</text>
   </g>
   <g>
     <g>

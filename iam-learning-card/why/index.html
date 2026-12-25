@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>为什么会有 U 卡：从哪来、值不值得做、往哪去</title>
+<style>
+:root{--bg:#fbfbfa;--panel:#f3f2ef;--text:#1f1f1d;--muted:#6b6a66;--line:#e2e0db;--accent:#c4552b;--link:#2b5fb4;--th:#ecebe7;--zebra:#f7f6f3}
+@media (prefers-color-scheme:dark){:root{--bg:#1b1b1a;--panel:#232321;--text:#e9e8e4;--muted:#a3a19b;--line:#3a3936;--accent:#e07a4f;--link:#8fb4f0;--th:#2c2b29;--zebra:#212120}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:16px}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.75 -apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei",sans-serif}
+.layout{display:grid;grid-template-columns:300px minmax(0,1fr);min-height:100vh}
+nav.toc{position:sticky;top:0;height:100vh;overflow-y:auto;background:var(--panel);border-right:1px solid var(--line);padding:20px 14px 40px}
+nav.toc .toc-title{font-weight:700;font-size:14px;color:var(--muted);margin:0 8px 10px;letter-spacing:.05em}
+nav.toc a{display:block;color:var(--text);text-decoration:none;border-radius:6px;padding:4px 8px;font-size:14px;line-height:1.45}
+nav.toc a:hover{background:var(--line)}
+nav.toc a.toc-l2{font-weight:600;margin-top:8px}
+nav.toc a.toc-l3{padding-left:22px;color:var(--muted);font-size:13.5px}
+nav.toc a.active{background:var(--accent);color:#fff}
+nav.toc a.toc-home{color:var(--link);font-size:13.5px;margin:0 0 14px}
+main{padding:32px 48px 80px;min-width:0}
+h1{font-size:30px;line-height:1.3;margin:0 0 6px}
+h2{font-size:24px;margin:56px 0 14px;padding-top:12px;border-top:2px solid var(--line)}
+h3{font-size:19px;margin:36px 0 10px}
+h4{font-size:16.5px;margin:26px 0 8px}
+p{margin:10px 0}
+a{color:var(--link)}
+strong{font-weight:650}
+blockquote{margin:14px 0;padding:8px 16px;border-left:3px solid var(--line);color:var(--muted);background:var(--panel);border-radius:0 6px 6px 0}
+ul,ol{padding-left:1.6em}
+li{margin:4px 0}
+.table-wrap{overflow-x:auto;margin:14px 0}
+table{border-collapse:collapse;width:100%;font-size:14.5px;line-height:1.6}
+th,td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+th{background:var(--th);font-weight:650}
+tbody tr:nth-child(even){background:var(--zebra)}
+figure{margin:22px 0;padding:0}
+figure img{display:block;width:100%;max-width:1100px;height:auto;margin:0 auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+figcaption{text-align:center;color:var(--muted);font-size:14px;margin-top:8px}
+details.figtext{max-width:1100px;margin:8px auto 0;font-size:14px;color:var(--muted)}
+details.figtext summary{cursor:pointer;user-select:none}
+details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8px;padding:6px 14px 10px}
+.toc-toggle{display:none}
+@media (max-width:900px){
+ .layout{display:block}
+ nav.toc{position:static;height:auto;max-height:none;border-right:0;border-bottom:1px solid var(--line);display:none}
+ nav.toc.open{display:block}
+ .toc-toggle{display:block;position:sticky;top:0;z-index:5;width:100%;padding:12px 16px;border:0;border-bottom:1px solid var(--line);background:var(--panel);color:var(--text);font:inherit;font-weight:600;text-align:left}
+ main{padding:20px 16px 60px}
+}
+.fig-placeholder{border:1.5px dashed var(--accent);border-radius:8px;padding:10px 14px;background:var(--panel);font-size:14.5px}
+blockquote.note{border-left-color:var(--link);color:var(--text);font-size:14.5px}
+pre{background:var(--panel);border:1px solid var(--line);border-radius:8px;padding:12px 16px;overflow-x:auto;font-size:13px;line-height:1.6}
+pre code{background:none;padding:0}
+hr{border:0;border-top:1px solid var(--line);margin:28px 0}
+code{background:var(--panel);padding:1px 5px;border-radius:4px}
+/* 点赞按钮：宽屏给右下角按钮留空位，窄屏放进顶部目录栏右端 */
+@media (min-width:901px){main{padding-right:76px}}
+@media (max-width:900px){
+ body [data-rx-like]{top:9px;bottom:auto}
+ body .rx-btn{flex-direction:row;gap:5px;width:auto;height:34px;padding:0 13px}
+ body .rx-btn svg{width:16px;height:16px}
+ body .rx-tip{right:0;top:calc(100% + 12px);transform:none}
+}
+</style>
+</head>
+<body>
+<button class="toc-toggle" onclick="document.querySelector('nav.toc').classList.toggle('open')">目录</button>
+<div data-rx-like hidden></div>
+<div class="layout">
+<nav class="toc"><a class="toc-home" href="../index.html">← 系列首页</a><div class="toc-title">目录</div>
+<a class="toc-l2" href="#s1">开始之前</a>
+<a class="toc-l3" href="#s2">U 卡是什么</a>
+<a class="toc-l3" href="#s3">这篇讲什么</a>
+<a class="toc-l2" href="#s4">第一部分 从哪来：U 卡为什么会出现</a>
+<a class="toc-l3" href="#s5">1.1 有 U 花不出去</a>
+<a class="toc-l3" href="#s6">1.2 三条路，为什么是卡</a>
+<a class="toc-l3" href="#s7">1.3 卡组织和发卡这一侧为什么愿意</a>
+<a class="toc-l3" href="#s8">1.4 风险怎么兜住</a>
+<a class="toc-l3" href="#s9">1.5 怎么走到今天</a>
+<a class="toc-l2" href="#s10">第二部分 现在走到哪一步：在增长，也在洗牌</a>
+<a class="toc-l3" href="#s11">2.1 体量：增长快，盘子小</a>
+<a class="toc-l3" href="#s12">2.2 谁跑出来了，怎么赢的</a>
+<a class="toc-l3" href="#s13">2.3 现有玩法能不能持续</a>
+<a class="toc-l3" href="#s14">2.4 为什么有的死了，有的活下来：很多断在上游</a>
+<a class="toc-l2" href="#s15">第三部分 值不值得做：按今天的条件算</a>
+<a class="toc-l3" href="#s16">3.1 先立模型：由哪几个数决定</a>
+<a class="toc-l3" href="#s17">3.2 每张卡挣多少</a>
+<a class="toc-l3" href="#s18">3.3 要多大体量才打平</a>
+<a class="toc-l3" href="#s19">3.4 够不着怎么办：两条路</a>
+<a class="toc-l3" href="#s20">3.5 另一本账：不做会丢什么</a>
+<a class="toc-l3" href="#s21">3.6 谁适合，谁不该做</a>
+<a class="toc-l2" href="#s22">第四部分 往哪去：条件会怎么变</a>
+<a class="toc-l3" href="#s23">4.1 头部正在往哪走</a>
+<a class="toc-l3" href="#s24">4.2 兑换差价会变薄，收款按场景分化</a>
+<a class="toc-l3" href="#s25">4.3 三个阶段：从卖点，到标配，再到后台</a>
+<a class="toc-l3" href="#s26">4.4 U 退到后台，谁站到前台</a>
+<a class="toc-l3" href="#s27">4.5 窗口期：差价和卖点还能撑多久</a>
+<a class="toc-l3" href="#s28">4.6 怎么验证这个判断</a>
+<a class="toc-l2" href="#s29">第五部分 决定做：先定方向，再定时限</a>
+<a class="toc-l3" href="#s30">先定目的：进攻、防守，还是先不做</a>
+<a class="toc-l3" href="#s31">5.1 做给谁、在哪个市场</a>
+<a class="toc-l3" href="#s32">5.2 钱什么时候换</a>
+<a class="toc-l3" href="#s33">5.3 卡谁来发</a>
+<a class="toc-l3" href="#s34">5.4 投入放在哪</a>
+<a class="toc-l3" href="#s35">5.5 时限：三道检查点</a>
+<a class="toc-l2" href="#s36">结语</a>
+<a class="toc-l2" href="#s37">系列文章</a>
+<a class="toc-l2" href="#s38">附录</a>
+<a class="toc-l3" href="#s39">附录一 术语</a>
+<a class="toc-l3" href="#s40">附录二 数据来源和可信度</a>
+</nav>
+<main>
+<h1>为什么会有 U 卡：从哪来、值不值得做、往哪去</h1>
+<p data-rx-meta hidden></p>
+
+<h2 id="s1">开始之前</h2>
+
+<h3 id="s2">U 卡是什么</h3>
+<p>Bob 的收入是稳定币 USDT。他在咖啡店给团队买了 20 杯咖啡，一共 100 美元，掏出一张 Visa 卡刷了一下。他的账户里少了 100 USDT，咖啡店收到的是美元，店员完全不知道他花的是加密资产。</p>
+<p>这张卡就是 U 卡：<strong>一张普通的 Visa 或万事达卡，背后多了一步，把稳定币（本文统称 U）换成商户要的钱。</strong></p>
+<h3 id="s3">这篇讲什么</h3>
+<p>这是系列的第一篇，写给考虑做 U 卡的交易所和钱包团队，也写给想看懂这门生意的人。不需要懂支付。</p>
+<p>后面三篇依次讲卡怎么运转（<a href="../intro/index.html">原理篇</a>）、系统怎么搭（<a href="../tech/index.html">技术篇</a>）、怎么经营（<a href="../ops/index.html">运营篇</a>）。</p>
+<p>全文按五个问题往下走：</p>
+<ol><li>它为什么会出现？</li><li>现在走到哪一步了？</li><li>按今天的条件，值不值得做？</li><li>这些条件以后会怎么变？</li><li>如果决定做，先定什么？</li></ol>
+<p>先给结论，和上面五个问题一一对应：</p>
+<ol><li><strong>因为三个条件凑齐了</strong>：用户想花 U，卡组织和银行有动力，风险有办法兜住。</li><li><strong>增长快，盘子小，已经开始洗牌</strong>：消费集中在头部几家，停掉的卡很多断在上游。</li><li><strong>有主业务接住的平台更值得做</strong>：消费分成很容易被返现抵掉，能留下的利润，主要来自把 U 换成美元时收的差价和手续费。对有主业务的平台，卡就算不赚钱，也可能值得为了留住用户而做。</li><li><strong>这份差价会越来越薄，窗口期有限</strong>：长期看，U 会退到后台，「U 卡」不再是单独的品类，站到前台的最可能是用户放钱的账户。</li><li><strong>先定目的，再定做给谁、在哪个市场</strong>：有主业务的平台要先想清楚，是靠卡赚钱，还是为了留住用户。然后定钱什么时候换、卡谁来发、投入放在哪，并给自己设好时限。</li></ol>
+<blockquote class="note"><p>文中的市场数据截至 2026 年 12 月，来源链接就在正文里，可信度见附录二。标明「示意」的数字是为了说明算法，标明「推断」的是作者的判断。</p></blockquote>
+<h2 id="s4">第一部分 从哪来：U 卡为什么会出现</h2>
+<p><strong>结论</strong>：光有需求不够。用户有需求，卡组织和银行有动力，风险有办法兜住，三个条件凑齐，U 卡才跑通。</p>
+<h3 id="s5">1.1 有 U 花不出去</h3>
+<p>三类人手里有 U，又想直接花掉：</p>
+<ul><li><strong>收入就是 U 的人</strong>：自由职业者、出海团队、在加密行业上班的人。工资到账是 USDT，房租和订阅却要付法币。</li><li><strong>用 U 存美元的人</strong>：本国货币贬值快，或者开美元账户很难，就用稳定币代替美元存款。</li><li><strong>交易所里有余额的人</strong>：资产本来就放在平台上，想花一点，不想先走一遍提现。</li></ul>
+<p>他们的共同问题是：U 能存、能转、能交易，但楼下的咖啡店不收。</p>
+<h3 id="s6">1.2 三条路，为什么是卡</h3>
+<p>把 U 花出去有三条路：</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>先卖成法币再花</th><th>商户直接收 U</th><th>刷 U 卡</th></tr></thead><tbody><tr><td>用户要做什么</td><td>卖币、提现、等到账，每次都来一遍</td><td>找到肯收 U 的商户，用钱包付款</td><td>和刷普通卡一样</td></tr><tr><td>商户要做什么</td><td>什么都不用做</td><td>接入新的收款方式，处理退款和记账</td><td>什么都不用做</td></tr><tr><td>哪里能用</td><td>有银行账户就行</td><td>目前只有一部分商户</td><td>能刷 Visa、万事达的地方</td></tr><tr><td>钱安不安全</td><td>可能收到脏钱，也可能拿不到钱</td><td>转错了追不回</td><td>不碰陌生人的钱</td></tr></tbody></table></div>
+<p><strong>第一条路最大的问题不是麻烦，是钱不安全。</strong> 很多人卖币走 C2C，也就是把币卖给一个陌生人，对方往你的银行账户打法币。这里有两个坑：</p>
+<ul><li><strong>收到脏钱</strong>：对方打来的钱，<a href="https://www.kucoin.com/learn/kucoin-guide/the-pitfall-of-off-platform-p2p-trading" target="_blank" rel="noopener">可能来自诈骗或盗刷</a>。一旦涉案，你的银行账户就可能被冻结，还要自己去解释钱从哪来。</li><li><strong>币给了，钱没来</strong>：私下交易没有平台担保，币一转出去就追不回，对方可以直接消失。</li></ul>
+<p>刷卡绕开了这两个坑：用户不用和陌生人交易，也不用往自己的银行账户收法币，钱由发卡这一侧付给商户。风险并没有全部消失，而是换成了平台和服务商靠不靠得住，1.4 和 2.4 会讲。</p>
+<p>第二条路不是没人做，<a href="https://www.shopify.com/news/stablecoins-on-shopify" target="_blank" rel="noopener">Shopify 上的商户已经可以收 USDC</a>。但要让足够多的商户一家家接入，需要很长时间。</p>
+<p>卡的优势就在这里：<strong>商户和它的收款银行什么都不用改，需要说服的只有卡组织，和发卡这一侧的机构、服务商、平台。</strong> 几十年铺好的受理网络，U 卡直接拿来用。</p>
+<figure><img src="figs/fig-01.svg" alt="让商户收 U，要一家家说服商户；刷 U 卡，只要说服卡组织和发卡这一侧" width="900" height="440" loading="lazy"><figcaption>图 01：让商户收 U，要一家家说服商户；刷 U 卡，只要说服卡组织和发卡这一侧</figcaption></figure>
+<h3 id="s7">1.3 卡组织和发卡这一侧为什么愿意</h3>
+<p>接下来的问题是：这四个角色凭什么愿意？各有各的算盘。</p>
+<div class="table-wrap"><table><thead><tr><th>谁</th><th>图什么</th><th>怕什么</th></tr></thead><tbody><tr><td><strong>卡组织</strong>（Visa、万事达）</td><td>每笔照收网络费；得到新用户；防止商户直接收 U，把自己绕开</td><td>洗钱和声誉风险；成员机构还不上钱</td></tr><tr><td><strong>发卡银行、持牌机构</strong></td><td>服务费、刷卡手续费的分成、合作方存进来的保证金；不用自己找用户</td><td>监管处罚；被卡组织移出网络</td></tr><tr><td><strong>发卡服务商</strong></td><td>按卡、按交易收费，一套系统服务很多平台</td><td>上游的银行终止合作</td></tr><tr><td><strong>平台</strong>（交易所、钱包）</td><td>留住用户和余额</td><td>烧钱；卡被整批停掉</td></tr></tbody></table></div>
+<p><strong>卡组织的动机最强</strong>。用户如果习惯了直接用 U 付款，卡网络就被绕开了。与其挡在外面，不如让 U 从自己的网络里走。Visa 在 2026 年说，和它合作的稳定币卡项目已有 <a href="https://www.visa.com/en-us/thought-leadership/innovation/stablecoin-linked-cards-monetize-money-movement" target="_blank" rel="noopener">130 多个，分布在 50 多个国家</a>。</p>
+<p><strong>银行这一侧，动力大小不一样</strong>：</p>
+<ul><li><strong>中小银行和持牌支付机构更积极</strong>（推断）。它们有牌照，缺用户，平台正好把用户带来。在美国还有一层制度上的好处：资产 <a href="https://www.federalreserve.gov/paymentsystems/regii-interchange-fee-standards.htm" target="_blank" rel="noopener">100 亿美元以下的小银行</a>，不受借记卡手续费上限的约束，可以分的钱更多。</li><li><strong>大银行动力弱</strong>（推断）。用户把存款换成稳定币，流失的是它们的存款；为一块不大的生意承担合规风险，也不划算。</li></ul>
+<figure><img src="figs/fig-02.svg" alt="四方各有所图，也各有所怕；停卡的权力在上游手里" width="900" height="470" loading="lazy"><figcaption>图 02：四方各有所图，也各有所怕；停卡的权力在上游手里</figcaption></figure>
+<h3 id="s8">1.4 风险怎么兜住</h3>
+<p>有动机，还要敢做。让各方敢做的，是三类风险都找到了承担的人：</p>
+<ul><li><strong>垫资风险</strong>：商户的钱要按时付，用户的 U 却未必来得及换成美元。常见的安排是平台先在发卡机构存一笔钱，叫备付金，结算时先从里面扣。<strong>它保障的是结算，不等于保护用户的资产</strong>，平台倒了，用户的 U 不会因此有人赔。</li><li><strong>币价风险</strong>：商户收到的通常是法币，不碰币价。风险由用户、平台、发卡机构分担，谁担多少，看什么时候兑换、合同怎么写。用稳定币时这部分很小，直接花比特币就大得多。</li><li><strong>合规风险</strong>：常见的分工是平台做身份审核，发卡机构定标准、查执行，并对监管和卡组织负责。出了事，发卡机构或卡组织可以把卡停掉。</li></ul>
+<p>最后一点反过来也是 U 卡最脆弱的地方：<strong>上游随时有权停卡</strong>。第二部分会看到，这不是假设。</p>
+<h3 id="s9">1.5 怎么走到今天</h3>
+<p>需求其实很早就有，缺的是后两个条件。</p>
+<ul><li><strong>早期：能刷，但根基不稳</strong>。2018 年 1 月，Visa 以违反运营规则为由，把欧洲的发卡机构 WaveCrest 移出网络。<a href="https://www.cnbc.com/2018/01/05/some-cryptocurrency-backed-cards-dropped-from-visa-network.html" target="_blank" rel="noopener">Wirex、TenX、Bitwala、Cryptopay 等加密卡都由它发行</a>，卡随即停用。Visa 当时说，这一举动不是针对加密货币。但它暴露了一个事实：很多家的卡，底下其实是同一家机构。</li><li><strong>中间：条件逐个补齐</strong>。稳定币让用户不用再花价格乱跳的币；发卡服务商把开卡、授权、结算做成现成的接口；美国、欧盟、香港的稳定币监管先后落地。</li><li><strong>现在：卡组织自己下场</strong>。Visa 在 <a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.17821.html" target="_blank" rel="noopener">2021 年 3 月</a>和 Crypto.com 试点，用稳定币 USDC 和 Visa 结算；<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21951.html" target="_blank" rel="noopener">2025 年 12 月</a>在美国正式推出，首批是 Cross River Bank 和 Lead Bank。</li></ul>
+<h2 id="s10">第二部分 现在走到哪一步：在增长，也在洗牌</h2>
+<p><strong>结论</strong>：增长很快，规模还小，已经开始洗牌。头部靠的不只是消费分成，补贴换增长很难持续，停掉的卡很多是断在上游。</p>
+<h3 id="s11">2.1 体量：增长快，盘子小</h3>
+<p>先看 Visa 自己的数：2025 年稳定币卡的消费额约 <a href="https://www.visa.com/en-us/thought-leadership/innovation/stablecoin-linked-cards-monetize-money-movement" target="_blank" rel="noopener">52 亿美元，一年增长 319%，占 Visa 全年 14.2 万亿美元的 0.04%</a>。</p>
+<p>增速惊人，但一万块钱的消费里，只有四块钱来自稳定币卡。</p>
+<p>其他机构的数字和它对不上，差别在于统计了什么：</p>
+<div class="table-wrap"><table><thead><tr><th>来源</th><th>数字</th><th>统计的是什么</th></tr></thead><tbody><tr><td>Visa</td><td>2025 年约 52 亿美元</td><td>只算自己网络上的稳定币卡</td></tr><tr><td>Paymentscan</td><td>2026 年 7 月 <a href="https://en.coin-turk.com/crypto-card-spending-hits-759-million-in-july-2026-led-by-usdc-and-usdt/" target="_blank" rel="noopener">7.59 亿美元</a></td><td>主要看链上记录，加上部分公司自报；有的按充值或批量结算计，不完全等于刷卡额</td></tr><tr><td>Artemis</td><td>2025 年末年化 <a href="https://research.artemis.ai/p/stablecoin-payments-at-scale-how" target="_blank" rel="noopener">超过 180 亿美元</a></td><td>加密卡整体，范围最宽</td></tr></tbody></table></div>
+<p>不管用哪个口径，结论都一样：<strong>即使按最宽的算，也只有 Visa 一年支付额（<a href="https://s1.q4cdn.com/050606653/files/content_files/4Q26-Visa-Operational-Performance-Data_vFINAL.pdf" target="_blank" rel="noopener">2026 财年约 15.7 万亿美元</a>）的千分之一左右。</strong> 所以「U 卡增长很快」是真的，「U 卡市场很大」还不是。</p>
+<h3 id="s12">2.2 谁跑出来了，怎么赢的</h3>
+<p><strong>在 Paymentscan 追踪得到的卡里，消费集中在三家手里。</strong> 2026 年 7 月，它们合计占约 77%：</p>
+<div class="table-wrap"><table><thead><tr><th>玩家</th><th>7 月消费额</th><th>占比</th><th>怎么赢的</th></tr></thead><tbody><tr><td>RedotPay</td><td>3.95 亿美元（自报）</td><td>52%</td><td>服务缺少好用美元卡的用户，靠收费赚钱，不靠返现（推断）</td></tr><tr><td>ether.fi</td><td>1.00 亿美元</td><td>13%</td><td>资产留在用户自己的钱包里，还能抵押资产借钱花，不用卖币；同时返现不低，基础档每月前 2,000 美元<a href="https://www.spendnode.io/crypto-cards/ether-fi/" target="_blank" rel="noopener">返 3%</a></td></tr><tr><td>KAST</td><td>0.90 亿美元</td><td>12%</td><td>高返现、高收益拉新，把卡当成进入账户的入口</td></tr></tbody></table></div>
+<p>三家走的是三条不同的路，2.3 会看哪一条走得远。</p>
+<figure><img src="figs/fig-03.svg" alt="追踪得到的消费里，三家占约 77%，RedotPay 一家过半；走的是三条不同的路" width="900" height="430" loading="lazy"><figcaption>图 03：追踪得到的消费里，三家占约 77%，RedotPay 一家过半；走的是三条不同的路</figcaption></figure>
+<p><strong>背后的服务商，正在被巨头买走</strong>：</p>
+<ul><li>Stripe 在 <a href="https://stripe.com/newsroom/news/stripe-completes-bridge-acquisition" target="_blank" rel="noopener">2025 年 2 月</a>完成收购 Bridge；</li><li>万事达在 <a href="https://investor.mastercard.com/investor-news/investor-news-details/2026/Mastercard-completes-acquisition-of-BVNK-to-advance-global-stablecoin-capabilities/default.aspx" target="_blank" rel="noopener">2026 年 8 月</a>完成收购 BVNK；</li><li>交易所 Kraken 的母公司 Payward 在 <a href="https://payward.com/press-release/payward-reap-close" target="_blank" rel="noopener">2026 年 7 月</a>完成收购香港的 Reap，作价<a href="https://www.bankingdive.com/news/payward-kraken-reap-600-million-acquisition-stablecoin-cards/819706/" target="_blank" rel="noopener">最高 6 亿美元</a>。</li></ul>
+<p>对想做卡的平台，这有两面。好的一面是现成方案越来越多，上线越来越快。坏的一面是，<strong>你的服务商可能哪天就成了竞争对手的子公司</strong>。</p>
+<h3 id="s13">2.3 现有玩法能不能持续</h3>
+<div class="table-wrap"><table><thead><tr><th>玩法</th><th>代表</th><th>能不能持续</th></tr></thead><tbody><tr><td>向用户收费，靠规模</td><td>RedotPay</td><td>短期能，长期看收费守不守得住</td></tr><tr><td>卡带动借贷、交易</td><td>ether.fi、交易所的卡</td><td>看主业务养不养得起返现</td></tr><tr><td>用补贴换增长</td><td>KAST、Bleap</td><td>难</td></tr><tr><td>不做身份审核</td><td>UnCash</td><td>不能</td></tr></tbody></table></div>
+<p><strong>收费型目前最赚钱。</strong> RedotPay 说自己年化收入约 <a href="https://coingape.com/block-of-fame/pulse/redotpay-surpasses-9-million-users-ahead-of-potential-us-ipo/" target="_blank" rel="noopener">1.8 亿美元，业务盈利</a>；彭博援引知情人士称，它的<a href="https://thepaypers.com/crypto-web3-and-cbdc/news/redotpay-reportedly-prepares-confidential-us-ipo-filing-by-year-end" target="_blank" rel="noopener">营业利润率超过 50%</a>。这些数字没有经过公开审计。它能不能一直这样收费，第四部分再谈。</p>
+<p><strong>带动主业务的，光看卡看不出赚不赚。</strong> ether.fi 给约 3% 的返现，单看刷卡未必划算；它指望的是用户把资产放进来，再借钱、交易（推断）。交易所发卡也是这个逻辑：卡本身可以不挣钱，关键看主业务接不接得住。这笔账 3.4 再算。</p>
+<p><strong>补贴型已经在收缩。</strong> KAST 的 CEO 说，加大增长投入后，公司<a href="https://www.tokenpost.com/news/business/45916" target="_blank" rel="noopener">从接近盈亏平衡转为亏损</a>。同一篇报道里，Bleap 的负责人承认，只用卡、只拿返现的用户可能不赚钱；Bybit 在欧洲把普通用户的返现从 2%～10% 的阶梯，降成统一的 1%。返现能买来用户，买不来利润。</p>
+<p><strong>不做身份审核的，活不长。</strong> 据行业网站整理，主打免身份审核的 UnCash 转卖别人已经通过审核的卡，2026 年 2 月，万事达要求发卡机构停用这些卡，<a href="https://insights.nokycme.com/why-no-kyc-crypto-cards-shut-down/" target="_blank" rel="noopener">约九成的卡失效，业务随之关闭</a>。</p>
+<h3 id="s14">2.4 为什么有的死了，有的活下来：很多断在上游</h3>
+<p>停掉的卡，很多并不是没人用，而是上游出了事：</p>
+<div class="table-wrap"><table><thead><tr><th>出了什么事</th><th>停掉的</th><th>恢复的，靠什么</th></tr></thead><tbody><tr><td><strong>发卡机构被吊销牌照</strong>：2026 年 1 月 21 日，波兰监管吊销 Quicko 的支付牌照</td><td>CEX.IO、Trustee Plus、IN1 <a href="https://sweepbase.net/research/bin-sponsor-concentration-2026" target="_blank" rel="noopener">三家的卡在 13 天内停用</a></td><td>Trustee Plus 换了发卡方，<a href="https://trustee.io/cryptocard" target="_blank" rel="noopener">现在由 Wirex 发卡</a></td></tr><tr><td><strong>服务商突然停业</strong>：2026 年 7 月底，法国的 Kulipa 停止运营</td><td>据称已发 <a href="https://startupfortune.com/kulipa-collapse-took-down-120000-crypto-cards-overnight-and-only-one-architecture-choice-saved-users/" target="_blank" rel="noopener">12 万多张卡、约 20 家客户</a>受影响</td><td>钱包 Solflare 的用户资产在自己钱包里，没有被卷进去；11 月<a href="https://ucard.observer/en/tools/status-radar/" target="_blank" rel="noopener">换到 Rain 重新发卡</a></td></tr><tr><td><strong>平台自己的合规出问题</strong>：2026 年 11 月，美国监管把 MEXC 列为重点洗钱关注对象</td><td>MEXC <a href="https://www.paymentsjournal.com/mexc-shuts-down-stablecoin-card-amid-u-s-investigation/" target="_blank" rel="noopener">永久停掉全球卡</a></td><td>没有恢复</td></tr></tbody></table></div>
+<figure><img src="figs/fig-04.svg" alt="Quicko 一家丢了牌照，三家的卡 13 天内全停；换到新发卡方的才接着发" width="900" height="430" loading="lazy"><figcaption>图 04：Quicko 一家丢了牌照，三家的卡 13 天内全停；换到新发卡方的才接着发</figcaption></figure>
+<p>有两件事说法不一，这里都列出来：</p>
+<ul><li><strong>Kulipa 为什么停</strong>：合作方 Solflare 说是偿付能力出了问题；Kulipa 的 CEO 则说公司<a href="https://mycardcompare.com/blog/kulipa-shutdown-explained" target="_blank" rel="noopener">没有资不抵债，也不会破产</a>，但没有解释具体原因。</li><li><strong>MEXC 为什么停</strong>：MEXC 说是第三方发卡方调整了服务，没有把它和美国监管的动作联系起来。两件事前后相隔不到两周。</li></ul>
+<p>对照着看，活下来的靠两样东西：</p>
+<ul><li><strong>有替补</strong>：上游断了，能换一家接着发。</li><li><strong>钱不在服务商手里</strong>：卡停了，用户的资产还在，信任就还在。</li></ul>
+<p>记住这两条，后面决定怎么做时会用到。</p>
+<h2 id="s15">第三部分 值不值得做：按今天的条件算</h2>
+<p><strong>结论</strong>：先算一张卡挣多少，再算要多少张才打平。够不着打平线，只有两条路：向用户收费做大规模，或者靠主业务接住。有主业务的平台还要另算一本防守账：不做，会丢掉多少用户。</p>
+<h3 id="s16">3.1 先立模型：由哪几个数决定</h3>
+<p>一门卡生意撑不撑得住，由六个数决定：</p>
+<div class="table-wrap"><table><thead><tr><th>数</th><th>意思</th></tr></thead><tbody><tr><td>每卡月消费</td><td>一张活跃的卡，每月刷多少</td></tr><tr><td>净贡献率</td><td>每刷 100 美元，平台最后留下多少：兑换差价 + 消费分成 − 返现，有坏账也从这里扣</td></tr><tr><td>主业务贡献</td><td>一张卡每月给主业务多带来多少利润，没有就填 0；留住用户值多少，3.5 另算</td></tr><tr><td>获客成本</td><td>拉来一个真正刷卡的用户，净花多少</td></tr><tr><td>活跃月数</td><td>一张卡平均能刷几个月</td></tr><tr><td>年固定成本</td><td>团队、合规、系统，不管有没有人刷都要花</td></tr></tbody></table></div>
+<p>两个公式：</p>
+<ul><li><strong>每月每卡净挣 = 每卡月消费 × 净贡献率 + 主业务贡献 − 获客成本 ÷ 活跃月数</strong></li><li><strong>打平需要的活跃卡 = 年固定成本 ÷（每月每卡净挣 × 12）</strong></li></ul>
+<p>下面把数填进去。</p>
+<h3 id="s17">3.2 每张卡挣多少</h3>
+<p>还是 Bob 的 100 美元（示意，运营篇会沿用这组数）：</p>
+<ol><li>咖啡店到手 97.50 美元，付出 2.50 美元手续费。</li><li>其中收单方拿 0.57，卡组织拿 0.13，剩下的 1.80 归发卡这一侧，叫<strong>交换费</strong>。</li><li>1.80 由发卡机构、服务商、平台按合同分，平台分到 0.5。</li><li>平台给 Bob 返现 0.5。</li></ol>
+<p><strong>分到 0.5，返现 0.5，刷卡这一头正好剩 0。</strong></p>
+<p>真正留下来的，是另一头的钱：Bob 把 U 换成美元时，平台收 0.5% 的差价，也就是 0.5 美元。所以净贡献率是 0.5%：<strong>返现吃掉了消费分成，剩下的正好等于兑换差价。</strong></p>
+<p>有些地区还要更薄。欧盟规定，消费者借记卡的交换费<a href="https://eur-lex.europa.eu/EN/legal-content/summary/fees-for-card-based-payments.html" target="_blank" rel="noopener">最多是消费额的 0.2%</a>，信用卡 0.3%。在上面的例子里，发卡这一侧能分的就不是 1.80，而是 0.2，再分给三家，几乎没有返现的余地。</p>
+<figure><img src="figs/fig-05.svg" alt="返现吃掉了消费分成，平台剩下的 0.50 正好等于兑换差价" width="900" height="522" loading="lazy"><figcaption>图 05：返现吃掉了消费分成，平台剩下的 0.50 正好等于兑换差价</figcaption></figure>
+<h3 id="s18">3.3 要多大体量才打平</h3>
+<p>沿用一组示意数：每卡月刷 300 美元，净贡献率 0.5%，获客净成本 6 美元，平均活跃 8 个月，主业务贡献先按 0 算。年固定成本假设为 100 万美元。</p>
+<p>一张卡每月净挣 300 × 0.5% − 6 ÷ 8 = 0.75 美元。要盖住 100 万的固定成本，需要约 11 万张活跃卡。</p>
+<blockquote class="note"><p>这里的数全部是示意。固定成本翻倍，需要的卡数也翻倍。请换成自己的数再下结论。</p></blockquote>
+<p>改动其中一个数，结果差别很大：</p>
+<div class="table-wrap"><table><thead><tr><th>情况</th><th>每月每卡净挣（美元）</th><th>打平要多少活跃卡</th><th>对应月消费（美元）</th></tr></thead><tbody><tr><td><strong>基准</strong></td><td>0.75</td><td>约 11 万张</td><td>约 3,300 万</td></tr><tr><td>活跃延长到 16 个月</td><td>1.125</td><td>约 7.4 万张</td><td>约 2,200 万</td></tr><tr><td>主业务每卡每月多赚 1 美元</td><td>1.75</td><td>约 4.8 万张</td><td>约 1,400 万</td></tr><tr><td>每卡月消费翻倍到 600 美元</td><td>2.25</td><td>约 3.7 万张</td><td>约 2,200 万</td></tr><tr><td>净贡献率提高到 1%</td><td>2.25</td><td>约 3.7 万张</td><td>约 1,100 万</td></tr><tr><td>返现从 0.5% 提高到 1%</td><td>−0.75</td><td>永远打不平</td><td>无</td></tr></tbody></table></div>
+<figure><img src="figs/fig-06.svg" alt="让每张卡多挣一点，门槛最多降到三分之一；返现加倍，就永远打不平" width="900" height="476" loading="lazy"><figcaption>图 06：让每张卡多挣一点，门槛最多降到三分之一；返现加倍，就永远打不平</figcaption></figure>
+<p>从表和图里能读出三点：</p>
+<ul><li><strong>门槛不低</strong>。基准情况每月要刷 3,300 万美元，超过 KAST 7 月消费额的三分之一，而 KAST 在 Paymentscan 的追踪里排第三。</li><li><strong>先提高每张卡挣的钱，再冲卡数</strong>。返现给高了，净贡献率归零，规模越大亏得越多。</li><li><strong>主业务能把门槛降一半多</strong>。每张卡每月只要给主业务多带来 1 美元利润，需要的卡就从 11 万张降到不到 5 万张。</li></ul>
+<p>还要倒推两件事（同样是示意）：</p>
+<ul><li><strong>要多少存量用户</strong>：假设持有 U 的用户里有 2% 会成为活跃的刷卡用户，基准情况约要 560 万人；有主业务贡献时约要 240 万人。</li><li><strong>要占用多少钱</strong>：备付金如果按 5 天的消费准备，约 560 万美元。它不是亏损，但会一直被占住。</li></ul>
+<p>现实里各家的「每卡月消费」差得很远。ether.fi 的 CEO 在 8 月说有<a href="https://www.theblock.co/news/defi/2026-08-13-ether-fi-adds-tokenized-stocks-metals-and-aave-powered-portfolio-loans-in-latest-neobank-expansion-411704" target="_blank" rel="noopener">约 15 万张卡</a>，第三方统计它 11 月的消费额约 <a href="https://www.spendnode.io/crypto-cards/ether-fi/" target="_blank" rel="noopener">1.49 亿美元</a>，粗算每张卡一个月近 1,000 美元。两个数时间不同，只能看个大概，但足以说明：<strong>抓住一小群花得多的人，和抓住一大群花得少的人，是两门不同的生意。</strong></p>
+<p>运营篇会细算一张卡多久回本，这里算的是整个业务要做到多大。</p>
+<h3 id="s19">3.4 够不着怎么办：两条路</h3>
+<p><strong>第一条路：向用户收费，做大规模。</strong> RedotPay 是现成的例子。</p>
+<p>先看刷卡手续费够不够解释它的收入。7 月它的消费额是 3.95 亿美元，照这个速度一年约 47 亿。就算 1.8% 的交换费全归它，也只有约 0.85 亿，不到年化收入 1.8 亿的一半。</p>
+<p>再看它的<a href="https://www.spendnode.io/crypto-cards/redotpay/" target="_blank" rel="noopener">收费表</a>：每笔交易收 1% 的兑换费，非本币消费再加 1.2%，虚拟卡 10 美元，实体卡 100 美元，<strong>基础卡没有返现</strong>。按一年 47 亿的消费额，1% 约 0.47 亿；就算每一笔都是非本币消费，2.2% 也只有约 1 亿。所以哪一项都不能单独撑起 1.8 亿。它靠的是<strong>向用户收费、不返现，再加上卡以外的业务</strong>，比如转账和借贷。它没有公开收入构成，这是根据收费表的推断。</p>
+<p>这条路的前提是<strong>用户没有更好的选择</strong>。在银行卡很方便的地方，没有人愿意多付 1%。</p>
+<p><strong>第二条路：靠主业务接住。</strong> 交易所和钱包适合走这条。卡本身可以少赚甚至不赚，价值体现在别处：</p>
+<ul><li>余额留在平台上，不用每次花钱都提走；</li><li>用户每周都打开 App，而不是行情来了才打开；</li><li>带动交易、理财、借贷。</li></ul>
+<p>但要小心一个陷阱：<strong>带来资金，不等于带来利润。</strong> 「有协同效应」很容易变成亏损的借口。至少要证明两件事：用户办了卡以后，给主业务带来的利润确实变多了；多出来的部分，盖得过卡新增的成本。前一件要拿同一批人办卡前后比，再对照同期没卡的人；不能只比有卡和没卡的人，因为主动办卡的人本来就更活跃。这两件事都要发了卡才测得出来，所以动手前先按 0 算；上线后证明得了，再填进模型。至于少流失的用户值多少，是另一本账，下一节算。</p>
+<h3 id="s20">3.5 另一本账：不做会丢什么</h3>
+<p>前面算的是<strong>进攻账</strong>：一张卡能多赚多少。有主业务的平台还有一本<strong>防守账</strong>：没有卡，会丢掉多少用户。</p>
+<p>一个赛道发展到某个阶段，会出现一些机会，它不是终点，但同行会陆续补上。U 卡正在走向这一步（推断）：长期看它会退到后台，在那之前，会先变成交易所和钱包的标配（4.3）。有卡，用户未必用；没有卡，等到想花 U 的时候，用户可能就把资产搬到有卡的那一家，交易和理财也跟着走。越接近标配，没有卡的损失越大。</p>
+<p><strong>所以守的不是卡，是用户放钱的那个账户。</strong> 卡只是现阶段留住账户的门票（4.4）。</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>进攻</th><th>防守</th></tr></thead><tbody><tr><td>目的</td><td>靠卡赚钱、拉新</td><td>留住现有的用户和资产</td></tr><tr><td>怎么算</td><td>要多少活跃卡才打平（3.3）</td><td>留住的用户带来的利润，盖不盖得过卡的成本</td></tr><tr><td>投入</td><td>可以买量、给返现</td><td>够用就行，不打返现战</td></tr><tr><td>看什么</td><td>活跃卡数、每卡净挣</td><td>开放了卡的地区，整体流失是否低于没开放的同类地区</td></tr><tr><td>什么时候停</td><td>窗口关了还没打平</td><td>超出预算，或证明不了留住了人</td></tr></tbody></table></div>
+<p>防守账这样算：</p>
+<ul><li><strong>留住的用户 × 每人每年给主业务带来的利润 ≥ 卡一年的净成本</strong>（扣掉卡自己挣的钱）</li></ul>
+<p>假设防守版复用主业务的团队和系统、不买量、不打返现战，一年净花 30 万美元；每个用户一年带来 50 美元利润，留住 6,000 人就够本（示意）。成本如果压不下来，还是 3.3 的 100 万，就要留住 2 万人。所以刷卡的人少，不等于没价值，要看本来会走的人有没有留下。</p>
+<p>判断留没留住，要拿开放了卡的地区，和没开放的同类地区比，看整体流失差多少。所以上线时要分批开放，先留出几个同类地区作对照。这里同样不能只比有卡和没卡的人：没办卡的人，也可能因为平台有卡才留下。</p>
+<p>但防守不能变成什么都跟的理由，有三条限制：</p>
+<ul><li><strong>先验证用户真的会走</strong>。我们没有找到公开数据能证明「没有卡，用户就会走」。币安的欧洲卡在 2023 年底停用，因为发卡机构不再发卡；币安说<a href="https://cointelegraph.com/news/binance-shutting-down-european-visa-debit-card-december" target="_blank" rel="noopener">只影响约 1% 的用户</a>，但报道没有提这些人后来走没走。先查自己的数据：提现有多少流向带卡的竞品，离开的人里有多少是因为没有卡。</li><li><strong>只适用于有主业务的平台</strong>。独立卡公司没有主业务要守，还是看进攻账。</li><li><strong>预算可以低，合规不能低</strong>。卡出了事，伤的是主业务的信任。</li></ul>
+<p><strong>所以，打平线够不着、但防守账算得过来的平台，可以先按防守的预算跟上。</strong> 等每张卡净挣为正，主业务的利润也确实因为卡而增加，再按进攻加码（5.5）。</p>
+<h3 id="s21">3.6 谁适合，谁不该做</h3>
+<div class="table-wrap"><table><thead><tr><th></th><th>有主业务的平台</th><th>独立卡公司</th><th>不该做</th></tr></thead><tbody><tr><td>用户</td><td>已有大量持有 U 的用户</td><td>抓得住一个刚需市场</td><td>没有用户，靠返现拉新</td></tr><tr><td>盈利</td><td>主业务能接住资金</td><td>用户愿意付费，规模做得大</td><td>只指望消费分成</td></tr><tr><td>体量</td><td>够得着打平线，或者防守账算得过来</td><td>够得着打平线</td><td>没算过，或进攻、防守两本账都算不过来</td></tr><tr><td>合规</td><td>目标地区能合法开展</td><td>同左</td><td>靠模糊地带发卡</td></tr><tr><td>抗风险</td><td>能接两家以上服务商</td><td>同左</td><td>只能依赖一家</td></tr></tbody></table></div>
+<p>右边一列只要中了一条，就先别做。</p>
+<p>这是按今天的条件判断。第四部分会看到，中间这一列的机会正在变小。</p>
+<h2 id="s22">第四部分 往哪去：条件会怎么变</h2>
+<p><strong>结论</strong>：头部都在从「一张卡」变成「一个账户」。U 会退到后台，卡变成几个出口之一，最可能站到前台的，是用户放钱的那个账户；兑换差价会越来越薄，窗口期，就是差价还撑得起返现、卡也还算卖点的这段时间。</p>
+<p>第三部分用的是今天的条件。但做一张卡，从立项到打平要一两年，那时候条件还一样吗？</p>
+<blockquote class="note"><p>4.1 里各家的动作是事实；「说明什么」一列和 4.2 之后的走向，是作者的推断。</p></blockquote>
+<h3 id="s23">4.1 头部正在往哪走</h3>
+<div class="table-wrap"><table><thead><tr><th>玩家</th><th>正在做什么</th><th>说明什么（推断）</th></tr></thead><tbody><tr><td>RedotPay</td><td>2026 年 6 月推出<a href="https://payspacemagazine.com/news/redotpay-launches-b2b-payment-product-supporting-stablecoin-settlements-in-local-currencies/" target="_blank" rel="noopener">商户收款产品 RedotPay Connect</a>：用户付稳定币，商户收本币。公司称费率比部分传统方式最多低 70%</td><td>靠卡起家的头部，自己在铺一条不需要卡的路</td></tr><tr><td>ether.fi</td><td>2026 年 8 月<a href="https://www.theblock.co/news/defi/2026-08-13-ether-fi-adds-tokenized-stocks-metals-and-aave-powered-portfolio-loans-in-latest-neobank-expansion-411704" target="_blank" rel="noopener">加入股票和贵金属交易、抵押借款、更多法币出入金方式</a>，被媒体称为「非托管的新型银行」</td><td>卡只是账户里的一个功能</td></tr><tr><td>KAST</td><td>定位是「<a href="https://www.kast.xyz/en/newsroom/press-releases/kast-raises-80-million-as-stablecoins-move-from-infrastructure-into-mainstream-financial-services" target="_blank" rel="noopener">建在稳定币通道上的全球金融平台</a>」，收付款覆盖 190 多个国家</td><td>卡是入口，账户才是产品</td></tr><tr><td>Coinbase、Kraken</td><td><a href="https://www.fool.com/investing/2026/11/28/new-credit-cards-offering-4-cash-back-in-bitcoin-are-coming-soon-do-they-deserve-a-place-in-your-wallet/" target="_blank" rel="noopener">返现比例由平台上的资产余额决定</a>。Coinbase 的卡，资产不到 1 万美元返 2%，20 万以上返 4%；Kraken 旗下 Krak 的卡已公布规则，预计 2027 年初发货</td><td>争的是余额，不是刷卡</td></tr></tbody></table></div>
+<p>方向很一致：<strong>这几家都没有把未来只押在卡上。</strong> 当然，这只说明它们看好这个方向，不代表已经做成。</p>
+<h3 id="s24">4.2 兑换差价会变薄，收款按场景分化</h3>
+<p>U 卡其实同时做了两件事：把 U <strong>换</strong>成法币，让商户<strong>收</strong>到钱。这两件事的命运不一样。</p>
+<p><strong>「换」会被底层吸收。</strong> 今天换币要专门有人做，所以能收差价。但卡组织已经支持直接用稳定币结算，服务商也把换币做进了标准接口。一件事一旦人人都能做，价格就会往成本靠。差价不会一夜消失，RedotPay 现在仍然收 1%，但长期只会变薄。</p>
+<p><strong>「收」会按场景分化。</strong> 决定谁赢的，是谁能用更低的成本、更高的成功率，把用户的资产变成商户愿意收的钱：</p>
+<div class="table-wrap"><table><thead><tr><th>场景</th><th>走向</th><th>依据</th></tr></thead><tbody><tr><td>本地小额、花自己的钱</td><td>在即时转账发达的市场，卡最容易被替代</td><td>印度的借记卡交易从 2021 年的 40.9 亿笔降到 2025 年的 <a href="https://www.thestatesman.com/business/upi-dominates-indias-digital-payments-debit-card-usage-declines-sharply-rbi-report-1503595761.html" target="_blank" rel="noopener">13.4 亿笔，降了约 67%</a></td></tr><tr><td>信用消费</td><td>卡留得久</td><td>同一时期，印度信用卡交易从约 21.6 亿笔<a href="https://www.business-standard.com/finance/personal-finance/upi-now-powers-85-of-payments-as-indians-ditch-debit-cards-rbi-data-126051900409_1.html" target="_blank" rel="noopener">增加到约 57 亿笔</a></td></tr><tr><td>跨境消费</td><td>卡留得久</td><td>各国的即时转账大多只在本国好用，卡在全球都能刷</td></tr><tr><td>AI 代理的极小额付款</td><td>更适合直接付 U</td><td>Visa 的研究引用数据：一种主流协议（x402）从 2025 年 5 月到 2026 年 4 月约 <a href="https://www.visa.com/en-us/thought-leadership/innovation/agentic-payments-from-the-ground-up" target="_blank" rel="noopener">1.1 亿笔、1,500 万美元</a>，按总额除以笔数，平均每笔约 0.14 美元，卡的固定费用很难盖住。总量也还很小</td></tr></tbody></table></div>
+<p>巴西也是同样的走势：即时转账 Pix 推出后，借记卡在零售支付里的份额从 2018 年的 41% <a href="https://cartaodevisita.com.br/conteudo/62772/pix-avanca-sobre-o-debito-e-redesenha-a-forma-de-pagar-no-brasil" target="_blank" rel="noopener">降到 2025 年的 16%</a>，信用卡的金额在 2022～2025 年平均每年仍增长 14%。</p>
+<p>这对 U 卡是一个提醒：<strong>今天大多数 U 卡花的是用户自己的钱，更像借记卡。用在本地小额消费的那部分，最容易被替代；用在跨境的那部分，守得更久。</strong> 两部分各占多少，没有公开数据，做之前先查自己用户的消费分布。跨境和借贷，才是卡守得最久的地方。</p>
+<figure><img src="figs/fig-07.svg" alt="卡在信用和跨境里留得最久；U 卡如果只做本地小额，最容易被替代" width="900" height="478" loading="lazy"><figcaption>图 07：卡在信用和跨境里留得最久；U 卡如果只做本地小额，最容易被替代</figcaption></figure>
+<h3 id="s25">4.3 三个阶段：从卖点，到标配，再到后台</h3>
+<ol><li><strong>单独的产品</strong>：用户为了花 U，专门去申请一张 U 卡。平台拿卡当卖点拉新。</li><li><strong>标配</strong>：交易所和钱包人人都有卡，用户不会因为有卡而选你，但会因为没有而离开。</li><li><strong>U 退到后台</strong>：用户只管付款，平台自动决定用哪种资产、走哪条路。卡是几个出口之一，「U 卡」这个词慢慢没人提。</li></ol>
+<p>整个行业现在处在第一阶段的后段：有卡还算卖点，还没到人人都有。4.1 里那几家，已经在为后面的阶段做准备。</p>
+<h3 id="s26">4.4 U 退到后台，谁站到前台</h3>
+<p>用户以后面对的是什么？4.2 看的是钱怎么到商户，拆成「换」和「收」。这里换成用户的角度，一笔 U 卡付款捆着三件事：</p>
+<ul><li><strong>存</strong>：钱放在哪。</li><li><strong>选</strong>：用哪种资产付，走哪条路，要不要先借。</li><li><strong>付</strong>：把钱送到商户。刷卡、即时转账、直接付 U 都行。</li></ul>
+<p>「付」就是 4.2 的「收」，只是站在用户这一头看；「换」会被底层吸收，用户以后看不见，所以不单列。</p>
+<p>今天难的是「付」，U 能刷出去就是卖点，所以卡站在前台。等通道多了、谁都能接，「付」就不稀缺了。前台会让给离用户的决定更近的两件事：「存」和「选」。</p>
+<p>按这个思路，有四种模式可能顶上来：</p>
+<div class="table-wrap"><table><thead><tr><th>模式（占住哪件事）</th><th>用户看到的</th><th>靠什么赚钱</th><th>前提</th></tr></thead><tbody><tr><td><strong>统一账户</strong>（存 + 选）</td><td>一个余额，自动选资产和通道</td><td>余额、交易、理财</td><td>用户愿意长期放钱</td></tr><tr><td><strong>资产信用</strong>（选：先借着花）</td><td>一个额度，不用卖币</td><td>利息</td><td>清算做得稳，当地允许放贷</td></tr><tr><td><strong>商户直收</strong>（付）</td><td>一个付款码，不经过卡</td><td>向商户收费</td><td>收 U 的商户够多，费率比卡低</td></tr><tr><td><strong>代理付款</strong>（选：交给 AI）</td><td>一套授权规则</td><td>授权和风控服务</td><td>小额自动付款成规模</td></tr></tbody></table></div>
+<p>它们不是四选一：</p>
+<ul><li><strong>统一账户最可能成为前台</strong>。「存」和「选」都在它手里，4.1 里的头部也在往这走。</li><li><strong>资产信用是账户的利润来源</strong>。换币的差价薄了，就要靠借贷补；信用也是卡留得最久的场景之一（4.2）。</li><li><strong>商户直收只占住「付」，更像账户的一个出口</strong>。它绕开的是卡，不是账户：用户付 U 之前，U 总要放在一个地方。</li><li><strong>代理付款离得最远</strong>。现在的量还很小（4.2）。</li></ul>
+<figure><img src="figs/fig-08.svg" alt="通道多了，「付」就不稀缺；前台从卡换成用户放钱的账户" width="900" height="554" loading="lazy"><figcaption>图 08：通道多了，「付」就不稀缺；前台从卡换成用户放钱的账户</figcaption></figure>
+<p>还有一个风险：<strong>站到前台的，不一定是加密平台。</strong> Stripe 和万事达已经买下稳定币服务商（2.2），银行和支付公司也能把稳定币接进自己的账户。到那时退到后台的，不只是 U，还有没守住账户的平台。</p>
+<h3 id="s27">4.5 窗口期：差价和卖点还能撑多久</h3>
+<p>3.2 算出来，扣掉返现以后，剩下的利润正好等于兑换差价；4.2 又说，差价会变薄。把两件事合在一起，代回 3.1 的模型（示意，返现一直按 0.5% 算）：</p>
+<div class="table-wrap"><table><thead><tr><th>情况</th><th>每月每卡净挣（美元）</th><th>打平要多少活跃卡</th></tr></thead><tbody><tr><td>今天，差价 0.5%</td><td>0.75</td><td>约 11 万张</td></tr><tr><td>差价降一半，到 0.25%，返现不变</td><td>0</td><td>永远打不平</td></tr><tr><td>差价归零，但主业务每卡每月多赚 1 美元</td><td>0.25</td><td>约 33 万张</td></tr></tbody></table></div>
+<p><strong>返现不变的话，差价不用归零，只要降一半，单靠卡的生意就打不平了。</strong> 把返现也降到 0.25%，账面上能回到 0.75 美元，但卡对用户的吸引力也少了一截。</p>
+<p>有主业务的平台还能打平，但门槛高得多：同样靠主业务每卡每月多赚 1 美元，差价还在时要约 4.8 万张活跃卡，差价归零后要约 33 万张。</p>
+<p>两类玩家看的窗口不一样。<strong>独立卡公司看差价</strong>：差价撑不起返现，窗口就关。<strong>有主业务的平台看卖点</strong>：卡变成人人都有的标配，窗口就关。</p>
+<div class="table-wrap"><table><thead><tr><th></th><th>窗口还有多久（推断）</th><th>错过会怎样</th></tr></thead><tbody><tr><td>独立卡公司</td><td>正在关上：头部已经集中，返现战在烧钱，牌照门槛在抬高</td><td>基本没有机会，除非抓住头部没有覆盖的市场</td></tr><tr><td>有主业务的平台</td><td>估计两年左右：发卡越来越容易，卡很快会从卖点变成标配</td><td>还能做，但只是补齐功能，不再是优势；按防守的预算做（3.5）</td></tr></tbody></table></div>
+<p>「两年」只是估计，不如直接盯信号。独立卡公司盯费率：同类产品的兑换费率，低到撑不起自己的返现。有主业务的平台盯同行：同类平台大多都有卡了。</p>
+<figure><img src="figs/fig-09.svg" alt="返现不变时，差价降一半，单靠卡就不挣钱了；等卡变成标配，卖点也没了" width="900" height="540" loading="lazy"><figcaption>图 09：返现不变时，差价降一半，单靠卡就不挣钱了；等卡变成标配，卖点也没了</figcaption></figure>
+<h3 id="s28">4.6 怎么验证这个判断</h3>
+<p>预测可能会错，所以要说清楚看到什么算对，看到什么算错。</p>
+<ul><li><strong>支持的信号</strong>：兑换费率持续下降；卡成为存量用户的常规功能，不再单独宣传；更多发卡机构直接用稳定币结算；头部的收入从兑换差价转向余额、交易和借贷。</li><li><strong>推翻的信号</strong>：兑换费率长期守得住；卡组织或银行不愿意继续做；监管收紧；稳定币增长停滞；用户只转进要花的钱，花完就走，账户留不住余额。</li><li><strong>会让它提前到来的信号</strong>：商户大规模直接收 U，卡比预想更早被绕开。</li></ul>
+<h2 id="s29">第五部分 决定做：先定方向，再定时限</h2>
+<p><strong>结论</strong>：先定目的，再定用户和市场，然后定钱怎么换、卡谁来发、投入放在哪。每个选择都会改变模型里的数，定完代回去重算一遍。</p>
+<h3 id="s30">先定目的：进攻、防守，还是先不做</h3>
+<p>有主业务的平台，动手前先定这次是<strong>进攻还是防守</strong>（3.5）：</p>
+<ul><li>主业务贡献先按 0 算，打平线也够得着：可以按进攻做。</li><li>打平线够不着，但查到用户确实因为没有卡而离开，防守账也算得过来：先按防守做，达到 3.5 的加码条件再转进攻。</li><li>两本账都算不过来：先别做。</li></ul>
+<p>主业务贡献要等发了卡才测得出来，所以动手前不能拿它当理由；上线后测出来了，再放进模型重算打平线（3.4 的第二条路）。</p>
+<figure><img src="figs/fig-10.svg" alt="先看打平线，再看防守账；两本都不过，先别做" width="900" height="588" loading="lazy"><figcaption>图 10：先看打平线，再看防守账；两本都不过，先别做</figcaption></figure>
+<p>独立卡公司只有进攻一条路。下面四个选择，两种都要定，区别在预算和检查点（5.5）。</p>
+<h3 id="s31">5.1 做给谁、在哪个市场</h3>
+<p>目的定了，四个选择里先定这个，因为它决定后面的一切：需求真不真、能不能合法开展、找不找得到愿意合作的发卡机构。</p>
+<p>它改变的是<strong>每卡月消费、净贡献率（差价和分成）、获客成本</strong>。同一张卡，放在缺少美元卡的市场，用户愿意付 1%；放在欧洲，手续费有上限，用户也不缺卡。具体怎么比较各个区域，见运营篇 2.2。</p>
+<h3 id="s32">5.2 钱什么时候换</h3>
+<ul><li><strong>先存成美元</strong>：用户先把 U 换成美元存进卡里，再去刷。平台风险低，适合起步。代价是用户要提前充值，而且卡上的余额通常在服务商或发卡机构那边，对方一停，就要等退款。所以要先问清楚：钱存在谁名下，停了怎么退（2.4）。</li><li><strong>刷卡时再扣</strong>：U 一直留在账户里，刷的那一刻才扣。体验更好，但平台要在几秒内决定批不批，遇到金额对不上时可能要自己先垫。好处是服务商停了，用户没花的 U 还在原处。</li></ul>
+<p>它改变的是<strong>净贡献率（坏账）、年固定成本（系统）</strong>，另外影响占用的资金（3.3）。几种扣款方式的细节，见原理篇 2.3。</p>
+<h3 id="s33">5.3 卡谁来发</h3>
+<ul><li><strong>找服务商和持牌机构合作</strong>：几个月能上线，但受制于人。</li><li><strong>自建发卡能力</strong>：要自己取得牌照和卡组织的准入，时间和成本都高得多，不是有技术团队就能做。</li></ul>
+<p>它改变的是<strong>净贡献率（分成）、年固定成本</strong>，另外影响上线时间（5.5）。窗口期有限，多数平台应该先找服务商，而且从第一天起就按「随时能换」来设计。怎么选服务商，见运营篇 2.3。</p>
+<h3 id="s34">5.4 投入放在哪</h3>
+<p>按第四部分的方向倒推：</p>
+<ul><li><strong>多投</strong>：账户和余额、合规能力、随时能换服务商的能力。这些到了第三阶段依然有用，账户还可能是以后的前台（4.4）。</li><li><strong>少投</strong>：长期高返现、绑死一家服务商的深度定制。前者买不来利润，后者把命交给别人。</li></ul>
+<p>它改变的是<strong>活跃月数、净贡献率（返现）、主业务贡献</strong>。</p>
+<h3 id="s35">5.5 时限：三道检查点</h3>
+<p>四个选择定完，重算一遍账，然后给自己定时限：</p>
+<ul><li><strong>按进攻做的</strong>，代回 3.1 的公式，算两遍：一遍按今天的差价，一遍按差价降一半。</li><li><strong>按防守做的</strong>，代回 3.5 的防守账。</li></ul>
+<p>假设用 6 个月上线，之后设三道检查点，合计两年（示意）。两年是有主业务的平台的上限；独立卡公司的窗口已经在关上，要排得更短。</p>
+<p><strong>按进攻做的，看下表。</strong> 每到一道检查点，都用<strong>当时的</strong>差价和返现重算打平线，不要沿用立项时的数。</p>
+<div class="table-wrap"><table><thead><tr><th>上线后</th><th>要证明什么</th><th>达不到怎么办</th></tr></thead><tbody><tr><td>3 个月</td><td>真有人刷：首刷率和留存达到预期</td><td>换人群，或者换市场</td></tr><tr><td>9 个月</td><td>每张卡净挣为正</td><td>停止扩张，先改返现和收费</td></tr><tr><td>18 个月</td><td>按当时的差价重算，活跃卡数达到打平线</td><td>停掉；有主业务、防守账也算得过来的，降级成基础功能</td></tr></tbody></table></div>
+<p>「降级」就是从进攻转成防守：不再当成一门生意，用最少的投入保留这个功能。最怕的是另一种：达不到，又不停，靠补贴一直拖着。</p>
+<p><strong>按防守做的，不看打平线。</strong> 三道检查点改看两件事：开放了卡的地区，整体流失是不是比没开放的同类地区低；成本有没有超出预算。到最后一道还有一件达不到，就停。等每张卡净挣为正，主业务的利润也确实因为卡而增加，就转成进攻，按上表重排检查点。</p>
+<h2 id="s36">结语</h2>
+<p>回到开头：为什么会有 U 卡？</p>
+<p>因为有人手里有 U 却花不出去，而卡组织、银行和平台都能从帮他们花出去这件事里得到好处。它是一座桥，搭在两个还没有打通的世界中间。</p>
+<p>桥有价值，但会越来越不显眼。所以做之前，先问三个问题：</p>
+<ol><li><strong>有没有一批持有 U，并且确实要消费的用户？</strong></li><li><strong>账算得过来吗？</strong> 按进攻做，看兑换差价变薄以后还能不能打平；按防守做，看留住的用户值不值这笔钱。</li><li><strong>服务商停了，用户的钱能不能退回，用户能不能迁走？</strong></li></ol>
+<p>三个答案都是肯定的，才值得往下做。</p>
+<p>决定要做，就先弄懂它怎么运转：Bob 刷卡的那几秒钟里，信息怎么走，钱怎么动，谁在垫钱。这是下一篇要讲的。</p>
+<h2 id="s37">系列文章</h2>
+<ul><li>决策篇《为什么会有 U 卡：从哪来、值不值得做、往哪去》（本文）：该不该做、做到多大才打平、窗口还有多久</li><li><a href="../intro/index.html">原理篇《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》</a>：卡怎么转、钱怎么走，U 卡改了哪一段</li><li><a href="../tech/index.html">技术篇《刷 U 的背后：U 卡平台的技术方案》</a>：平台要搭哪些系统，接口、表和流程怎么设计</li><li><a href="../ops/index.html">运营篇《刷 U 的生意：U 卡平台怎么运营》</a>：账怎么算、上线前定什么、拉新和拉消费怎么做</li></ul>
+<h2 id="s38">附录</h2>
+
+<h3 id="s39">附录一 术语</h3>
+<div class="table-wrap"><table><thead><tr><th>术语</th><th>本文的意思</th></tr></thead><tbody><tr><td>发卡机构</td><td>持牌发卡的银行或支付机构，卡挂在它名下（1.3）</td></tr><tr><td>发卡服务商</td><td>把开卡、授权、结算做成接口给平台用的公司；技术篇、运营篇里叫 vendor；对应原理篇里的发卡处理商，常把 BIN Sponsor 的资格一起打包（1.3）</td></tr><tr><td>收单方</td><td>替商户收款的银行或支付机构（3.2）</td></tr><tr><td>交换费</td><td>商户付的手续费里，归发卡这一侧的那部分（3.2）</td></tr><tr><td>备付金</td><td>平台预先存在发卡机构、用来结算的钱（1.4）</td></tr><tr><td>兑换差价</td><td>平台把用户的 U 换成美元时收的那部分钱（3.2）</td></tr><tr><td>净贡献率</td><td>用户每刷 100 美元，平台最后留下的比例（3.1）</td></tr><tr><td>打平线</td><td>每月净挣刚好盖住固定成本时，需要的活跃卡数（3.1）</td></tr><tr><td>防守账</td><td>留住的用户给主业务带来的利润，盖不盖得过卡一年的净成本（3.5）</td></tr></tbody></table></div>
+<h3 id="s40">附录二 数据来源和可信度</h3>
+<p>只列影响结论的关键数据，其余来源见正文里的链接。</p>
+<div class="table-wrap"><table><thead><tr><th>关键数据</th><th>来源</th><th>可信度</th></tr></thead><tbody><tr><td>稳定币卡的消费额和项目数（1.3、2.1）</td><td><a href="https://www.visa.com/en-us/thought-leadership/innovation/stablecoin-linked-cards-monetize-money-movement" target="_blank" rel="noopener">Visa</a></td><td>高：公司官方发布，只算自己的网络</td></tr><tr><td>交换费上限（3.2）</td><td><a href="https://eur-lex.europa.eu/EN/legal-content/summary/fees-for-card-based-payments.html" target="_blank" rel="noopener">欧盟法规摘要</a></td><td>高：官方法规</td></tr><tr><td>各家 7 月消费额和占比（2.2）</td><td><a href="https://en.coin-turk.com/crypto-card-spending-hits-759-million-in-july-2026-led-by-usdc-and-usdt/" target="_blank" rel="noopener">Paymentscan，媒体转述</a></td><td>中：第三方统计，口径不完全等于刷卡额；RedotPay 的数是自报</td></tr><tr><td>RedotPay 的收入和利润率（2.3、3.4）</td><td><a href="https://coingape.com/block-of-fame/pulse/redotpay-surpasses-9-million-users-ahead-of-potential-us-ipo/" target="_blank" rel="noopener">CoinGape</a>、<a href="https://thepaypers.com/crypto-web3-and-cbdc/news/redotpay-reportedly-prepares-confidential-us-ipo-filing-by-year-end" target="_blank" rel="noopener">The Paypers</a></td><td>低：收入是公司自报，利润率来自知情人士，都没有公开审计</td></tr><tr><td>Quicko 牵连的停卡（2.4）</td><td><a href="https://sweepbase.net/research/bin-sponsor-concentration-2026" target="_blank" rel="noopener">Sweepbase</a></td><td>中：第三方研究；Trustee Plus 的发卡方来自其官网</td></tr><tr><td>印度、巴西的支付数据（4.2）</td><td>见 4.2 的链接</td><td>中：媒体引用当地数据</td></tr><tr><td>第三部分、4.5 的模型</td><td>作者假设</td><td>示意，换成自己的数再下结论</td></tr><tr><td>「两年」窗口期（4.5）</td><td>作者推断</td><td>没有数据支持，以信号为准</td></tr><tr><td>没有卡，用户会离开（3.5）</td><td>作者推断</td><td>没有公开数据支持，先查自己的流失数据</td></tr><tr><td>账户站到前台（4.4）</td><td>作者推断</td><td>依据是头部的动作，还没有结果证明</td></tr></tbody></table></div>
+</main>
+</div>
+<script>
+(function(){
+  var links=[].slice.call(document.querySelectorAll('nav.toc a[href^="#"]'));
+  var byId={};links.forEach(function(a){byId[a.getAttribute('href').slice(1)]=a;});
+  var heads=links.map(function(a){return document.getElementById(a.getAttribute('href').slice(1));});
+  function update(){
+    var cur=null;
+    for(var i=0;i<heads.length;i++){if(heads[i].getBoundingClientRect().top<=80)cur=heads[i];else break;}
+    links.forEach(function(a){a.classList.remove('active');});
+    if(cur){var a=byId[cur.id];a.classList.add('active');
+      var nav=document.querySelector('nav.toc');var r=a.getBoundingClientRect(),n=nav.getBoundingClientRect();
+      if(r.top<n.top)nav.scrollTop+=r.top-n.top-8;else if(r.bottom>n.bottom)nav.scrollTop+=r.bottom-n.bottom+8;}
+  }
+  document.addEventListener('scroll',update,{passive:true});update();
+  links.forEach(function(a){a.addEventListener('click',function(){if(window.innerWidth<=900)document.querySelector('nav.toc').classList.remove('open');});});
+})();
+</script>
+<script defer src="../../assets/posthog.js"></script>
+<script defer src="../../assets/reactions.js" data-page-key="iam-learning-card/why"></script>
+<!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "a8b060362a474240bd50fec1d8728cd1"}'></script><!-- End Cloudflare Web Analytics -->
+</body>
+</html>

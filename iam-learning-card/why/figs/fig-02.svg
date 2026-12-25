@@ -1,0 +1,130 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 470" role="img" aria-label="发卡这一侧的四方各图什么、怕什么" font-size="11.5" width="900" height="470" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="900" height="470" fill="#ffffff"/>
+  <defs>
+    <marker id="w2-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+    <marker id="w2-h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g>
+    <text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">四方各有所图，也各有所怕；停卡的权力在上游手里</text>
+    <text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">越往右越是上游。卡组织动机最强；银行里更积极的是中小银行和持牌机构，大银行动力弱（推断）</text>
+  </g>
+  <path d="M82 92H876" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w2-a)"/>
+  <text x="82" y="84" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">往上游：带来用户和消费</text>
+  <g>
+    <g>
+      <rect x="82" y="108" width="188" height="54" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+      <text x="176" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台</text>
+      <text x="176" y="150" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">交易所、钱包</text>
+    </g>
+    <rect x="82" y="172" width="188" height="84" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <g>
+      <circle cx="96" cy="193" r="2.2" fill="#1c1d1f"/>
+      <text x="106" y="197" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">留住用户和余额</text>
+    </g>
+    <rect x="82" y="266" width="188" height="64" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <g>
+      <circle cx="96" cy="287" r="2.2" fill="#1c1d1f"/>
+      <text x="106" y="291" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">烧钱</text>
+    </g>
+    <g>
+      <circle cx="96" cy="309" r="2.2" fill="#1c1d1f"/>
+      <text x="106" y="313" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">卡被整批停掉</text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <rect x="284" y="108" width="188" height="54" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+      <text x="378" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发卡服务商</text>
+      <text x="378" y="150" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">一套系统服务很多平台</text>
+    </g>
+    <rect x="284" y="172" width="188" height="84" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <g>
+      <circle cx="298" cy="193" r="2.2" fill="#1c1d1f"/>
+      <text x="308" y="197" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">按卡、按交易收费</text>
+    </g>
+    <rect x="284" y="266" width="188" height="64" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <g>
+      <circle cx="298" cy="287" r="2.2" fill="#1c1d1f"/>
+      <text x="308" y="291" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">上游的银行终止合作</text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <rect x="486" y="108" width="188" height="54" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+      <text x="580" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发卡银行、持牌机构</text>
+      <text x="580" y="150" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">有牌照，缺用户</text>
+    </g>
+    <rect x="486" y="172" width="188" height="84" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <g>
+      <circle cx="500" cy="193" r="2.2" fill="#1c1d1f"/>
+      <text x="510" y="197" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">服务费、手续费分成</text>
+    </g>
+    <g>
+      <circle cx="500" cy="215" r="2.2" fill="#1c1d1f"/>
+      <text x="510" y="219" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">合作方存的保证金</text>
+    </g>
+    <g>
+      <circle cx="500" cy="237" r="2.2" fill="#1c1d1f"/>
+      <text x="510" y="241" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">不用自己找用户</text>
+    </g>
+    <rect x="486" y="266" width="188" height="64" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <g>
+      <circle cx="500" cy="287" r="2.2" fill="#1c1d1f"/>
+      <text x="510" y="291" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">监管处罚</text>
+    </g>
+    <g>
+      <circle cx="500" cy="309" r="2.2" fill="#1c1d1f"/>
+      <text x="510" y="313" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">被卡组织移出网络</text>
+    </g>
+  </g>
+  <g>
+    <g>
+      <rect x="688" y="108" width="188" height="54" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1"/>
+      <text x="782" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">卡组织</text>
+      <text x="782" y="150" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">Visa、万事达</text>
+    </g>
+    <rect x="688" y="172" width="188" height="84" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+    <g>
+      <circle cx="702" cy="193" r="2.2" fill="#1c1d1f"/>
+      <text x="712" y="197" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">每笔照收网络费</text>
+    </g>
+    <g>
+      <circle cx="702" cy="215" r="2.2" fill="#1c1d1f"/>
+      <text x="712" y="219" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">得到新用户</text>
+    </g>
+    <g>
+      <circle cx="702" cy="237" r="2.2" fill="#1c1d1f"/>
+      <text x="712" y="241" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">防止自己被绕开</text>
+    </g>
+    <rect x="688" y="266" width="188" height="64" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+    <g>
+      <circle cx="702" cy="287" r="2.2" fill="#1c1d1f"/>
+      <text x="712" y="291" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">洗钱和声誉风险</text>
+    </g>
+    <g>
+      <circle cx="702" cy="309" r="2.2" fill="#1c1d1f"/>
+      <text x="712" y="313" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">成员机构还不上钱</text>
+    </g>
+  </g>
+  <text x="24" y="218" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">图什么</text>
+  <text x="24" y="302" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">怕什么</text>
+  <path d="M876 354H82" stroke="#e96a35" stroke-width="2" marker-end="url(#w2-h)"/>
+  <text x="876" y="374" font-size="11.5" fill="#1c1d1f" text-anchor="end" font-weight="700">往下游：定规则、查执行，出了事可以把卡停掉</text>
+  <g>
+    <rect x="24" y="392" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="412.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">有动机还不够：上游敢做，是因为垫资、币价、合规三类风险都有人承担；代价是下游随时可能被停</text>
+  </g>
+  <text x="24" y="450" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+  <rect x="62" y="438" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="96" y="450" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">实线框 = 收益</text>
+  <rect x="196" y="438" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="230" y="450" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">虚线框 = 风险</text>
+  <path d="M330 446H356" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w2-a)"/>
+  <text x="364" y="450" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">带来的生意</text>
+  <path d="M446 446H472" stroke="#e96a35" stroke-width="2" marker-end="url(#w2-h)"/>
+  <text x="480" y="450" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">约束和停卡权</text>
+</svg>

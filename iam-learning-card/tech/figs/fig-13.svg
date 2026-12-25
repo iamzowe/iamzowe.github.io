@@ -16,7 +16,7 @@
   <g>
     <rect x="30" y="70" width="140" height="40" rx="8" fill="#eeeeeb" stroke="#b9b6ad" stroke-width="1.1" stroke-dasharray="4 3"/>
     <text x="100" y="87" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1c1d1f">商户 / 卡组织</text>
-    <text x="100" y="102" text-anchor="middle" font-size="9" fill="#5d6066">咖啡店、VISA</text>
+    <text x="100" y="102" text-anchor="middle" font-size="9" fill="#5d6066">咖啡店、Visa</text>
     <path d="M100 110V586" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="3 4"/>
   </g>
   <g>

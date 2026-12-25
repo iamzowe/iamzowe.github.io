@@ -9,7 +9,7 @@
     </marker>
   </defs>
   <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">Bob 刷 100 美元，商户付的 2.50 里平台分到 0.5；充值时平台还收 0.5 兑换差价</text>
-  <text x="24" y="50" font-size="10.5" fill="#5d6066">商户扣率的拆法和入门篇同一笔数；发卡侧 1.80 怎么分按合同定，这里是示意；单位：美元</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">商户扣率的拆法和原理篇同一笔数；发卡侧 1.80 怎么分按合同定，这里是示意；单位：美元</text>
   <text x="24" y="113" font-size="10.5" fill="#1c1d1f" text-anchor="start" font-weight="700">钱怎么走</text>
   <g>
     <rect x="112" y="86" width="120" height="46" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>

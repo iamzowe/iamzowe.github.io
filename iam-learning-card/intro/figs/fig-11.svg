@@ -89,7 +89,7 @@
     <text x="200" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">商户与收单</text>
     <text x="200" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">咖啡店 + 收单行</text>
     <text x="320" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
-    <text x="320" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">VISA</text>
+    <text x="320" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">Visa</text>
     <text x="440" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡机构</text>
     <text x="440" y="90" text-anchor="middle" font-size="9.5" fill="#5d6066">X 公司 + 处理商</text>
     <text x="560" y="77" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">U 卡平台</text>

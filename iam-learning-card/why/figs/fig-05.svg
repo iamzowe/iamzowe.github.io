@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 522" role="img" aria-label="100 美元消费一路拆到平台净剩" font-size="11.5" width="900" height="522" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="900" height="522" fill="#ffffff"/>
+  <g>
+    <text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">返现吃掉了消费分成，平台剩下的 0.50 正好等于兑换差价</text>
+    <text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">例：Bob 刷 100 美元，商户到手 97.50，付出 2.50 手续费；怎么分按合同定，这里是示意；单位：美元</text>
+  </g>
+  <text x="24" y="101" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">商户付的 2.50</text>
+  <text x="24" y="118" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">分给三方</text>
+  <g>
+    <rect x="151" y="86" width="162.16" height="34" rx="3" fill="#ffffff" stroke="#b9b6ad"/>
+    <text x="232.07999999999998" y="108" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.57</text>
+    <text x="232.07999999999998" y="137" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">收单方</text>
+  </g>
+  <g>
+    <rect x="315.15999999999997" y="86" width="35.44" height="34" rx="3" fill="#ffffff" stroke="#b9b6ad"/>
+    <text x="332.88" y="108" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.13</text>
+    <text x="332.88" y="137" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">卡组织</text>
+  </g>
+  <g>
+    <rect x="352.6" y="86" width="516.4" height="34" rx="3" fill="#eeeeeb" stroke="#b9b6ad"/>
+    <text x="610.8" y="108" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">1.80</text>
+    <text x="610.8" y="137" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">交换费，归发卡这一侧</text>
+  </g>
+  <path d="M351.6 142L150 175M870 142L668.4 175" stroke="#b9b6ad" stroke-dasharray="3 3"/>
+  <text x="24" y="193" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">交换费 1.80</text>
+  <text x="24" y="210" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">再分一次</text>
+  <g>
+    <rect x="151" y="178" width="372.40000000000003" height="34" rx="3" fill="#ffffff" stroke="#b9b6ad"/>
+    <text x="337.20000000000005" y="200" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">1.30</text>
+    <text x="337.20000000000005" y="229" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">发卡机构和服务商</text>
+  </g>
+  <g>
+    <rect x="525.4000000000001" y="178" width="142" height="34" rx="3" fill="#e96a35" stroke="#e96a35"/>
+    <text x="596.4000000000001" y="200" font-size="13" fill="#ffffff" text-anchor="middle" font-weight="700">0.50</text>
+    <text x="596.4000000000001" y="229" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台的消费分成</text>
+  </g>
+  <path d="M24 252H876" stroke="#e1dfd9"/>
+  <text x="24" y="305" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">平台的账</text>
+  <text x="24" y="322" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">每刷 100 美元</text>
+  <path d="M150 390H876" stroke="#b9b6ad"/>
+  <g>
+    <rect x="164" y="330" width="72" height="60" rx="3" fill="#e96a35" stroke="none"/>
+    <text x="200" y="322" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">+0.50</text>
+    <text x="200" y="408" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="400">消费分成</text>
+  </g>
+  <g>
+    <rect x="310" y="330" width="72" height="60" rx="3" fill="#eeeeeb" stroke="#b9b6ad"/>
+    <text x="346" y="322" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">−0.50</text>
+    <text x="346" y="408" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="400">给 Bob 返现</text>
+  </g>
+  <g>
+    <path d="M456 390h72" stroke="#1c1d1f" stroke-width="4"/>
+    <text x="492" y="382" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">0</text>
+    <text x="492" y="408" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="700">刷卡这一头</text>
+  </g>
+  <g>
+    <rect x="602" y="330" width="72" height="60" rx="3" fill="#e96a35" stroke="none"/>
+    <text x="638" y="322" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">+0.50</text>
+    <text x="638" y="408" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="400">兑换差价</text>
+  </g>
+  <g>
+    <rect x="748" y="330" width="72" height="60" rx="3" fill="#1c1d1f" stroke="none"/>
+    <text x="784" y="322" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">0.50</text>
+    <text x="784" y="408" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="700">平台净剩</text>
+  </g>
+  <text x="638" y="425" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">Bob 换 100 美元时收 0.5%</text>
+  <g>
+    <rect x="24" y="446" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="466.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">欧盟把消费者借记卡的交换费压到最多 0.2%：上面的 1.80 会变成 0.20，几乎没有返现的余地</text>
+  </g>
+  <text x="24" y="506" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+  <rect x="62" y="494" width="26" height="16" rx="3" fill="#e96a35"/>
+  <text x="96" y="506" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">平台收到的钱</text>
+  <rect x="190" y="494" width="26" height="16" rx="3" fill="#eeeeeb" stroke="#b9b6ad"/>
+  <text x="224" y="506" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">浅底 = 往下再分的钱，或返现支出</text>
+  <rect x="424" y="494" width="26" height="16" rx="3" fill="#ffffff" stroke="#b9b6ad"/>
+  <text x="458" y="506" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">别人拿到的钱</text>
+  <rect x="552" y="494" width="26" height="16" rx="3" fill="#1c1d1f"/>
+  <text x="586" y="506" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">黑色 = 合计</text>
+</svg>

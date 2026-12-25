@@ -69,7 +69,7 @@
     <text x="380" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收单行</text>
     <text x="380" y="86" text-anchor="middle" font-size="10" fill="#5d6066">建行</text>
     <text x="514" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
-    <text x="514" y="86" text-anchor="middle" font-size="10" fill="#5d6066">VISA 或借记网络</text>
+    <text x="514" y="86" text-anchor="middle" font-size="10" fill="#5d6066">Visa 或借记网络</text>
     <text x="648" y="72" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行</text>
     <text x="648" y="86" text-anchor="middle" font-size="10" fill="#5d6066">招行</text>
   </g>
@@ -166,7 +166,7 @@
     <text x="447" y="425">对账报表 + 净额</text>
     <text x="581" y="449">对账报表 + 净额</text>
     <text x="179" y="357">小票：交易成功</text>
-    <text x="447" y="475" font-size="9.5" fill="#5d6066">经 VISA 结算账户转付</text>
+    <text x="447" y="475" font-size="9.5" fill="#5d6066">经 Visa 结算账户转付</text>
   </g>
   <g text-anchor="middle" font-weight="700" fill="#1c1d1f">
     <text x="618" y="256" text-anchor="end">直接扣账 100 美元</text>

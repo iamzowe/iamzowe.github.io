@@ -10,7 +10,7 @@
     </linearGradient>
   </defs>
   <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">U 卡项目方不是卡组织会员，靠 BIN Sponsor 接入卡组织</text>
-  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 在交易所 App 申请的 VISA 卡，背面印着「issued by X 公司」；橙色箭头 = 一笔消费的钱往哪走</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">例：Bob 在交易所 App 申请的 Visa 卡，背面印着「issued by X 公司」；橙色箭头 = 一笔消费的钱往哪走</text>
   <g>
     <rect x="161" y="86" width="287" height="100" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
     <text x="169" y="79" font-size="11" font-weight="700" fill="#1c1d1f">传统发卡行的职责，拆给这两家</text>
@@ -69,7 +69,7 @@
       <rect x="477" y="100" width="108" height="72" rx="10" fill="url(#ic-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
     </g>
     <text x="531" y="125" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
-    <text x="531" y="143" text-anchor="middle" font-size="9.5" fill="#5d6066">VISA / 万事达</text>
+    <text x="531" y="143" text-anchor="middle" font-size="9.5" fill="#5d6066">Visa / 万事达</text>
     <text x="531" y="158" text-anchor="middle" font-size="9.5" fill="#5d6066">只和会员结算</text>
   </g>
   <g>

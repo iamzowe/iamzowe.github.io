@@ -14,7 +14,7 @@
     </linearGradient>
   </defs>
   <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">Bob 的 100 美元咖啡：各方认为「完成」的时刻不同</text>
-  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 刷招行发的 VISA 信用卡，建行收单；格子 = 这一方系统里的状态，✓ 加粗 = 对它来说已结束</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 刷招行发的 Visa 信用卡，建行收单；格子 = 这一方系统里的状态，✓ 加粗 = 对它来说已结束</text>
   <g>
     <rect x="106" y="95" width="132" height="251" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
   </g>
@@ -32,7 +32,7 @@
     <circle cx="676" cy="84" r="4" fill="#b9b6ad"/>
   </g>
   <g>
-    <text x="28" y="116" font-size="11.5" font-weight="700" fill="#1c1d1f">VISA</text>
+    <text x="28" y="116" font-size="11.5" font-weight="700" fill="#1c1d1f">Visa</text>
     <text x="28" y="130" font-size="10" fill="#5d6066">卡组织</text>
     <path d="M229 118H239" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
     <path d="M355 118H365" stroke="#b9b6ad" stroke-width="1.25" fill="none" marker-end="url(#bc-arrow)"/>
@@ -160,7 +160,7 @@
       <rect x="370" y="304" width="112" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
       <rect x="368" y="302" width="112" height="34" rx="10" fill="url(#bc-g-money)" stroke="#e96a35" stroke-width="1.25"/>
     </g>
-    <text x="424" y="316" text-anchor="middle" font-weight="700" fill="#1c1d1f">招行→VISA→建行</text>
+    <text x="424" y="316" text-anchor="middle" font-weight="700" fill="#1c1d1f">招行→Visa→建行</text>
     <text x="424" y="330" text-anchor="middle" font-size="10" fill="#1c1d1f">98.20 美元</text>
     <g>
       <rect x="496" y="304" width="112" height="34" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
@@ -175,5 +175,5 @@
     <text x="676" y="316" text-anchor="middle" font-weight="700" fill="#1c1d1f">Bob → 招行</text>
     <text x="676" y="330" text-anchor="middle" font-size="10" fill="#1c1d1f">100 美元</text>
   </g>
-  <text x="24" y="366" font-size="10.5" fill="#5d6066">刷卡那一刻五方都显示成功，钱却一分没动；VISA 周二就结束，招行要等 Bob 还款</text>
+  <text x="24" y="366" font-size="10.5" fill="#5d6066">刷卡那一刻五方都显示成功，钱却一分没动；Visa 周二就结束，招行要等 Bob 还款</text>
 </svg>

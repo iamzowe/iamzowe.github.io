@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" role="img" aria-label="示意：项目方先存备付金，发卡机构再以自己的名义向 VISA 结算" font-size="11" width="760" height="408" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 408" role="img" aria-label="示意：项目方先存备付金，发卡机构再以自己的名义向 Visa 结算" font-size="11" width="760" height="408" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
   <rect x="0" y="0" width="760" height="408" fill="#ffffff"/>
   <defs>
     <marker id="ps-arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
@@ -13,7 +13,7 @@
       <stop offset="1" stop-color="#e96a35" stop-opacity="0.07"/>
     </linearGradient>
   </defs>
-  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">示意：项目方先存备付金，发卡机构再以自己的名义向 VISA 结算</text>
+  <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">示意：项目方先存备付金，发卡机构再以自己的名义向 Visa 结算</text>
   <text x="24" y="50" font-size="10.5" fill="#5d6066">虚构示例：交易所预存 500 万美元备付金，某天全体用户共刷 120 万美元，Bob 的 100 美元也在其中</text>
   <g>
     <rect x="24" y="108" width="712" height="78" rx="12" fill="#eeeeeb" fill-opacity="0.45"/>
@@ -42,7 +42,7 @@
     <text x="36" y="238" font-size="11.5" font-weight="700" fill="#1c1d1f">发卡机构</text>
     <text x="36" y="253" font-size="10" fill="#5d6066">BIN Sponsor</text>
     <text x="36" y="325" font-size="11.5" font-weight="700" fill="#1c1d1f">卡组织</text>
-    <text x="36" y="340" font-size="10" fill="#5d6066">VISA</text>
+    <text x="36" y="340" font-size="10" fill="#5d6066">Visa</text>
   </g>
   <g fill="none" stroke="#e96a35" stroke-width="2">
     <path d="M194 167V219" marker-end="url(#ps-arrow)"/>
@@ -129,7 +129,7 @@
       <rect x="382" y="310" width="108" height="40" rx="10" fill="#1c1d1f" fill-opacity="0.05"/>
       <rect x="380" y="308" width="108" height="40" rx="10" fill="url(#ps-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
     </g>
-    <text x="434" y="325" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">VISA 结算</text>
+    <text x="434" y="325" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">Visa 结算</text>
     <text x="434" y="340" text-anchor="middle" font-size="10" fill="#5d6066">不认项目方</text>
   </g>
   <g>
@@ -154,7 +154,7 @@
     <text x="683" y="190">按合同</text>
     <text x="683" y="203">结算</text>
   </g>
-  <text x="24" y="376" font-size="10.5" fill="#5d6066">VISA 只认发卡会员：发卡机构先用备付金付出去，项目方事后补回；备付金不够，整个项目的授权会受限</text>
+  <text x="24" y="376" font-size="10.5" fill="#5d6066">Visa 只认发卡会员：发卡机构先用备付金付出去，项目方事后补回；备付金不够，整个项目的授权会受限</text>
   <g font-size="10.5">
     <line x1="24" y1="394" x2="52" y2="394" stroke="#e96a35" stroke-width="2"/>
     <text x="60" y="397.5" fill="#5d6066">资金转移</text>

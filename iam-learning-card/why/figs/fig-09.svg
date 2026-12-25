@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 540" role="img" aria-label="U 卡的三个阶段、兑换差价和窗口期" font-size="11.5" width="900" height="540" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="900" height="540" fill="#ffffff"/>
+  <g>
+    <text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">返现不变时，差价降一半，单靠卡就不挣钱了；等卡变成标配，卖点也没了</text>
+    <text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">纵轴是平台收的兑换差价；曲线只表示方向，不是预测；按基准算：月消费 300 美元、返现 0.5%、获客 6 美元、活跃 8 个月</text>
+  </g>
+  <g>
+    <rect x="132" y="74" width="386" height="52" rx="8" fill="#eeeeeb" fill-opacity="1"/>
+    <text x="325" y="96" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">阶段一：单独的产品</text>
+    <text x="325" y="115" font-size="11.5" fill="#5d6066" text-anchor="middle" font-weight="400">为了花 U，专门办一张卡</text>
+  </g>
+  <g>
+    <rect x="522" y="74" width="176" height="52" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="610" y="96" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">阶段二：标配</text>
+    <text x="610" y="115" font-size="11.5" fill="#5d6066" text-anchor="middle" font-weight="400">人人都有，没有就丢用户</text>
+  </g>
+  <g>
+    <rect x="702" y="74" width="172" height="52" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="788" y="96" font-size="13" fill="#1c1d1f" text-anchor="middle" font-weight="700">阶段三：U 退到后台</text>
+    <text x="788" y="115" font-size="11.5" fill="#5d6066" text-anchor="middle" font-weight="400">用户只管付款</text>
+  </g>
+  <rect x="300" y="140" width="220" height="190" fill="#e96a35" fill-opacity="0.08"/>
+  <text x="410" y="297" font-size="14" fill="#1c1d1f" text-anchor="middle" font-weight="700">窗口期</text>
+  <text x="410" y="316" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">约两年（推断）</text>
+  <path d="M130 330H876" stroke="#b9b6ad"/>
+  <path d="M130 140V330" stroke="#b9b6ad"/>
+  <text x="24" y="154" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">兑换差价</text>
+  <text x="122" y="184" font-size="11.5" fill="#1c1d1f" text-anchor="end" font-weight="400">今天 0.5%</text>
+  <text x="122" y="259" font-size="11.5" fill="#1c1d1f" text-anchor="end" font-weight="400">降一半 0.25%</text>
+  <text x="122" y="334" font-size="11.5" fill="#1c1d1f" text-anchor="end" font-weight="400">归零 0%</text>
+  <path d="M130 255H876" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="876" y="247" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="700">低于这条线，每张卡不再挣钱</text>
+  <path d="M130 170.99999999999997C210 172.49999999999997 240 175.5 300 180C390 187.5 440 231 520 255C590 276 746 306 876 315" fill="none" stroke="#e96a35" stroke-width="2.6"/>
+  <circle cx="300" cy="180" r="5" fill="#ffffff" stroke="#e96a35" stroke-width="2.4"/>
+  <circle cx="520" cy="255" r="5" fill="#ffffff" stroke="#e96a35" stroke-width="2.4"/>
+  <text x="310" y="171" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">现在：每月每卡净挣 0.75 美元</text>
+  <text x="532" y="227" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="700">净挣 0，窗口关上</text>
+  <path d="M300 140V418M520 140V418" stroke="#5d6066" stroke-dasharray="3 3"/>
+  <text x="24" y="363" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">独立卡公司</text>
+  <text x="215" y="363" font-size="11.5" fill="#5d6066" text-anchor="middle" font-weight="400">今天之前，不评</text>
+  <g>
+    <rect x="300" y="344" width="220" height="30" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-dasharray="4 3"/>
+    <text x="410" y="363.5" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="400">正在关上：头部已经集中</text>
+  </g>
+  <g>
+    <rect x="520" y="344" width="356" height="30" rx="6" fill="#ffffff" stroke="#b9b6ad" stroke-dasharray="4 3"/>
+    <text x="698" y="363.5" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="400">基本没有机会，除非有头部没覆盖的市场</text>
+  </g>
+  <text x="24" y="401" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">有主业务的平台</text>
+  <text x="215" y="401" font-size="11.5" fill="#5d6066" text-anchor="middle" font-weight="400">今天之前，不评</text>
+  <g>
+    <rect x="300" y="382" width="220" height="30" rx="6" fill="#e96a35" stroke="#e96a35"/>
+    <text x="410" y="401.5" font-size="12" fill="#ffffff" text-anchor="middle" font-weight="700">还能当优势</text>
+  </g>
+  <g>
+    <rect x="520" y="382" width="356" height="30" rx="6" fill="#ffffff" stroke="#b9b6ad"/>
+    <text x="698" y="401.5" font-size="12" fill="#1c1d1f" text-anchor="middle" font-weight="400">还能做，但只是补齐功能</text>
+  </g>
+  <g>
+    <rect x="24" y="446" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="466.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">独立卡公司看差价，撑不起返现就关；有主业务的平台看卖点，卡成了标配就关（两者画在同一时点，只是示意）</text>
+  </g>
+  <text x="24" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+  <path d="M62 510H88" stroke="#e96a35" stroke-width="2.6"/>
+  <text x="96" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">兑换差价的走向</text>
+  <path d="M204 510H230" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="5 3"/>
+  <text x="238" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">单卡不挣钱的线</text>
+  <rect x="344" y="502" width="26" height="16" fill="#e96a35" fill-opacity="0.12"/>
+  <text x="378" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">窗口期</text>
+  <rect x="436" y="502" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1" stroke-dasharray="4 3"/>
+  <text x="470" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">虚线框 = 机会正在消失</text>
+  <rect x="620" y="502" width="26" height="16" rx="4" fill="#e96a35"/>
+  <text x="654" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">还有优势</text>
+  <rect x="724" y="502" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="758" y="514" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">能做，不再是优势</text>
+</svg>

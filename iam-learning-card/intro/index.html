@@ -65,23 +65,23 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <div class="layout">
 <nav class="toc"><a class="toc-home" href="../index.html">← 系列首页</a><div class="toc-title">目录</div>
 <a class="toc-l2" href="#s1">导读</a>
-<a class="toc-l2" href="#s2">第一部分：传统卡</a>
+<a class="toc-l2" href="#s2">第一部分 传统卡</a>
 <a class="toc-l3" href="#s3">1.1 参与方：四方模型与三方模型</a>
 <a class="toc-l3" href="#s4">1.2 信息流：一笔交易怎么走</a>
 <a class="toc-l3" href="#s8">1.3 资金流：钱真正怎么动</a>
-<a class="toc-l2" href="#s10">第二部分：U 卡（稳定币卡）</a>
+<a class="toc-l2" href="#s10">第二部分 U 卡（稳定币卡）</a>
 <a class="toc-l3" href="#s11">2.1 参与方：发卡行变了</a>
 <a class="toc-l3" href="#s13">2.2 信息流：U 卡多了哪几步</a>
 <a class="toc-l3" href="#s14">2.3 维度一 用户资产形态：U 放在哪、怎么扣（A～D）</a>
 <a class="toc-l3" href="#s19">2.4 维度二 消费资金来源：花的是谁的钱（E）</a>
 <a class="toc-l3" href="#s20">2.5 维度三 发卡侧结算币种：发卡机构用什么结算（F）</a>
 <a class="toc-l3" href="#s21">2.6 备付金、异常补偿与对账</a>
-<a class="toc-l2" href="#s22">第三部分：不同 U 卡的组合与风险</a>
+<a class="toc-l2" href="#s22">第三部分 不同 U 卡的组合与风险</a>
 <a class="toc-l3" href="#s23">3.1 哪些组合真实存在</a>
 <a class="toc-l3" href="#s24">3.2 钱在谁手里、谁先垫钱</a>
 <a class="toc-l3" href="#s25">3.3 U 卡的风险热力图</a>
 <a class="toc-l3" href="#s26">3.4 卡组织为什么愿意支持 U 卡</a>
-<a class="toc-l2" href="#s27">第四部分：用户视角下的差异</a>
+<a class="toc-l2" href="#s27">第四部分 用户视角下的差异</a>
 <a class="toc-l3" href="#s28">4.1 开卡</a>
 <a class="toc-l3" href="#s29">4.2 充值与授信</a>
 <a class="toc-l3" href="#s30">4.3 消费、退款、拒付</a>
@@ -91,12 +91,12 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <a class="toc-l2" href="#s34">结语</a>
 <a class="toc-l2" href="#series">系列文章</a>
 <a class="toc-l2" href="#s35">附录</a>
-<a class="toc-l3" href="#s36">附录一：术语速查</a>
-<a class="toc-l3" href="#s37">附录二：ISO 8583 报文类型</a>
-<a class="toc-l3" href="#s39">附录三：Fiat24 补充资料</a>
-<a class="toc-l3" href="#s42">附录四：U 卡对账参考：四本账、三套编号、对账等式</a>
-<a class="toc-l3" href="#s40">附录五：风险热力图评分口径</a>
-<a class="toc-l3" href="#s41">附录六：参考资料</a>
+<a class="toc-l3" href="#s36">附录一 术语速查</a>
+<a class="toc-l3" href="#s37">附录二 ISO 8583 报文类型</a>
+<a class="toc-l3" href="#s39">附录三 Fiat24 补充资料</a>
+<a class="toc-l3" href="#s42">附录四 U 卡对账参考：四本账、三套编号、对账等式</a>
+<a class="toc-l3" href="#s40">附录五 风险热力图评分口径</a>
+<a class="toc-l3" href="#s41">附录六 参考资料</a>
 </nav>
 <main>
 <h1>从刷卡到刷 U：传统卡与 U 卡的信息流和资金流</h1>
@@ -105,7 +105,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <p><strong>现实场景</strong>：Bob 在街角咖啡店给团队买了 20 杯咖啡，共 100 美元。他刷的是 U 卡，App 里少了 100 USDT，咖啡店收到的却是美元。</p>
 <p><strong>疑问</strong>：谁把 USDT 换成了美元？钱又是怎么到咖啡店手里的？</p>
 <p>全文就用这一笔 100 美元讲到底：第一部分 Bob 刷的是普通信用卡，第二部分起换成 U 卡。</p>
-<p><strong>U 卡是什么</strong>：一张普通的 VISA 或万事达卡，背后多了一个把稳定币（本文统称 U）换成法币的资金层。<strong>本质上，是加密资产借用卡组织的全球受理网络，让 U 在任何能刷卡的地方都能花。</strong></p>
+<p><strong>U 卡是什么</strong>：一张普通的 Visa 或万事达卡，背后多了一个把稳定币（本文统称 U）换成法币的资金层。<strong>本质上，是加密资产借用卡组织的全球受理网络，让 U 在任何能刷卡的地方都能花。</strong></p>
 <p><strong>核心结论</strong>：商户、收单、卡组织这一侧和传统卡基本一样，商户感知不到你刷的是 U 卡；区别只在发卡机构背后。各家的资金安排差别很大，决定了用户的钱放在哪、谁在担风险，可以拆成三个维度：</p>
 <div class="table-wrap"><table><thead><tr>
 <th>维度</th>
@@ -150,7 +150,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </li>
 </ul>
 <blockquote><p>本文是技术和产品人员入门的认知框架，不是行业规范；各家做法不一，行业也在变，欢迎指正和补充。</p></blockquote>
-<h2 id="s2">第一部分：传统卡</h2>
+<h2 id="s2">第一部分 传统卡</h2>
 <p><strong>结论</strong>：一笔刷卡由四方加卡组织完成，信息和钱分开走。</p>
 <ul>
 <li><strong>授权信息几秒内走完，清算文件当晚才交换。</strong></li>
@@ -158,7 +158,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <li><strong>结算才动钱，方向与信息相反</strong>：卡组织算净额、发指令、担保结算，资金由结算银行划转，经卡组织的结算账户过手。</li>
 </ul>
 <h3 id="s3">1.1 参与方：四方模型与三方模型</h3>
-<p><strong>Bob 的例子</strong>：Bob（持卡人）用招行（发卡行）发的 VISA（卡组织）信用卡，在街角咖啡店（商户）付了 100 美元，咖啡店的 POS 机是建行（收单行）装的。</p>
+<p><strong>Bob 的例子</strong>：Bob（持卡人）用招行（发卡行）发的 Visa（卡组织）信用卡，在街角咖啡店（商户）付了 100 美元，咖啡店的 POS 机是建行（收单行）装的。</p>
 <blockquote><p>两家银行仅作示例，费率和流程为示意。</p></blockquote>
 <figure id="fig-02"><a href="figs/fig-02.svg" target="_blank"><img src="figs/fig-02.svg" alt="四方模型 · 发卡行和收单行没有合同，靠卡组织连起来；卡组织不算一方" width="760" height="386" loading="lazy"></a><figcaption>图 02：四方模型 · 发卡行和收单行没有合同，靠卡组织连起来；卡组织不算一方</figcaption></figure>
 <div class="table-wrap"><table><thead><tr>
@@ -175,7 +175,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </tr>
 <tr>
 <td>卡组织（Scheme）</td>
-<td>VISA、Mastercard、银联</td>
+<td>Visa、Mastercard、银联</td>
 <td>定规则、转发报文、清算、组织会员之间的净额结算</td>
 <td>按交易量和笔数收的网络费（Scheme Fee）</td>
 </tr>
@@ -237,9 +237,9 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <figure id="fig-04"><a href="figs/fig-04.svg" target="_blank"><img src="figs/fig-04.svg" alt="传统卡信息流与资金 · 5 个阶段 21 步，蓝色虚线 = 信息（报文、文件），橙色实线 = 钱" width="760" height="896" loading="lazy"></a><figcaption>图 04：传统卡信息流与资金 · 5 个阶段 21 步，蓝色虚线 = 信息（报文、文件），橙色实线 = 钱</figcaption></figure>
 <p>跟着 Bob 那笔 100 美元走一遍图中的五个阶段：</p>
 <ul>
-<li><strong>① 授权（周一 20:00，约 2 秒）</strong>：Bob 插卡。咖啡店的 POS 把卡号、金额和芯片密文发给建行，建行转成 0100 授权请求，经 VISA 送到招行。招行核对密文、查到 Bob 额度够，冻结 100 美元，回一条 0110「批准 + 授权码」原路返回。POS 打出小票，Bob 手机上弹出「待入账 100 美元」，可用额度少了 100。这是全流程唯一的实时环节，持卡人和商户看到的「成功」就出自这一步。</li>
-<li><strong>② 清算（周一夜间）</strong>：咖啡店打烊，POS 把当天所有刷卡记录打包上送建行（批上送，也叫请款 / capture，这时才确定最终收多少）；建行汇总成清算文件交给 VISA；VISA 拆分后把 Bob 这一笔发给招行，并算出每家机构当天应收应付的净额。到这里各家都知道了谁欠谁多少，但钱还没动。</li>
-<li><strong>③ 结算（周二，T+1）</strong>：VISA 给招行、建行发净额报表和结算通知，并通知结算银行划款：招行付出，建行收到。钱在这一步才动，详见 1.3。</li>
+<li><strong>① 授权（周一 20:00，约 2 秒）</strong>：Bob 插卡。咖啡店的 POS 把卡号、金额和芯片密文发给建行，建行转成 0100 授权请求，经 Visa 送到招行。招行核对密文、查到 Bob 额度够，冻结 100 美元，回一条 0110「批准 + 授权码」原路返回。POS 打出小票，Bob 手机上弹出「待入账 100 美元」，可用额度少了 100。这是全流程唯一的实时环节，持卡人和商户看到的「成功」就出自这一步。</li>
+<li><strong>② 清算（周一夜间）</strong>：咖啡店打烊，POS 把当天所有刷卡记录打包上送建行（批上送，也叫请款 / capture，这时才确定最终收多少）；建行汇总成清算文件交给 Visa；Visa 拆分后把 Bob 这一笔发给招行，并算出每家机构当天应收应付的净额。到这里各家都知道了谁欠谁多少，但钱还没动。</li>
+<li><strong>③ 结算（周二，T+1）</strong>：Visa 给招行、建行发净额报表和结算通知，并通知结算银行划款：招行付出，建行收到。钱在这一步才动，详见 1.3。</li>
 <li><strong>④ 入账（周二到周四）</strong>：招行把这笔记进 Bob 的账户，App 里变成「已入账」；如果是借记卡，此时才真正从余额里扣钱。建行发结算对账单，并把扣掉手续费的货款打给咖啡店，咖啡店直到这时才真正收到钱；有些收单机构为了让商户更快到账，会先用自己的钱垫付。</li>
 <li><strong>⑤ 账单（下月）</strong>：Bob 收到月度账单，到期还款。从周二到还款日，招行一直在用自己的钱垫付，这段就是信用卡的免息期（常见最长约 50 天）。如果他用的是借记卡，就没有这一步。</li>
 </ul>
@@ -261,7 +261,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <ul>
 <li><strong>撤销和冲正不动钱。</strong> 假如 Bob 刷完才发现多点了 2 杯，店员当场撤销这笔 100 美元，重刷 90 美元，这是撤销。如果刷卡时咖啡店网络卡住，POS 等不到应答，它会自动发一条冲正，避免 Bob 的额度被冻结两次，这是冲正。两者都发生在清算之前：冻结释放后，交易不进入清算。</li>
 <li><strong>预授权</strong>：Bob 出差入住酒店，前台先冻结 300 美元；退房时实际消费 260 美元，酒店发「预授权完成」，按 260 美元进入清算。实际金额可以小于，也可以在规定比例内大于冻结金额。</li>
-<li><strong>退款是一笔新的反向交易，不是撤销。</strong> 第二天 Bob 发现有 1 杯一直没做，咖啡店给他退 5 美元。这时原交易已经清算，钱已经付给了建行，所以这 5 美元要单独走一遍清算和结算，Bob 往往要几天才看到钱回来。据 VISA 业务公告，VISA 自 2020 年 4 月起要求多数商户的退款也先发授权报文，Mastercard 也有类似要求，各有例外。</li>
+<li><strong>退款是一笔新的反向交易，不是撤销。</strong> 第二天 Bob 发现有 1 杯一直没做，咖啡店给他退 5 美元。这时原交易已经清算，钱已经付给了建行，所以这 5 美元要单独走一遍清算和结算，Bob 往往要几天才看到钱回来。据 Visa 业务公告，Visa 自 2020 年 4 月起要求多数商户的退款也先发授权报文，Mastercard 也有类似要求，各有例外。</li>
 <li><strong>拒付走争议流程，不走授权。</strong> Bob 在账单上看到一笔他从没去过的店的消费，向招行提出争议，时限因争议原因而异，多数约为交易后 120 天，以卡组织规则为准。发卡行发起拒付后，资金从收单行倒扣回发卡行，收单行再向商户追扣；商户可以提交证据抗辩，仍有分歧再进入预仲裁和仲裁，由卡组织裁决。</li>
 </ul>
 <blockquote><p>U 卡在退款和拒付上的处理差异，见 4.3。</p></blockquote>
@@ -309,15 +309,15 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <li><strong>发卡行先付后收（信用卡）</strong>：T+1 发卡行就要付出 98.20，信用卡持卡人可能一个多月后才还 100。这段资金占用和坏账风险由发卡行承担，这也是信用卡交换费通常高于借记卡的原因之一。借记卡没有这段垫付，但发卡行仍要兜底：授权一旦批准，即使之后持卡人余额不够（比如清算金额高于授权金额，或离线交易事后才上来），发卡行也得照付，透支部分自己去追。</li>
 <li><strong>净额入账还是全额入账</strong>：图 08 按净额入账画，收单行打款时直接扣掉扣率 2.50；也有收单机构按全额 100 入账，月底再单独收扣率。</li>
 </ul>
-<p><strong>钱经卡组织的结算账户过手</strong>：以 VISA 为例，发卡方把应付净额付入 VISA 在结算银行的结算账户，VISA 再付给收单方（<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/R11.htm" target="_blank" rel="noopener">VISA 年报附注</a>）。其他卡组织或本地网络的做法可能不同。</p>
+<p><strong>钱经卡组织的结算账户过手</strong>：以 Visa 为例，发卡方把应付净额付入 Visa 在结算银行的结算账户，Visa 再付给收单方（<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/R11.htm" target="_blank" rel="noopener">Visa 年报附注</a>）。其他卡组织或本地网络的做法可能不同。</p>
 <blockquote><p>图中费率是示意值，实际费率随地区、卡种和 MCC 差异很大。</p></blockquote>
 <h4 id="s9">三类卡的钱从哪里来</h4>
 <p>借记卡、信用卡、预付卡在卡组织之后的资金流基本一样，差别只在发卡行向卡组织付的这笔钱从哪里来。</p>
 <p>假设 Bob 钱包里有三张卡：用签名借记卡付，100 美元在入账时从他的存款里扣；用信用卡付，招行先垫，下月 Bob 再还；用一张预先充了 200 美元的礼品卡付，扣的是他早就交给发卡方的钱。</p>
 <figure id="fig-09"><a href="figs/fig-09.svg" target="_blank"><img src="figs/fig-09.svg" alt="借记卡 / 信用卡 / 预付卡的资金来源" width="760" height="325" loading="lazy"></a><figcaption>图 09：借记卡 / 信用卡 / 预付卡的资金来源</figcaption></figure>
 <p>到这里，传统卡的参与方、信息流和资金流都讲完了：信息几秒走完，钱 T+1 才动；三类卡的差别只在发卡行付出去的钱从哪来。</p>
-<h2 id="s10">第二部分：U 卡（稳定币卡）</h2>
-<p><strong>结论</strong>：U 卡 = 一张普通的 VISA / 万事达预付卡或借记卡 + 一个把稳定币变成法币的资金层。抵押加密资产借钱花的 E（抵押借贷）则更接近信用卡。商户和收单行看不出这是一张 U 卡，收到的通常是法币（收单方参与稳定币结算时也可能收 USDC，见 2.5）。</p>
+<h2 id="s10">第二部分 U 卡（稳定币卡）</h2>
+<p><strong>结论</strong>：U 卡 = 一张普通的 Visa / 万事达预付卡或借记卡 + 一个把稳定币变成法币的资金层。抵押加密资产借钱花的 E（抵押借贷）则更接近信用卡。商户和收单行看不出这是一张 U 卡，收到的通常是法币（收单方参与稳定币结算时也可能收 USDC，见 2.5）。</p>
 <p>下面分六节展开：</p>
 <ul>
 <li>谁参与（2.1），多了哪几步（2.2）；</li>
@@ -332,7 +332,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </ul>
 <h3 id="s11">2.1 参与方：发卡行变了</h3>
 <p>U 卡项目方（Program Manager，下文也称 U 卡平台或平台）通常不是卡组织会员，无法直接发卡。它借用持牌发卡机构（BIN Sponsor）的 BIN 和会员资格，自己负责用户、产品和“把 U 变成法币”的资金层。</p>
-<p><strong>Bob 的例子</strong>：Bob 平时把收入存成 USDT，放在自己的链上钱包里。最近一家交易所推出了 U 卡，Bob 在这家交易所的 App 里申请了一张。卡面印的是 VISA，卡背面却写着「issued by X 公司」：交易所是项目方，负责 App、KYC 和把 USDT 换成美元；X 公司才是持有 VISA 会员资格的 BIN Sponsor。</p>
+<p><strong>Bob 的例子</strong>：Bob 平时把收入存成 USDT，放在自己的链上钱包里。最近一家交易所推出了 U 卡，Bob 在这家交易所的 App 里申请了一张。卡面印的是 Visa，卡背面却写着「issued by X 公司」：交易所是项目方，负责 App、KYC 和把 USDT 换成美元；X 公司才是持有 Visa 会员资格的 BIN Sponsor。</p>
 <figure id="fig-10"><a href="figs/fig-10.svg" target="_blank"><img src="figs/fig-10.svg" alt="U 卡产业链 · 5 个主角色 + 4 类配套服务" width="760" height="334" loading="lazy"></a><figcaption>图 10：U 卡产业链 · 5 个主角色 + 4 类配套服务</figcaption></figure>
 <p><strong>BIN Sponsor 和发卡行是什么关系？</strong> 在 U 卡里，BIN Sponsor 就是卡组织和监管认定的发卡机构。传统发卡行一家包办的职责，在 U 卡里拆给了两家：牌照、BIN 和最终责任留在 BIN Sponsor；面向用户的部分交给项目方。它不一定是银行，也可以是持牌的电子货币机构或支付机构，所以本文统称“发卡机构”。</p>
 <div class="table-wrap"><table><thead><tr>
@@ -455,7 +455,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </ul>
 <h4 id="s16">B：托管型实时扣款</h4>
 <p><strong>一句话</strong>：授权时冻结或扣减用户托管在平台的 U；发卡机构用法币备付金或其他约定安排履行结算。常见于交易所托管型产品。</p>
-<p><strong>Bob 的例子</strong>：Bob 开卡后把 USDT 从自己的钱包转进了交易所，之后一直放在那里。刷卡那一刻，平台冻结 100 USDT，或当场把它换成 100 美元再冻结。周二 VISA 结算时，发卡机构付出 100 美元；这笔钱从哪来，取决于项目方和发卡机构的安排。</p>
+<p><strong>Bob 的例子</strong>：Bob 开卡后把 USDT 从自己的钱包转进了交易所，之后一直放在那里。刷卡那一刻，平台冻结 100 USDT，或当场把它换成 100 美元再冻结。周二 Visa 结算时，发卡机构付出 100 美元；这笔钱从哪来，取决于项目方和发卡机构的安排。</p>
 <p>图 13 按一种可能安排画：项目方预存一笔美元备付金，结算时先从中付出，事后卖 U 或用已换得的法币补回。</p>
 <figure id="fig-13"><a href="figs/fig-13.svg" target="_blank"><img src="figs/fig-13.svg" alt="B 托管型实时扣款 · 授权时扣住 U，备付金与补仓是一种可能安排" width="760" height="546" loading="lazy"></a><figcaption>图 13：B 托管型实时扣款 · 授权时扣住 U，备付金与补仓是一种可能安排</figcaption></figure>
 <p><strong>要点</strong></p>
@@ -466,7 +466,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </ul>
 <h4 id="s17">C：自托管钱包链上扣款</h4>
 <p><strong>一句话</strong>：U 留在用户自己的智能钱包里，卡授权和链上执行分两步：授权成功 ≠ 链上已转账 ≠ 发卡机构已有结算资金。</p>
-<p><strong>Bob 的例子</strong>：Bob 的 USDC 放在自己的 Safe 智能钱包里，事先给卡设了支出额度。刷卡时，平台核对余额和额度就批准了，USDC 此刻还在他钱包里；之后才经链上转出 100 USDC，发卡机构再用美元和 VISA 结算。</p>
+<p><strong>Bob 的例子</strong>：Bob 的 USDC 放在自己的 Safe 智能钱包里，事先给卡设了支出额度。刷卡时，平台核对余额和额度就批准了，USDC 此刻还在他钱包里；之后才经链上转出 100 USDC，发卡机构再用美元和 Visa 结算。</p>
 <figure id="fig-14"><a href="figs/fig-14.svg" target="_blank"><img src="figs/fig-14.svg" alt="C 自托管钱包链上扣款 · 卡授权与链上执行分开，时间差由发卡侧承担" width="760" height="546" loading="lazy"></a><figcaption>图 14：C 自托管钱包链上扣款 · 卡授权与链上执行分开，时间差由发卡侧承担</figcaption></figure>
 <p><strong>要点</strong></p>
 <ul>
@@ -490,23 +490,23 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <p>E 是加密版的信用卡：垫钱的从发卡行换成了借贷池或平台。三个概念见图 16 底部三格；另外要看金库由谁控制：ether.fi 的金库是链上合约，Nexo 是平台托管。</p>
 <p><strong>额度怎么定</strong>：E 的授信评估看抵押品，不看传统征信。额度 = 抵押品价值 × 借款比例（LTV）。ether.fi 稳定币抵押最高可借 81%，weETH 为 55%（2026 年 8 月更新，<a href="https://help.ether.fi/en/articles/304388-how-does-collateral-and-borrowing-work" target="_blank" rel="noopener">说明</a>）。额度之外还有一条清算线：ETH 跌破这条线，抵押品会被强制卖出（这里的“清算”是借贷清算，和卡交易的清算不是一回事）。</p>
 <h3 id="s20">2.5 维度三 发卡侧结算币种：发卡机构用什么结算（F）</h3>
-<p><strong>结论</strong>：F 是卡网络的一种结算能力，不是一种卡产品。它只改变“发卡机构 → VISA”这一段用什么币结算，逻辑上可以叠加在维度一、维度二的任何选择上，但能否采用要看卡组织和发卡机构的具体安排。商户侧受理体验基本一致。</p>
-<p><strong>Bob 的例子</strong>：Bob 这边什么都没变。变的是发卡机构交给 VISA 的那 100：不再是美元，而是 100 USDC。咖啡店最后收到什么，取决于建行和它自己的结算安排，通常是美元。</p>
+<p><strong>结论</strong>：F 是卡网络的一种结算能力，不是一种卡产品。它只改变“发卡机构 → Visa”这一段用什么币结算，逻辑上可以叠加在维度一、维度二的任何选择上，但能否采用要看卡组织和发卡机构的具体安排。商户侧受理体验基本一致。</p>
+<p><strong>Bob 的例子</strong>：Bob 这边什么都没变。变的是发卡机构交给 Visa 的那 100：不再是美元，而是 100 USDC。咖啡店最后收到什么，取决于建行和它自己的结算安排，通常是美元。</p>
 <figure id="fig-17"><a href="figs/fig-17.svg" target="_blank"><img src="figs/fig-17.svg" alt="维度三 F 资金流 · 发卡侧用 USDC 结算，换汇方未公开" width="760" height="538" loading="lazy"></a><figcaption>图 17：维度三 F 资金流 · 发卡侧用 USDC 结算，换汇方未公开</figcaption></figure>
-<p><strong>产品现状</strong>：VISA 2021 年起先后与 Crypto.com（发卡侧）、Worldpay 和 Nuvei（收单侧）试点 USDC 结算（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.17821.html" target="_blank" rel="noopener">2021 年新闻稿</a>、<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.19881.html" target="_blank" rel="noopener">2023 年新闻稿</a>），2025 年 12 月在美国正式上线，首批是 Cross River Bank 和 Lead Bank（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21951.html" target="_blank" rel="noopener">新闻稿</a>）。Rain 是 VISA 主会员，2025 年 5 月把旗下 VISA 卡的结算全部改用 USDC（<a href="https://www.newswire.ca/news-releases/rain-and-visa-partner-to-accelerate-onchain-credit-cards-823254962.html" target="_blank" rel="noopener">公告</a>）；ether.fi Cash 就跑在 Rain 平台上。</p>
+<p><strong>产品现状</strong>：Visa 2021 年起先后与 Crypto.com（发卡侧）、Worldpay 和 Nuvei（收单侧）试点 USDC 结算（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.17821.html" target="_blank" rel="noopener">2021 年新闻稿</a>、<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.19881.html" target="_blank" rel="noopener">2023 年新闻稿</a>），2025 年 12 月在美国正式上线，首批是 Cross River Bank 和 Lead Bank（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21951.html" target="_blank" rel="noopener">新闻稿</a>）。Rain 是 Visa 主会员，2025 年 5 月把旗下 Visa 卡的结算全部改用 USDC（<a href="https://www.newswire.ca/news-releases/rain-and-visa-partner-to-accelerate-onchain-credit-cards-823254962.html" target="_blank" rel="noopener">公告</a>）；ether.fi Cash 就跑在 Rain 平台上。</p>
 <p>F 不改变用户侧，所以资产控制权不变；下面只看资金可用性和垫资敞口，外加稳定币特有的价格风险。</p>
 <p><strong>对发卡侧意味着什么</strong>：</p>
 <ul>
-<li><strong>资金可用性</strong>：USDC 本身就是 VISA 接受的结算资金，发卡侧不必先换成美元。</li>
+<li><strong>资金可用性</strong>：USDC 本身就是 Visa 接受的结算资金，发卡侧不必先换成美元。</li>
 <li><strong>垫资敞口</strong>：发卡侧仍要备结算头寸，只是可以直接用 USDC 持有。结算还可以每天进行、周末不停，Rain 称这降低了 ether.fi 要持有的储备资本（<a href="https://www.rain.xyz/resources/from-onchain-assets-to-everyday-liquidity-how-ether-fi-uses-stablecoin-cards-to-drive-engagement-revenue-and-retention" target="_blank" rel="noopener">案例</a>）。</li>
-<li><strong>价格风险</strong>：稳定币与美元脱锚的风险，在交给 VISA 之前由发卡侧承担。</li>
+<li><strong>价格风险</strong>：稳定币与美元脱锚的风险，在交给 Visa 之前由发卡侧承担。</li>
 </ul>
 <h3 id="s21">2.6 备付金、异常补偿与对账</h3>
-<p><strong>结论</strong>：在发卡这一侧，VISA 只和会员结算，不认项目方。所以项目方通常要先在发卡机构存一笔备付金（prefunding），发卡机构再以自己的名义付给 VISA。要让备付金、用户的 U 和卡交易对得上，至少要分四本账。</p>
-<p><strong>备付金怎么转</strong>（示意，数字虚构）：Bob 所在的交易所在发卡机构预存了 500 万美元。某天全体用户共刷 120 万美元，其中有 Bob 的 100 美元。结算日发卡机构先付给 VISA 120 万，从备付金里扣下；交易所随后补足。补足的钱从哪来（例如卖出已扣的 U），各产品未公开。</p>
-<figure id="fig-18"><a href="figs/fig-18.svg" target="_blank"><img src="figs/fig-18.svg" alt="项目方、发卡机构与 VISA 之间的资金往来（示意） · 圆圈数字 = 发生顺序" width="760" height="408" loading="lazy"></a><figcaption>图 18：项目方、发卡机构与 VISA 之间的资金往来（示意） · 圆圈数字 = 发生顺序</figcaption></figure>
+<p><strong>结论</strong>：在发卡这一侧，Visa 只和会员结算，不认项目方。所以项目方通常要先在发卡机构存一笔备付金（prefunding），发卡机构再以自己的名义付给 Visa。要让备付金、用户的 U 和卡交易对得上，至少要分四本账。</p>
+<p><strong>备付金怎么转</strong>（示意，数字虚构）：Bob 所在的交易所在发卡机构预存了 500 万美元。某天全体用户共刷 120 万美元，其中有 Bob 的 100 美元。结算日发卡机构先付给 Visa 120 万，从备付金里扣下；交易所随后补足。补足的钱从哪来（例如卖出已扣的 U），各产品未公开。</p>
+<figure id="fig-18"><a href="figs/fig-18.svg" target="_blank"><img src="figs/fig-18.svg" alt="项目方、发卡机构与 Visa 之间的资金往来（示意） · 圆圈数字 = 发生顺序" width="760" height="408" loading="lazy"></a><figcaption>图 18：项目方、发卡机构与 Visa 之间的资金往来（示意） · 圆圈数字 = 发生顺序</figcaption></figure>
 <ul>
-<li><strong>备付金不够会怎样</strong>：发卡机构作为会员，必须按规则向 VISA 付款。备付金低于水位时，它通常会限制或暂停整个项目的授权。这是 U 卡可能整批刷不了的原因之一，所以水位要实时监控，不能等到结算日才发现。</li>
+<li><strong>备付金不够会怎样</strong>：发卡机构作为会员，必须按规则向 Visa 付款。备付金低于水位时，它通常会限制或暂停整个项目的授权。这是 U 卡可能整批刷不了的原因之一，所以水位要实时监控，不能等到结算日才发现。</li>
 <li><strong>备付金不是用户的存款</strong>：常见安排是由项目方提供，作为对发卡机构的付款保障；资金归谁所有、谁控制账户、破产时是否隔离，看具体合同和账户结构。托管模式下，用户手里是对项目方的资产债权。</li>
 <li><strong>费用和分成由合同约定</strong>：比例、水位和准备金金额各产品均未公开，本节描述的是常见结构。</li>
 </ul>
@@ -552,15 +552,15 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <li><strong>链上到账了，平台没入账</strong>：链上账本有哈希和确认，用户资产账本却没记。要按哈希定时对账、幂等补记，否则用户看到“币到了，余额没变”。</li>
 </ul>
 <p>到这里，U 卡的三个维度和背后的资金安排都讲完了。第三部分把它们放在一起比：哪些组合真实存在，风险落在谁身上，卡组织为什么愿意支持。</p>
-<h2 id="s22">第三部分：不同 U 卡的组合与风险</h2>
+<h2 id="s22">第三部分 不同 U 卡的组合与风险</h2>
 <p><strong>结论</strong>：商户侧受理体验基本一致（F 改变的是发卡侧结算），U 卡之间的差别都来自三个维度怎么组合。</p>
 <h3 id="s23">3.1 哪些组合真实存在</h3>
 <p><strong>结论</strong>：维度一的 4 种资产形态，乘以维度二、三的 4 种组合，共 16 格；能找到公开产品的只有 7 格。其余 9 格是按三个维度推出的理论组合，没有找到公开案例；能否落地还要看资金安排、产品设计和合作条件。Bob 在交易所开的那张卡，落在“B + 自有 + 法币”这一格。</p>
 <figure id="fig-19"><a href="figs/fig-19.svg" target="_blank"><img src="figs/fig-19.svg" alt="组合矩阵 · 维度一 × 维度二、三，16 格中 7 格有公开产品" width="760" height="403" loading="lazy"></a><figcaption>图 19：组合矩阵 · 维度一 × 维度二、三，16 格中 7 格有公开产品</figcaption></figure>
 <ul>
 <li><strong>“法币结算”列按常规归入</strong>：多数产品没有公开和卡组织用什么币种结算，图中和下表都按常规归入法币。Bitget 支持页称先换成发卡机构的结算币种美元（<a href="https://www.bitget.com/support/articles/12560603881035" target="_blank" rel="noopener">来源</a>）。</li>
-<li><strong>ether.fi 归入 F 的依据</strong>：Rain 在 ether.fi 案例中称，USDC 结算降低了 ether.fi 需要持有的储备资本（见 2.5）。卡由 Third National 发行，Rain 是 VISA 主会员和发卡平台，具体由哪一家向 VISA 交付 USDC 未公开。</li>
-<li><strong>Crypto.com 仍归入法币列</strong>：它参与过 VISA 2021 年首个 USDC 结算试点，但当时只用 USDC 清偿部分结算义务，主体结算仍是法币（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.17821.html" target="_blank" rel="noopener">新闻稿</a>）。</li>
+<li><strong>ether.fi 归入 F 的依据</strong>：Rain 在 ether.fi 案例中称，USDC 结算降低了 ether.fi 需要持有的储备资本（见 2.5）。卡由 Third National 发行，Rain 是 Visa 主会员和发卡平台，具体由哪一家向 Visa 交付 USDC 未公开。</li>
+<li><strong>Crypto.com 仍归入法币列</strong>：它参与过 Visa 2021 年首个 USDC 结算试点，但当时只用 USDC 清偿部分结算义务，主体结算仍是法币（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.17821.html" target="_blank" rel="noopener">新闻稿</a>）。</li>
 </ul>
 <p>图 19 只标出哪些组合有产品。下表逐个列出这些产品在三个维度上的选择，以及由谁发卡（看持卡人协议或卡背面的“issued by …”）、现在是否还开新户和几个关键数字。充值和扣款的机制在 2.3、2.4 讲过，最后一列只给指引。表中是各产品文档描述的情况。</p>
 <div class="table-wrap"><table><thead><tr>
@@ -573,11 +573,11 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <th>关键数字 · 机制见</th>
 </tr>
 </thead><tbody><tr>
-<td><a href="https://intercom.help/Cryptocom/en/articles/3131878-how-do-i-fund-my-crypto-com-visa-card-us" target="_blank" rel="noopener">Crypto.com VISA 预付卡</a></td>
+<td><a href="https://intercom.help/Cryptocom/en/articles/3131878-how-do-i-fund-my-crypto-com-visa-card-us" target="_blank" rel="noopener">Crypto.com Visa 预付卡</a></td>
 <td>A 预充值法币</td>
 <td>自有</td>
 <td>法币</td>
-<td>美国 Community Federal Savings Bank、欧洲经济区 Foris MT Limited</td>
+<td>美国 <a href="https://crypto.com/us/cards/debit" target="_blank" rel="noopener">Community Federal Savings Bank</a>、欧洲经济区 <a href="https://crypto.com/eea/cards" target="_blank" rel="noopener">Foris MT Limited</a></td>
 <td>—</td>
 <td>支持 100 多种资产，报价锁定 15 秒，可设<a href="https://intercom.help/Cryptocom/en/articles/6366591-crypto-com-visa-card-auto-top-up" target="_blank" rel="noopener">自动充值</a> · 见 2.3 A</td>
 </tr>
@@ -609,12 +609,12 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <td>见 2.3 B</td>
 </tr>
 <tr>
-<td><a href="https://gnosis-pay.gitbook.io/gnosis-pay/overview/how-gnosis-pay-accounts-work" target="_blank" rel="noopener">Gnosis Pay</a></td>
+<td><a href="https://docs.gnosispay.com/concepts/safe/overview.md" target="_blank" rel="noopener">Gnosis Pay</a></td>
 <td>C 自托管钱包</td>
 <td>自有</td>
 <td>法币</td>
 <td>Monavate</td>
-<td>2026 年起只做 B2B</td>
+<td><a href="https://gnosispay.com/blog/gnosis-pay-the-next-era" target="_blank" rel="noopener">2026 年起只做 B2B</a></td>
 <td>给卡设每日额度；提现即时到账，改配置要等 25 小时 · 见 2.3 C</td>
 </tr>
 <tr>
@@ -623,7 +623,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <td>自有</td>
 <td>法币</td>
 <td>欧洲、英国为 Monavate</td>
-<td>2026 年 2 月美国上线</td>
+<td><a href="https://www.theblock.co/post/389543/metamask-and-mastercard-launch-us-payment-card-with-onchain-rewardss" target="_blank" rel="noopener">2026 年 2 月美国上线</a></td>
 <td>多种代币按设定的优先顺序扣款 · 见 2.3 C</td>
 </tr>
 <tr>
@@ -631,7 +631,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <td>C 自托管钱包</td>
 <td>自有（直扣模式）或 E 借贷（借款模式）</td>
 <td>F 稳定币</td>
-<td>Third National（国际版，Rain 提供发卡平台）</td>
+<td><a href="https://etherfi.gitbook.io/etherfi/ether.fi-legal/ether.fi-cash-cardholder-agreement-international" target="_blank" rel="noopener">Third National</a>（国际版，Rain 提供发卡平台）</td>
 <td>—</td>
 <td>借款模式无免息期；最高借款比例稳定币 81%、weETH 55% · 见 2.4</td>
 </tr>
@@ -654,7 +654,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <td>见 2.4</td>
 </tr>
 <tr>
-<td><a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22336.html" target="_blank" rel="noopener">VISA 稳定币结算</a><br>（卡组织侧能力，不是卡产品）</td>
+<td><a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22336.html" target="_blank" rel="noopener">Visa 稳定币结算</a><br>（卡组织侧能力，不是卡产品）</td>
 <td>不限</td>
 <td>不限</td>
 <td>F 稳定币</td>
@@ -664,7 +664,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 </tr>
 </tbody></table></div>
 <h3 id="s24">3.2 钱在谁手里、谁先垫钱</h3>
-<p><strong>结论</strong>：锁定资产不等于结算资金到位。A、D 在消费前就由用户提供了法币或法币代币；B 在授权时冻结或扣减托管的 U；C 在授权时只记减支出额度，U 仍在用户钱包里，要等链上执行。两者变成能结算的钱都可能更晚，中间的垫资敞口落在平台或发卡机构身上。不论哪种组合，发卡机构都要按卡组织规则按时付款（<a href="https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf" target="_blank" rel="noopener">参见 VISA 核心规则的结算条款</a>）。</p>
+<p><strong>结论</strong>：锁定资产不等于结算资金到位。A、D 在消费前就由用户提供了法币或法币代币；B 在授权时冻结或扣减托管的 U；C 在授权时只记减支出额度，U 仍在用户钱包里，要等链上执行。两者变成能结算的钱都可能更晚，中间的垫资敞口落在平台或发卡机构身上。不论哪种组合，发卡机构都要按卡组织规则按时付款（<a href="https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf" target="_blank" rel="noopener">参见 Visa 核心规则的结算条款</a>）。</p>
 <div class="table-wrap"><table><thead><tr>
 <th>模式</th>
 <th>资产控制权（刷卡后）</th>
@@ -717,9 +717,9 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <p>评级是作者按资金结构做的定性判断，不代表对具体产品的评价；评分口径见附录五。</p>
 <p>图 20 按模式看风险；3.4 换成按参与方看：大部分风险落在发卡机构、项目方和用户身上，卡组织自己承担的不多，这也是它愿意支持 U 卡的原因之一。</p>
 <h3 id="s26">3.4 卡组织为什么愿意支持 U 卡</h3>
-<p><strong>结论</strong>：卡组织用自己的网络收费，把稳定币消费留在卡网络上，主要风险由会员的资产负债表承担。但它不是零风险：卡组织为会员之间的结算损失提供赔付保障，会员违约就是它的敞口；信用不达标的会员需要提供抵押品（<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm" target="_blank" rel="noopener">VISA 年报</a>）。</p>
+<p><strong>结论</strong>：卡组织用自己的网络收费，把稳定币消费留在卡网络上，主要风险由会员的资产负债表承担。但它不是零风险：卡组织为会员之间的结算损失提供赔付保障，会员违约就是它的敞口；信用不达标的会员需要提供抵押品（<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm" target="_blank" rel="noopener">Visa 年报</a>）。</p>
 <h4 id="s43">愿意的理由和风险分担</h4>
-<p><strong>为什么愿意（本文的分析）</strong>：VISA 自己在推这件事，称已有 130 多个稳定币卡项目、分布在 50 多个国家（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22336.html" target="_blank" rel="noopener">新闻稿</a>）。理由大致有五层：</p>
+<p><strong>为什么愿意（本文的分析）</strong>：Visa 自己在推这件事，称已有 130 多个稳定币卡项目、分布在 50 多个国家（<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22336.html" target="_blank" rel="noopener">新闻稿</a>）。理由大致有五层：</p>
 <ul>
 <li><strong>照样收费</strong>：U 卡的每笔消费都走卡组织网络，网络费照收，跨境和换汇还可能带来更多收入。</li>
 <li><strong>防守</strong>：商户直接收稳定币、链上点对点付款会绕开卡网络。支持 U 卡，可以把一部分加密资产消费留在自己的网络上。</li>
@@ -767,10 +767,10 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <p><strong>压力落在哪里</strong>：卡组织两边照收费，受影响的是另外两方。用户的钱从银行存款变成稳定币或平台托管余额，承担的风险见 3.3；做 BIN Sponsor 的中小银行和持牌支付机构，面临集中度和合规压力。</p>
 <h4 id="s44">监管背景与停卡先例</h4>
 <p><strong>监管背景</strong>：欧盟 MiCA 对电子货币代币的规定自 2024 年 6 月 30 日适用（<a href="https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application" target="_blank" rel="noopener">ESMA</a>）；美国 GENIUS Act 于 2025 年 7 月 18 日签署（<a href="https://www.whitehouse.gov/briefings-statements/2025/07/the-president-signed-into-law-s-1582/" target="_blank" rel="noopener">白宫</a>）；香港《稳定币条例》于 2025 年 8 月 1 日生效。注意「合规稳定币」不等于所有 U：USDT 没有取得 MiCA 授权，ESMA 要求欧盟持牌的加密资产服务商最迟在 2025 年第一季度末前完成对这类稳定币的合规调整（<a href="https://www.esma.europa.eu/press-news/esma-news/esma-and-european-commission-publish-guidance-non-mica-compliant-arts-and-emts" target="_blank" rel="noopener">ESMA</a>），Binance 等随后停止向欧洲经济区用户提供 USDT 现货交易（<a href="https://cointelegraph.com/news/binance-halt-spot-usdt-trading-eea-mica-compliance" target="_blank" rel="noopener">报道</a>），所以欧盟面向用户的 U 卡多改用 USDC、EURC 等合规代币（推断）。</p>
-<p><strong>停卡先例</strong>：卡组织和 BIN Sponsor 可以依规则终止合作，已有先例。2018 年 1 月，VISA 以违反运营规则为由把发卡机构 WaveCrest 移出了网络，Wirex、TenX 等多家加密卡一天之内停用（<a href="https://www.cnbc.com/2018/01/05/some-cryptocurrency-backed-cards-dropped-from-visa-network.html" target="_blank" rel="noopener">CNBC</a>）。据 CoinDesk 报道，2022 年 11 月 FTX 破产后，VISA 终止了与 FTX 的全球借记卡合作协议（<a href="https://www.coindesk.com/business/2022/11/14/visa-ends-its-debit-card-pact-with-ftx/" target="_blank" rel="noopener">CoinDesk</a>）。2023 年 12 月 20 日，Binance 的欧洲 VISA 卡停用（<a href="https://cointelegraph.com/news/binance-shutting-down-european-visa-debit-card-december" target="_blank" rel="noopener">报道</a>）。</p>
+<p><strong>停卡先例</strong>：卡组织和 BIN Sponsor 可以依规则终止合作，已有先例。2018 年 1 月，Visa 以违反运营规则为由把发卡机构 WaveCrest 移出了网络，Wirex、TenX 等多家加密卡一天之内停用（<a href="https://www.cnbc.com/2018/01/05/some-cryptocurrency-backed-cards-dropped-from-visa-network.html" target="_blank" rel="noopener">CNBC</a>）。据 CoinDesk 报道，2022 年 11 月 FTX 破产后，Visa 终止了与 FTX 的全球借记卡合作协议（<a href="https://www.coindesk.com/business/2022/11/14/visa-ends-its-debit-card-pact-with-ftx/" target="_blank" rel="noopener">CoinDesk</a>）。2023 年 12 月 20 日，Binance 的欧洲 Visa 卡停用（<a href="https://cointelegraph.com/news/binance-shutting-down-european-visa-debit-card-december" target="_blank" rel="noopener">报道</a>）。</p>
 <p><strong>越界发卡</strong>：这是停卡的另一个常见原因（推断）。发卡机构的牌照和卡组织给的发卡授权都有地域范围（<a href="https://stripe.com/resources/more/global-card-issuance-strategies" target="_blank" rel="noopener">Stripe</a>；万事达规则把后者叫作 Area of Use，见 <a href="https://www.mastercard.com/content/dam/mccom/shared/business/support/rules-pdfs/mastercard-rules.pdf" target="_blank" rel="noopener">Mastercard 规则</a> 第 1.7 节），向覆盖地区以外的用户发卡或推广，就可能被要求整改或整批停卡。</p>
 <p>前三部分讲的是机制。第四部分先总览两种卡的全局异同，再回到用户视角，按开卡、充值、消费、查询、销卡、安全逐项对比。</p>
-<h2 id="s27">第四部分：用户视角下的差异</h2>
+<h2 id="s27">第四部分 用户视角下的差异</h2>
 <p><strong>结论</strong>：越靠近商户越相同，越靠近用户越不同。商户、收单、卡组织这一段，U 卡基本原样复用；变化集中在发卡机构背后：谁发卡、谁决定批不批、钱从哪来、用户的资产放在哪。</p>
 <figure id="fig-21"><a href="figs/fig-21.svg" target="_blank"><img src="figs/fig-21.svg" alt="全局异同 · 传统卡 vs U 卡，3 组 11 个核心维度" width="760" height="557" loading="lazy"></a><figcaption>图 21：全局异同 · 传统卡 vs U 卡，3 组 11 个核心维度</figcaption></figure>
 <p>图 21 用绿、黄、红标出相同、部分不同、不同；4.1～4.4 的图里，<strong>橙色框</strong>表示 U 卡和传统卡不同的地方；文中的 A～F 见 2.3～2.5。</p>
@@ -925,17 +925,18 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <h2 id="s34">结语</h2>
 <p>回到开头：Bob 刷 U 卡买咖啡，谁把 USDT 换成了美元？</p>
 <p>答案取决于三个维度。</p>
-<p>A、D 在充值时就换好了；B 多由平台在授权时换；C 在链上执行后才换，换汇方多未公开；选 E 时 Bob 的币不换，换成美元的是借来的稳定币；选 F 时发卡机构直接把 USDC 交给 VISA，USDC 和美元之间由谁换也没有公开。</p>
-<p>钱怎么到咖啡店，和传统卡一样：发卡机构 T+1 经 VISA 结算给建行，建行再打给咖啡店。</p>
+<p>A、D 在充值时就换好了；B 多由平台在授权时换；C 在链上执行后才换，换汇方多未公开；选 E 时 Bob 的币不换，换成美元的是借来的稳定币；选 F 时发卡机构直接把 USDC 交给 Visa，USDC 和美元之间由谁换也没有公开。</p>
+<p>钱怎么到咖啡店，和传统卡一样：发卡机构 T+1 经 Visa 结算给建行，建行再打给咖啡店。</p>
 <p>所以看懂一张 U 卡，只需问三个问题：U 放在哪，花的是谁的钱，发卡侧用什么结算。这三个答案决定了用户的钱在哪里、谁在担风险。</p>
 <h2 id="series">系列文章</h2>
 <ul>
-<li>入门篇《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》（本文）</li>
-<li><a href="../tech/index.html">技术篇《刷 U 的背后：U 卡平台的技术方案》</a>：平台要搭哪些系统：接口、表、流程</li>
+<li><a href="../why/index.html">决策篇《为什么会有 U 卡：从哪来、值不值得做、往哪去》</a>：该不该做、做到多大才打平、窗口还有多久</li>
+<li>原理篇《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》（本文）：卡怎么转、钱怎么走，U 卡改了哪一段</li>
+<li><a href="../tech/index.html">技术篇《刷 U 的背后：U 卡平台的技术方案》</a>：平台要搭哪些系统，接口、表和流程怎么设计</li>
 <li><a href="../ops/index.html">运营篇《刷 U 的生意：U 卡平台怎么运营》</a>：账怎么算、上线前定什么、拉新和拉消费怎么做</li>
 </ul>
 <h2 id="s35">附录</h2>
-<h3 id="s36">附录一：术语速查</h3>
+<h3 id="s36">附录一 术语速查</h3>
 <p>只列常用、正文里没有专门展开的术语。撤销、退款、拒付和单双信息见 1.2，资产控制权、资金可用性和垫资敞口见第二部分开头。</p>
 <div class="table-wrap"><table><thead><tr>
 <th>术语</th>
@@ -1002,13 +1003,13 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <td>充值入账前查资金来源是否涉及制裁地址、混币器、诈骗等，可疑的冻结或退回，见 3.4</td>
 </tr>
 </tbody></table></div>
-<h3 id="s37">附录二：ISO 8583 报文类型</h3>
+<h3 id="s37">附录二 ISO 8583 报文类型</h3>
 <p>MTI（报文类型）：0100 授权请求，0110 应答，0400 / 0420 冲正，0200 单信息交易。完整字段见 <a href="https://handwiki.org/wiki/ISO_8583" target="_blank" rel="noopener">ISO 8583 字段表</a>。</p>
-<h3 id="s39">附录三：Fiat24 补充资料</h3>
+<h3 id="s39">附录三 Fiat24 补充资料</h3>
 <p>2.3 D 的补充资料：法律属性与牌照、链上核实。链上数据截至 2026 年 11 月 23 日。</p>
 <p><strong>法律属性与牌照：USD24 是对 Fiat24 的存款债权。</strong> Fiat24 条款写明，USD24 等是“代表客户现金存款的 ERC-20 代币”（<a href="https://docs.fiat24.com/legal/terms-and-conditions-fiat24-users-and-clients.md" target="_blank" rel="noopener">条款</a>）。发行方 SR Saphirstein AG 持瑞士银行法第 1b 条金融科技牌照：公众存款不超过 1 亿瑞郎，不得用于投资，不付利息。这些存款不受瑞士存款保险保障，机构破产时客户资产不享有优先权（<a href="https://www.finma.ch/en/authorisation/fintech/fintech-bewilligung/" target="_blank" rel="noopener">FINMA</a>）。所以监管属性取决于代币对应的法律权利、发行机构牌照和资产安排，不能仅凭法币计价就认定为银行存款。</p>
 <p><strong>链上核实：刷卡时 USD24 不当场销毁。</strong> 依据是 Arbitrum 上已验证的合约源码和 2026 年 11 月 23 日的链上数据。刷卡时 USD24 从用户转进 Fiat24 的 9110 号卡记账账户，之后批量转入 9104 号待销毁账户；退款、冲正从 9110 号退回用户。当时总量约 2.66 亿，约 2.63 亿在 Fiat24 自有账户，用户手里只有约 340 万。所以判断储备要用用户持有量（总量减去 9100～9199 号账户余额），不能用总量。源码：<a href="https://sourcify.dev/server/v2/contract/42161/0x98bec5f54ff3967593860cebc38f2134f4ff74e1?fields=sources" target="_blank" rel="noopener">USD24 合约</a>、<a href="https://sourcify.dev/server/v2/contract/42161/0x96aa3d05755c54d2745d0dc98ea55e163da5bb16?fields=sources" target="_blank" rel="noopener">卡授权合约</a>。</p>
-<h3 id="s42">附录四：U 卡对账参考：四本账、三套编号、对账等式</h3>
+<h3 id="s42">附录四 U 卡对账参考：四本账、三套编号、对账等式</h3>
 <p>2.6 的补充：平台要让备付金、用户的 U 和卡交易对得上，至少要分四本账，用三套编号串起来，每天按三条等式对账。</p>
 <p><strong>四本账</strong>：各记一类事实，靠卡交易编号、用户 ID 和链上交易哈希互相关联。</p>
 <div class="table-wrap"><table><thead><tr>
@@ -1029,7 +1030,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <tr>
 <td>发卡资金账本</td>
 <td>备付金余额、应付卡组织的结算款、应收项目方的回补</td>
-<td>应付 VISA 100 美元，备付金减 100</td>
+<td>应付 Visa 100 美元，备付金减 100</td>
 </tr>
 <tr>
 <td>链上资产账本</td>
@@ -1065,7 +1066,7 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <li>卡交易账本当日已清算合计 ＝ 卡组织结算报表的应付金额（按交易编号逐笔匹配）</li>
 <li>备付金余额 ≥ 未付结算款；发卡资金账本当日扣减 ＝ 实际付给卡组织的净额</li>
 </ol>
-<h3 id="s40">附录五：风险热力图评分口径</h3>
+<h3 id="s40">附录五 风险热力图评分口径</h3>
 <p>3.3 热力图每一列的评级标准。</p>
 <div class="table-wrap"><table><thead><tr>
 <th>风险</th>
@@ -1110,27 +1111,13 @@ details.figtext[open]{color:var(--text);background:var(--panel);border-radius:8p
 <td>曾被整批停卡的交易所托管类，或受消费信贷规则约束的借贷类</td>
 </tr>
 </tbody></table></div>
-<h3 id="s41">附录六：参考资料</h3>
-<p>正文中交易规则、费率、产品机制和监管说法所依据的公开网页，按正文章节分组，查阅日期为 2026 年 11～12 月。其中 Bybit、Bitget、Crypto.com、Nexo、Gnosis Pay 文档和 CoinDesk 在最近一次复核时无法打开，相关说法以写作时查阅的内容为准。报文类型和交易流程部分依据行业通行规范整理，未单独标注来源。</p>
+<h3 id="s41">附录六 参考资料</h3>
+<p>正文已附链接的来源不再重复，这里只列正文没有链接的。查阅日期为 2026 年 11～12 月，个别页面后来打不开，以写作时查阅的内容为准。报文类型和交易流程依据行业通行规范整理，未单独标注来源。3.4 引用的 Mastercard 规则只核对过章节名，没有逐页打开。</p>
 <ul>
-<li>1.2 · 退款授权要求（据检索结果整理，未逐页打开核对）：<a href="https://usa.review.visa.com/content/dam/VCOM/global/support-legal/documents/purchase-return-vbn-public.pdf" target="_blank" rel="noopener">VISA 业务公告（Purchase Return Authorization）</a>；Mastercard 日期见 <a href="https://www.jpmorgan.com/directdoc/authorization-approval-code-purchase-return-transactions.pdf" target="_blank" rel="noopener">J.P. Morgan 商户说明</a></li>
-<li>1.2 · 拒付流程与时限（同上）：<a href="https://docs.lithic.com/docs/dispute-lifecycle" target="_blank" rel="noopener">Lithic 争议生命周期</a>、<a href="https://chargebacks911.com/visa-chargeback-time-limit/" target="_blank" rel="noopener">Chargebacks911 VISA 时限说明</a></li>
-<li>1.3 · 结算账户（2026 年 12 月查阅）：<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316125000089/R11.htm" target="_blank" rel="noopener">VISA 2025 财年年报：会计政策附注</a></li>
-<li>2.1 · 监管：<a href="https://www.esma.europa.eu/publications-and-data/interactive-single-rulebook/mica/article-149-entry-force-and-application" target="_blank" rel="noopener">ESMA：MiCA 第 149 条生效与适用</a>、<a href="https://www.whitehouse.gov/briefings-statements/2025/07/the-president-signed-into-law-s-1582/" target="_blank" rel="noopener">白宫：GENIUS Act 签署</a>、<a href="https://www.theblock.co/news/markets/2025-07-18-trump-signs-stablecoin-genius-act-cementing-first-major-crypto-framework-in-us-law-363425" target="_blank" rel="noopener">The Block：GENIUS Act 签署</a>、<a href="https://www.info.gov.hk/gia/general/202506/06/P2025060600275.htm" target="_blank" rel="noopener">香港政府新闻公报：稳定币条例</a>、<a href="https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/" target="_blank" rel="noopener">金管局：稳定币发行人</a>、<a href="https://www.springlex.eu/en/packages/mica/mica-regulation/article-149/" target="_blank" rel="noopener">MiCA 第 149 条</a></li>
-<li>2.1 · 项目方的虚拟资产牌照（2026 年 12 月查阅；MiCA 适用日期见上一条 ESMA 链接）：<a href="https://www.sfc.hk/en/Rules-and-standards/Virtual-assets/Virtual-asset-trading-platforms-operators" target="_blank" rel="noopener">香港证监会：虚拟资产交易平台营运者</a></li>
-<li>2.1 · 发卡项目的收入结构（2026 年 12 月查阅）：<a href="https://docs.column.com/guides/intro-to-card-issuing" target="_blank" rel="noopener">Column：发卡入门（交换费通常与项目方分成）</a>、<a href="https://www.marqeta.com/demystifying-cards-guide/monetising-your-card-programme" target="_blank" rel="noopener">Marqeta：卡项目的收入来源</a></li>
-<li>2.2 · JIT 授权与消费控制（2026 年 12 月查阅）：<a href="https://www.marqeta.com/docs/developer-guides/about-jit-funding" target="_blank" rel="noopener">Marqeta：JIT Funding 说明</a>、<a href="https://www.marqeta.com/docs/developer-guides/controlling-spending" target="_blank" rel="noopener">Marqeta：消费控制</a></li>
-<li>2.3 A · 预充值法币：<a href="https://intercom.help/Cryptocom/en/articles/3131878-how-do-i-fund-my-crypto-com-visa-card-us" target="_blank" rel="noopener">Crypto.com 美国卡充值</a>、<a href="https://intercom.help/Cryptocom/en/articles/3652696-how-do-i-top-up-my-crypto-com-visa-card-eu-uk" target="_blank" rel="noopener">Crypto.com 欧洲 / 英国卡充值</a>、<a href="https://intercom.help/Cryptocom/en/articles/6366591-crypto-com-visa-card-auto-top-up" target="_blank" rel="noopener">Crypto.com 自动充值</a>、<a href="https://crypto.com/us/cards/debit" target="_blank" rel="noopener">Crypto.com 美国卡</a>、<a href="https://crypto.com/eea/cards" target="_blank" rel="noopener">Crypto.com 欧洲卡发卡主体</a></li>
-<li>2.3 B · 托管型实时扣款：<a href="https://www.bitget.com/support/articles/12560603881035" target="_blank" rel="noopener">Bitget Card 支持文章</a>、<a href="https://www.bybit.com/en/help-center/article/How-Bybit-Card-Transactions-Work" target="_blank" rel="noopener">Bybit Card 交易说明</a>、<a href="https://finder.com.au/cryptocurrency/crypto-debit-cards/bybit-card-review" target="_blank" rel="noopener">Finder：Bybit Card 评测</a>、<a href="https://redotpay.com/blog/redotpay-partners-with-straitsx-and-visa-to-revolutionise-digital-spending" target="_blank" rel="noopener">RedotPay 与 StraitsX、VISA 合作</a>、<a href="https://www.straitsx.com/blog-post/straitsx-partners-with-redotpay-and-visa-to-advance-digital-asset-payments" target="_blank" rel="noopener">StraitsX 公告</a>、<a href="https://cointelegraph.com/news/binance-shutting-down-european-visa-debit-card-december" target="_blank" rel="noopener">Cointelegraph：Binance 欧洲卡停用</a></li>
-<li>2.3 C · 自托管钱包链上扣款：<a href="https://docs.gnosispay.com/concepts/safe/overview.md" target="_blank" rel="noopener">Gnosis Pay 账户（Safe）</a>、<a href="https://docs.gnosispay.com/concepts/architecture.md" target="_blank" rel="noopener">Gnosis Pay 架构</a>、<a href="https://docs.gnosispay.com/migration/migration-overview.md" target="_blank" rel="noopener">Gnosis Pay 迁移说明</a>、<a href="https://gnosis-pay.gitbook.io/gnosis-pay/overview/how-gnosis-pay-accounts-work" target="_blank" rel="noopener">Gnosis Pay 账户机制</a>、<a href="https://paragraph.com/@gnosis-research/an-in-depth-guide-to-how-gnosis-pay-works-%F0%9F%A6%89%F0%9F%92%B3" target="_blank" rel="noopener">Gnosis Pay 工作原理</a>、<a href="https://gnosispay.com/blog/gnosis-pay-the-next-era" target="_blank" rel="noopener">Gnosis Pay 转型公告</a>、<a href="https://gnosispay.com/blog/minipay-launches-visa-card-powered-by-gnosis-pay" target="_blank" rel="noopener">MiniPay 卡</a>、<a href="https://support.metamask.com/trade/metamask-card/card-faq/" target="_blank" rel="noopener">MetaMask Card FAQ</a>、<a href="https://support.metamask.com/trade/metamask-card/funding/" target="_blank" rel="noopener">MetaMask Card 充值说明</a>、<a href="https://www.theblock.co/post/389543/metamask-and-mastercard-launch-us-payment-card-with-onchain-rewardss" target="_blank" rel="noopener">The Block：MetaMask 美国上线</a></li>
-<li>2.3 D · 链上代币化法币：<a href="https://docs.fiat24.com/legal/terms-and-conditions-fiat24-users-and-clients.md" target="_blank" rel="noopener">Fiat24 用户条款</a>、<a href="https://docs.fiat24.com/user/readme.md" target="_blank" rel="noopener">Fiat24 文档首页</a>、<a href="https://docs.fiat24.com/user/payments/mastercard-debit.md" target="_blank" rel="noopener">Fiat24 Mastercard 借记卡说明</a>、<a href="https://docs.fiat24.com/about" target="_blank" rel="noopener">Fiat24 关于</a>、<a href="https://docs.fiat24.com/developer/integration-guide/part-1-smart-contracts" target="_blank" rel="noopener">Fiat24 智能合约</a>、<a href="https://docs.fiat24.com/products/mastercard-debit" target="_blank" rel="noopener">Fiat24 借记卡</a>、<a href="https://www.finma.ch/en/authorisation/fintech/fintech-bewilligung/" target="_blank" rel="noopener">FINMA：金融科技牌照</a>、<a href="https://sourcify.dev/server/v2/contract/42161/0x98bec5f54ff3967593860cebc38f2134f4ff74e1?fields=sources" target="_blank" rel="noopener">USD24 合约源码</a>、<a href="https://sourcify.dev/server/v2/contract/42161/0x96aa3d05755c54d2745d0dc98ea55e163da5bb16?fields=sources" target="_blank" rel="noopener">卡授权合约源码</a></li>
-<li>2.4 · 抵押借贷：<a href="https://help.ether.fi/en/articles/326983-understanding-your-cash-card-borrow-mode-vs-direct-pay-mode" target="_blank" rel="noopener">ether.fi 借款与直扣模式</a>、<a href="https://help.ether.fi/en/articles/304388-how-does-collateral-and-borrowing-work" target="_blank" rel="noopener">ether.fi 抵押与借款</a>、<a href="https://etherfi.gitbook.io/etherfi/ether.fi-legal/ether.fi-cash-cardholder-agreement-international" target="_blank" rel="noopener">ether.fi Cash 国际版持卡人协议</a>、<a href="https://nexo.com/crypto-card" target="_blank" rel="noopener">Nexo Card</a></li>
-<li>2.5 · 稳定币结算：<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.21951.html" target="_blank" rel="noopener">VISA 2025-12 新闻稿</a>、<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.22336.html" target="_blank" rel="noopener">VISA 2026-04 新闻稿</a>、<a href="https://www.sec.gov/Archives/edgar/data/1403161/000140316126000134/v-20260930.htm" target="_blank" rel="noopener">VISA 2026 财年年报（10-K）</a>、<a href="https://www.rain.xyz/blog/rain-announces-24-5-million-in-funding-led-by-norwest-to-expand-stablecoin-powered-card-issuing-globally" target="_blank" rel="noopener">Rain 融资公告</a>、<a href="https://www.newswire.ca/news-releases/rain-and-visa-partner-to-accelerate-onchain-credit-cards-823254962.html" target="_blank" rel="noopener">Rain 与 VISA 合作公告</a>、<a href="https://www.rain.xyz/resources/from-onchain-assets-to-everyday-liquidity-how-ether-fi-uses-stablecoin-cards-to-drive-engagement-revenue-and-retention" target="_blank" rel="noopener">Rain：ether.fi 案例</a></li>
-<li>2.5 · VISA 早期 USDC 结算试点（2026 年 12 月查阅）：<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.17821.html" target="_blank" rel="noopener">VISA 2021-03 新闻稿：首次用 USDC 结算</a>、<a href="https://usa.visa.com/about-visa/newsroom/press-releases.releaseId.19881.html" target="_blank" rel="noopener">VISA 2023-09 新闻稿：USDC 结算扩展到收单方</a></li>
-<li>3.2 · 卡组织规则与停卡先例：<a href="https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf" target="_blank" rel="noopener">VISA 核心规则（公开版）</a>、<a href="https://www.cnbc.com/2018/01/05/some-cryptocurrency-backed-cards-dropped-from-visa-network.html" target="_blank" rel="noopener">CNBC：加密卡被移出 VISA 网络</a>、<a href="https://www.coindesk.com/business/2022/11/14/visa-ends-its-debit-card-pact-with-ftx/" target="_blank" rel="noopener">CoinDesk：VISA 终止与 FTX 合作</a></li>
-<li>3.4 · 链上来源筛查与旅行规则（2026 年 12 月查阅）：<a href="https://www.elliptic.co/blockchain-basics/what-is-the-travel-rule" target="_blank" rel="noopener">Elliptic：什么是旅行规则</a></li>
-<li>3.4 · 发卡的地域范围（2026 年 12 月查阅；Mastercard 规则官网文件拒绝自动访问，据第三方存档的目录核对章节名，正文未逐页打开）：<a href="https://stripe.com/resources/more/global-card-issuance-strategies" target="_blank" rel="noopener">Stripe：跨市场发卡策略</a>、<a href="https://www.mastercard.com/content/dam/mccom/shared/business/support/rules-pdfs/mastercard-rules.pdf" target="_blank" rel="noopener">Mastercard 规则（第 1.7 节 Area of Use of the License）</a></li>
-<li>3.4 · 欧盟对非 MiCA 合规稳定币的限制（2026 年 12 月查阅）：<a href="https://www.esma.europa.eu/press-news/esma-news/esma-and-european-commission-publish-guidance-non-mica-compliant-arts-and-emts" target="_blank" rel="noopener">ESMA：非 MiCA 合规 ART、EMT 的处理指引</a>、<a href="https://cointelegraph.com/news/binance-halt-spot-usdt-trading-eea-mica-compliance" target="_blank" rel="noopener">Cointelegraph：Binance 停止欧洲经济区 USDT 现货交易</a></li>
+<li>1.2 · 退款授权要求（据检索结果整理，未逐页打开核对）：<a href="https://usa.review.visa.com/content/dam/VCOM/global/support-legal/documents/purchase-return-vbn-public.pdf" target="_blank" rel="noopener">Visa 业务公告（Purchase Return Authorization）</a>、<a href="https://www.jpmorgan.com/directdoc/authorization-approval-code-purchase-return-transactions.pdf" target="_blank" rel="noopener">J.P. Morgan 商户说明</a></li>
+<li>1.2 · 拒付流程与时限（同上）：<a href="https://docs.lithic.com/docs/dispute-lifecycle" target="_blank" rel="noopener">Lithic 争议生命周期</a>、<a href="https://chargebacks911.com/visa-chargeback-time-limit/" target="_blank" rel="noopener">Chargebacks911 Visa 时限说明</a></li>
+<li>2.3 · 产品机制：<a href="https://redotpay.com/blog/redotpay-partners-with-straitsx-and-visa-to-revolutionise-digital-spending" target="_blank" rel="noopener">RedotPay 与 StraitsX、Visa 合作</a>、<a href="https://docs.gnosispay.com/concepts/architecture.md" target="_blank" rel="noopener">Gnosis Pay 架构</a>、<a href="https://support.metamask.com/trade/metamask-card/funding/" target="_blank" rel="noopener">MetaMask Card 充值说明</a></li>
+<li>3.4 · 香港稳定币监管：<a href="https://www.info.gov.hk/gia/general/202506/06/P2025060600275.htm" target="_blank" rel="noopener">香港政府新闻公报：稳定币条例</a>、<a href="https://www.hkma.gov.hk/eng/key-functions/international-financial-centre/stablecoin-issuers/" target="_blank" rel="noopener">金管局：稳定币发行人</a></li>
 </ul>
 
 </main>

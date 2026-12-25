@@ -14,7 +14,7 @@
     </linearGradient>
   </defs>
   <text x="24" y="28" font-size="15" font-weight="700" fill="#1c1d1f">资金流：钱比信息晚一天、方向相反，Bob 的 100 美元最后分成四份</text>
-  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 刷招行的 VISA 卡在咖啡店付 100 美元，单位美元，费率为示意值；箭头按单笔画，实际并入当天净额；发卡行的网络费另行出账，本图不计</text>
+  <text x="24" y="47" font-size="10.5" fill="#5d6066">Bob 刷招行的 Visa 卡在咖啡店付 100 美元，单位美元，费率为示意值；箭头按单笔画，实际并入当天净额；发卡行的网络费另行出账，本图不计</text>
   <text x="24" y="62" font-size="10.5" fill="#5d6066">橙色实线 = 结算款，橙色虚线 = 周期性费用账单；两条 100.00 是借记卡、信用卡二选一，Bob 只付一次；分段条橙色段 = 扣率 2.50 拆成的三份</text>
   <g>
     <rect x="16" y="119" width="728" height="38" rx="14" fill="#eeeeeb" fill-opacity="0.45"/>
@@ -60,7 +60,7 @@
       <rect x="492" y="73" width="108" height="34" rx="10" fill="url(#mf-g-n)" stroke="#b9b6ad" stroke-width="1.25"/>
     </g>
     <text x="546" y="87" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
-    <text x="546" y="101" text-anchor="middle" fill="#5d6066">VISA</text>
+    <text x="546" y="101" text-anchor="middle" fill="#5d6066">Visa</text>
   </g>
   <g>
     <g>
@@ -91,7 +91,7 @@
   <g>
     <path d="M546 219H425" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="none" marker-end="url(#mf-arrow)"/>
     <text x="484" y="212" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">98.20</text>
-    <text x="484" y="233" text-anchor="middle" fill="#5d6066">经 VISA 结算账户</text>
+    <text x="484" y="233" text-anchor="middle" fill="#5d6066">经 Visa 结算账户</text>
   </g>
   <g>
     <path d="M174 263H667" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="none" marker-end="url(#mf-arrow)"/>

@@ -74,44 +74,44 @@ code{background:var(--panel);padding:1px 5px;border-radius:4px}
 <a class="toc-l3" href="#s2">视角：项目方</a>
 <a class="toc-l3" href="#s3">商业模式：流量入口</a>
 <a class="toc-l3" href="#s4">资金模式：A 为主，兼顾 B</a>
-<a class="toc-l2" href="#s5">第一部分：业务拆解</a>
+<a class="toc-l2" href="#s5">第一部分 业务拆解</a>
 <a class="toc-l3" href="#s6">1.1 三个角色</a>
 <a class="toc-l3" href="#s7">1.2 用户视角</a>
 <a class="toc-l3" href="#s8">1.3 平台视角</a>
 <a class="toc-l3" href="#s9">1.4 卡 vendor 视角</a>
 <a class="toc-l3" href="#s10">1.5 从业务到系统</a>
-<a class="toc-l2" href="#s11">第二部分：总体架构</a>
+<a class="toc-l2" href="#s11">第二部分 总体架构</a>
 <a class="toc-l3" href="#s12">2.1 四层五域</a>
 <a class="toc-l3" href="#s13">2.2 主线：流量到收入</a>
 <a class="toc-l3" href="#s14">2.3 设计原则</a>
-<a class="toc-l2" href="#s15">第三部分：vendor 接入层</a>
+<a class="toc-l2" href="#s15">第三部分 vendor 接入层</a>
 <a class="toc-l3" href="#s16">3.1 适配器</a>
 <a class="toc-l3" href="#s20">3.2 回调网关和收件箱</a>
 <a class="toc-l3" href="#s27">3.3 vendor 故障</a>
-<a class="toc-l2" href="#s28">第四部分：开卡</a>
+<a class="toc-l2" href="#s28">第四部分 开卡</a>
 <a class="toc-l3" href="#s29">4.1 卡列表和路由</a>
 <a class="toc-l3" href="#s35">4.2 申请单和 KYC</a>
 <a class="toc-l3" href="#s43">4.3 建卡和开卡</a>
 <a class="toc-l3" href="#s51">4.4 卡操作</a>
 <a class="toc-l3" href="#s58">4.5 设置 PIN</a>
-<a class="toc-l2" href="#s64">第五部分：用卡</a>
+<a class="toc-l2" href="#s64">第五部分 用卡</a>
 <a class="toc-l3" href="#s65">5.1 充值和转出（仅 A）</a>
 <a class="toc-l3" href="#s72">5.2 交易同步</a>
 <a class="toc-l3" href="#s79">5.3 卡资产</a>
 <a class="toc-l3" href="#s84">5.4 实时授权（仅 B）</a>
-<a class="toc-l2" href="#s91">第六部分：营销</a>
+<a class="toc-l2" href="#s91">第六部分 营销</a>
 <a class="toc-l3" href="#s92">6.1 推荐关系</a>
 <a class="toc-l3" href="#s98">6.2 奖励规则</a>
 <a class="toc-l3" href="#s100">6.3 奖励单和发放</a>
-<a class="toc-l2" href="#s107">第七部分：风控合规</a>
+<a class="toc-l2" href="#s107">第七部分 风控合规</a>
 <a class="toc-l3" href="#s108">7.1 风控：要盯什么、在哪拦</a>
 <a class="toc-l3" href="#s109">7.2 卡的合规</a>
-<a class="toc-l2" href="#s110">第八部分：账务</a>
+<a class="toc-l2" href="#s110">第八部分 账务</a>
 <a class="toc-l3" href="#s111">8.1 收入和成本</a>
 <a class="toc-l3" href="#s119">8.2 平台账本</a>
 <a class="toc-l3" href="#s127">8.3 日终对账</a>
 <a class="toc-l3" href="#s133">8.4 坏账</a>
-<a class="toc-l2" href="#s140">第九部分：数据模型总览</a>
+<a class="toc-l2" href="#s140">第九部分 数据模型总览</a>
 <a class="toc-l3" href="#s141">9.1 ER 图</a>
 <a class="toc-l3" href="#s142">9.2 表清单</a>
 <a class="toc-l2" href="#s143">结语</a>
@@ -137,15 +137,15 @@ code{background:var(--panel);padding:1px 5px;border-radius:4px}
 <p>这种模式下，最核心的指标有两个：</p>
 <ul><li><strong>开卡数</strong>：决定开卡费收入，也决定后面能转化成消费的用户有多少。</li><li><strong>消费金额</strong>：决定消费分成；用户要先充值才能消费，充值时的兑换差价也跟着它走。</li></ul>
 <h3 id="s4">资金模式：A 为主，兼顾 B</h3>
-<p>本文沿用《从刷卡到刷 U》导读里的三个维度和 A～F 编号。平台支持两种资金模式，Bob 的例子默认用 A：</p>
+<p>本文沿用<a href="../intro/index.html">《从刷卡到刷 U》</a>（本系列的原理篇，下文称「原理篇」）导读里的三个维度和 A～F 编号。平台支持两种资金模式，Bob 的例子默认用 A：</p>
 <div class="table-wrap"><table><thead><tr><th>维度</th><th>本文覆盖</th><th>不涉及</th></tr></thead><tbody><tr><td>一、用户资产形态</td><td><strong>A 预充值法币</strong>：用户视角里的「充值」<br><strong>B 托管型实时扣款</strong>：用户视角里的「资产授权」</td><td>C 自托管钱包链上扣款、D 链上代币化法币</td></tr><tr><td>二、消费资金来源</td><td>自有资金</td><td>E 抵押借贷</td></tr><tr><td>三、发卡侧结算币种</td><td>法币：vendor 用美元等法币和卡组织结算</td><td>F 稳定币结算</td></tr></tbody></table></div>
 <ul><li><strong>A</strong>：Bob 先把 100 USDT 充进卡里，卡上有 100 美元（这里先不计兑换差价，5.1 再算）。刷卡时 vendor 看卡上的钱批授权，平台事后从 vendor 推来的事件里得知这笔交易。</li><li><strong>B</strong>：U 留在平台账户里，刷卡时 vendor 实时来问平台批不批。和 A 的差别只在用卡环节，正文涉及 B 的地方会单独标出。</li></ul>
 <p>A 模式下，平台最接近纯粹的流量入口；B 模式下，平台要实时批授权、扣用户的资产，承担的资金风险更多。</p>
-<h2 id="s5">第一部分：业务拆解</h2>
+<h2 id="s5">第一部分 业务拆解</h2>
 
 <h3 id="s6">1.1 三个角色</h3>
 <ul><li><strong>用户</strong>：平台的注册用户，比如 Bob。</li><li><strong>平台</strong>：项目方，本文站在它的位置（见开始之前）。</li><li><strong>卡 vendor</strong>：给平台提供发卡服务的机构，下文简称 vendor。</li></ul>
-<blockquote class="note"><p>卡 vendor 对应《从刷卡到刷 U》图 10 里的 BIN Sponsor 和发卡处理商。常见的情况是一家发卡服务商把这两者打包，只给平台一套接口，所以本文合称卡 vendor。平台通常同时接几家 vendor，它们覆盖的地区、卡产品和收费各不相同，也互为备份。</p></blockquote>
+<blockquote class="note"><p>卡 vendor 对应原理篇图 10 里的 BIN Sponsor 和发卡处理商。常见的情况是一家发卡服务商把这两者打包，只给平台一套接口，所以本文合称卡 vendor。平台通常同时接几家 vendor，它们覆盖的地区、卡产品和收费各不相同，也互为备份。</p></blockquote>
 <p>三个角色各管什么、互相之间传什么，见图 01。每个角色内部怎么分工（比如对账归财务还是运营），取决于各家的组织结构，本文不涉及。</p>
 <figure><img src="figs/fig-01.svg" alt="平台居中：用户只和平台打交道，卡业务交给 vendor" width="880" height="666" loading="lazy"><figcaption>图 01：平台居中：用户只和平台打交道，卡业务交给 vendor</figcaption></figure>
 <p><strong>平台的边界</strong>：</p>
@@ -173,7 +173,7 @@ code{background:var(--panel);padding:1px 5px;border-radius:4px}
 <p><strong>拆到这里，平台要做的事就清楚了</strong>：</p>
 <ul><li>用户只和平台打交道，卡本身的业务交给 vendor。</li><li>平台在中间做三件事：<ul><li>给用户列出能开的卡，选中卡就定下了 vendor；</li><li>管好申请单、卡、充值单等状态；</li><li>把交易同步回来。</li></ul></li><li>营销、风控合规、账务三块，都围着这三件事转。</li></ul>
 <p>落到系统上是五个域：开卡、用卡两个主线域，营销、风控合规、账务三个支撑域。第二部分讲这五个域怎么组织在一起。</p>
-<h2 id="s11">第二部分：总体架构</h2>
+<h2 id="s11">第二部分 总体架构</h2>
 
 <h3 id="s12">2.1 四层五域</h3>
 <figure><img src="figs/fig-03.svg" alt="四层五域：业务层直接调用 vendor 和主业务，只有异步事件走事件总线" width="1000" height="702" loading="lazy"><figcaption>图 03：四层五域：业务层直接调用 vendor 和主业务，只有异步事件走事件总线</figcaption></figure>
@@ -196,7 +196,7 @@ code{background:var(--panel);padding:1px 5px;border-radius:4px}
 <h3 id="s14">2.3 设计原则</h3>
 <p>后面每一部分的设计，都按这五条来：</p>
 <ol><li><strong>vendor 说了算的，以 vendor 回执为准。</strong><ul><li>KYC 结果、卡状态、交易金额、资金到账，都以 vendor 的确认为准。</li><li>平台发出指令前先把单子记成「处理中」。vendor 同步返回明确成功或失败的，据此推进；超时或只返回「已受理」的，保持处理中，等回调或主动查询，不能自己判成功或失败。</li></ul></li><li><strong>钱在谁那里，就以谁的账为准。</strong><ul><li>A 模式下，钱和卡余额都在 vendor。用户看到的卡资产以 vendor 为准，平台每次实时向 vendor 查，vendor 不可用时用 Redis 里最近一次的结果兜底。</li><li>B 模式下，资产留在平台，以主业务的资产账为准。</li><li>平台自己的钱，包括划给 vendor 的资金、发出的奖励、开卡费、兑换差价、应收的消费分成，不论哪种模式都以平台账本为准，每天和 vendor 对账（第八部分）。</li></ul></li><li><strong>卡号和 PIN 不落地。</strong> 卡号展示、设 PIN 都用 vendor 组件，数据在用户手机和 vendor 之间直接走，不经过平台服务器，平台的 PCI 合规范围因此大幅缩小（4.3、4.5）。</li><li><strong>每一次和外部的交互都幂等。</strong><ul><li>平台发出的请求带唯一请求号，重试不会重复开卡、重复划钱。</li><li>收到的事件按（vendor，事件 ID）去重，重复推送不会重复记账。</li><li>冻结的钱都要收尾：单子进了终态，冻着的钱就要按终态扣掉或解开。各节（4.2、4.3、5.1、5.4）的「冻结收尾」任务按冻结单号向主业务查，还冻着就补做；冻结单号还没记下进程就挂掉的，由冻结补偿、悬挂的授权这类任务按幂等键去查。所以中途失败、进程挂掉都不会让钱一直冻着。</li></ul></li><li><strong>内部模型不跟着某一家 vendor 走。</strong> 状态、交易类型、拒绝原因都用平台自己的定义，各家差异在接入层翻译。</li></ol>
-<h2 id="s15">第三部分：vendor 接入层</h2>
+<h2 id="s15">第三部分 vendor 接入层</h2>
 <blockquote class="note"><p>从这一部分起是详细设计。每张表都有创建人、创建时间、更新人、更新时间这类通用字段，表结构里不再列出。时间字段统一用秒级时间戳（BIGINT）。接口路径都是固定的，申请单号、卡号这类业务编号放在参数里，不拼进路径，方便按接口统计和查日志；vendor 回调用参数 vendor 区分是哪一家。</p></blockquote>
 <p>各家 vendor 的接口、状态、字段、回调方式都不一样，这是异构。接入层把它们翻成平台的一套内部模型，业务层只认这一套，这是同构。后面开卡、用卡、营销、账务调 vendor、收 vendor 的消息，都经过这一层。资金模式 A、B 共用这一层，只有实时授权这条通道仅 B 才有。</p>
 <figure><img src="figs/fig-05.svg" alt="差异关在适配器里：业务层只认一套内部模型，vendor 的异步消息都从收件箱进来" width="1000" height="512" loading="lazy"><figcaption>图 05：差异关在适配器里：业务层只认一套内部模型，vendor 的异步消息都从收件箱进来</figcaption></figure>
@@ -247,9 +247,9 @@ processInbox(inboxId):                                // 可重入
 <div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>快照</td><td>收件箱保留报文原文，回答「vendor 当时到底推了什么」</td></tr><tr><td>指标</td><td>按 vendor 看：回调到处理完的延迟；补偿拉取补到的事件数（越多说明回调越不可靠）</td></tr><tr><td>告警</td><td>收件箱 FAILED 或积压；补偿拉取补到的事件比例突增；某 vendor 一段时间内没有任何回调</td></tr></tbody></table></div>
 <h3 id="s27">3.3 vendor 故障</h3>
 <p>平台同时接几家 vendor，某一家出问题时，要做到两点：不在本地假装成功，也不让问题扩散到别家。</p>
-<div class="table-wrap"><table><thead><tr><th>故障</th><th>怎么发现</th><th>怎么处理</th><th>细节见</th></tr></thead><tbody><tr><td>接口超时、报错</td><td>按 vendor 统计调用失败率</td><td>单子保持「处理中」，由补偿查询去查，不自己判成功或失败；卡操作返回「暂时无法操作」</td><td>2.3 原则一；4.4</td></tr><tr><td>持续不可用</td><td>失败率超过阈值，或 vendor 发了维护通知</td><td>配置里标成不可用；运营把它的卡改成 PAUSED_NEW，卡列表里随之显示为不可用，新用户不再开这家的卡；已提交的申请以 VENDOR_UNAVAILABLE 关闭，引导重新选卡</td><td>4.1、4.2</td></tr><tr><td>回调中断</td><td>某 vendor 一段时间内没有任何回调</td><td>告警，同时缩短补偿拉取的间隔，靠拉取补上</td><td>3.2</td></tr><tr><td>实时授权超时（仅 B）</td><td>应答耗时接近 vendor 的时限</td><td>vendor 按代答规则处理；平台事后补扣</td><td>5.4</td></tr><tr><td>停服或停卡</td><td>vendor 通知</td><td>平台按合同通知用户、引导到别家开卡，卡上余额由 vendor 退回（运营上的处理见运营篇）</td><td>5.1</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>故障</th><th>怎么发现</th><th>怎么处理</th><th>细节见</th></tr></thead><tbody><tr><td>接口超时、报错</td><td>按 vendor 统计调用失败率</td><td>单子保持「处理中」，由补偿查询去查，不自己判成功或失败；卡操作返回「暂时无法操作」</td><td>2.3 原则一；4.4</td></tr><tr><td>持续不可用</td><td>失败率超过阈值，或 vendor 发了维护通知</td><td>配置里标成不可用；运营把它的卡改成 PAUSED_NEW，卡列表里随之显示为不可用，新用户不再开这家的卡；已提交的申请以 VENDOR_UNAVAILABLE 关闭，引导重新选卡</td><td>4.1、4.2</td></tr><tr><td>回调中断</td><td>某 vendor 一段时间内没有任何回调</td><td>告警，同时缩短补偿拉取的间隔，靠拉取补上</td><td>3.2</td></tr><tr><td>实时授权超时（仅 B）</td><td>应答耗时接近 vendor 的时限</td><td>vendor 按代答规则处理；平台事后补扣</td><td>5.4</td></tr><tr><td>停服或停卡</td><td>vendor 通知</td><td>平台按合同通知用户、引导到别家开卡，卡上余额由 vendor 退回（运营上的处理见<a href="../ops/index.html">运营篇</a> 6.4）</td><td>5.1</td></tr></tbody></table></div>
 <p>vendor 不可用时，查询类接口（卡状态、余额）返回本地最近一次已知的结果，并标明更新时间（4.4、5.3）。</p>
-<h2 id="s28">第四部分：开卡</h2>
+<h2 id="s28">第四部分 开卡</h2>
 <p>开卡是漏斗的前半段：申请 → KYC 通过 → 开卡 → 激活。核心指标「开卡数」就在这里产生。资金模式 A、B 在这一部分没有区别。</p>
 <figure><img src="figs/fig-06.svg" alt="开卡全程：平台调度，vendor 审核和发卡，卡号和 PIN 不经过平台" width="1000" height="916" loading="lazy"><figcaption>图 06：开卡全程：平台调度，vendor 审核和发卡，卡号和 PIN 不经过平台</figcaption></figure>
 <h3 id="s29">4.1 卡列表和路由</h3>
@@ -279,7 +279,7 @@ CardOption
 removeBlacklist(identityType, identityValue, operator, requestNo)</code></pre>
 <h4 id="s31">表</h4>
 <p><strong>card_definition</strong>：卡定义，一张卡一行。</p>
-<div class="table-wrap"><table><thead><tr><th>字段</th><th>类型</th><th>说明</th></tr></thead><tbody><tr><td>id</td><td>BIGINT PK</td><td></td></tr><tr><td>card_code</td><td>VARCHAR(32) UNIQUE</td><td>卡编码</td></tr><tr><td>card_name</td><td>VARCHAR(64)</td><td>展示名</td></tr><tr><td>vendor_name</td><td>VARCHAR(64)</td><td>这张卡由哪家 vendor 发</td></tr><tr><td>card_scheme</td><td>VARCHAR(16)</td><td>卡组织：VISA / MASTERCARD 等</td></tr><tr><td>country_allow</td><td>JSON</td><td>支持的国家，如 <code>["SG","HK"]</code>；<code>["*"]</code> 表示全部</td></tr><tr><td>country_deny</td><td>JSON</td><td>不支持的国家，优先级高于 country_allow</td></tr><tr><td>route_weight</td><td>INT</td><td>分流权重，人工设定；0 = 不参与分流</td></tr><tr><td>access_mode</td><td>VARCHAR(16)</td><td>ALL 全量用户 / WHITELIST 只给白名单用户</td></tr><tr><td>status</td><td>VARCHAR(16)</td><td>ENABLED / PAUSED_NEW（停止新开卡，存量照常）/ DISABLED</td></tr><tr><td>open_fee</td><td>DECIMAL(20,8)</td><td>开卡费</td></tr><tr><td>fee_currency</td><td>VARCHAR(16)</td><td>开卡费币种，如 USDT</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>字段</th><th>类型</th><th>说明</th></tr></thead><tbody><tr><td>id</td><td>BIGINT PK</td><td></td></tr><tr><td>card_code</td><td>VARCHAR(32) UNIQUE</td><td>卡编码</td></tr><tr><td>card_name</td><td>VARCHAR(64)</td><td>展示名</td></tr><tr><td>vendor_name</td><td>VARCHAR(64)</td><td>这张卡由哪家 vendor 发</td></tr><tr><td>card_scheme</td><td>VARCHAR(16)</td><td>卡组织：Visa / MASTERCARD 等</td></tr><tr><td>country_allow</td><td>JSON</td><td>支持的国家，如 <code>["SG","HK"]</code>；<code>["*"]</code> 表示全部</td></tr><tr><td>country_deny</td><td>JSON</td><td>不支持的国家，优先级高于 country_allow</td></tr><tr><td>route_weight</td><td>INT</td><td>分流权重，人工设定；0 = 不参与分流</td></tr><tr><td>access_mode</td><td>VARCHAR(16)</td><td>ALL 全量用户 / WHITELIST 只给白名单用户</td></tr><tr><td>status</td><td>VARCHAR(16)</td><td>ENABLED / PAUSED_NEW（停止新开卡，存量照常）/ DISABLED</td></tr><tr><td>open_fee</td><td>DECIMAL(20,8)</td><td>开卡费</td></tr><tr><td>fee_currency</td><td>VARCHAR(16)</td><td>开卡费币种，如 USDT</td></tr></tbody></table></div>
 <p><strong>card_whitelist</strong>：access_mode = WHITELIST 时才用，比如新卡灰度。唯一键（card_code，identity_type，identity_value）。</p>
 <div class="table-wrap"><table><thead><tr><th>字段</th><th>类型</th><th>说明</th></tr></thead><tbody><tr><td>id</td><td>BIGINT PK</td><td></td></tr><tr><td>card_code</td><td>VARCHAR(32)</td><td>关联 card_definition.card_code</td></tr><tr><td>identity_type</td><td>VARCHAR(16)</td><td>UID / EMAIL</td></tr><tr><td>identity_value</td><td>VARCHAR(128)</td><td>uid 或邮箱</td></tr></tbody></table></div>
 <p><strong>card_blacklist</strong>：轻量黑名单，命中就不给开卡。唯一键（identity_type，identity_value）。</p>
@@ -375,7 +375,7 @@ onKycResult(event):                        // 重复回调直接忽略
 <h4 id="s41">异常和边界</h4>
 <div class="table-wrap"><table><thead><tr><th>场景</th><th>处理</th></tr></thead><tbody><tr><td>用户连点两次提交</td><td>按 uid 加锁，第二次发现已有进行中的申请单，返回它</td></tr><tr><td>冻结超时，不知道冻没冻上</td><td>申请单已经在，按 applicationNo 查主业务即可，不会出现「钱冻了却没有单子」</td></tr><tr><td>vendor 回调先于「受理」响应到达</td><td>回调处理允许从 KYC_SUBMITTING 直接跳到结果状态</td></tr><tr><td>用户在 KYC_REVIEWING 时取消</td><td>不允许，App 提示等待结果</td></tr><tr><td>开卡费在提交后被运营调价</td><td>按申请单上的 fee_amount 扣，不受影响</td></tr></tbody></table></div>
 <h4 id="s42">可观测</h4>
-<div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>指标</td><td>各状态的申请单数；提交 → KYC 通过的转化率和耗时（按卡、按国家）；拒绝原因分布；冻结开卡费失败的比例</td></tr><tr><td>告警</td><td>KYC_SUBMITTING 堆积；某张卡的拒绝率突增；fee_freeze_no 长时间为空的申请单</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>指标</td><td>各状态的申请单数；提交 → KYC 通过的转化率和耗时（按卡、按国家）；拒绝原因分布；冻结开卡费失败的比例</td></tr><tr><td>快照</td><td>申请单每次状态变化记一条流水：原状态、新状态、原因、时间。运营按它算每一步的转化率和停留时长</td></tr><tr><td>告警</td><td>KYC_SUBMITTING 堆积；某张卡的拒绝率突增；fee_freeze_no 长时间为空的申请单</td></tr></tbody></table></div>
 <h3 id="s43">4.3 建卡和开卡</h3>
 <p>KYC 通过时，申请单结束，平台在同一个事务里建卡，卡从「开卡中」开始，同时记一条开卡操作（OPEN，4.4）；然后后端带着这条操作的编号向 vendor 开卡。先建卡、再调 vendor，和冻结开卡费前先建申请单是同一个原则：先落单，再动外部。卡的状态以 vendor 为准（原则一）：平台存一份，跟着 vendor 的回执和回调更新。</p>
 <figure><img src="figs/fig-09.svg" alt="卡：冻结按来源记，谁冻的谁来解；状态变化都以 vendor 回执为准" width="1000" height="586" loading="lazy"><figcaption>图 09：卡：冻结按来源记，谁冻的谁来解；状态变化都以 vendor 回执为准</figcaption></figure>
@@ -556,7 +556,7 @@ cancelCard(userCardNo, source, reasonCode, operator, requestNo)
 <p>卡号（4.3）和 PIN 都不经过平台服务器，平台的 PCI 合规范围因此大幅缩小，具体范围以合规评估为准。</p>
 <h4 id="s63">可观测</h4>
 <div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>历史</td><td>卡操作表里的 SET_PIN 记录：谁、什么时候发起、vendor 怎么回的</td></tr><tr><td>指标</td><td>card_pin_setup_total{vendor, result}：result 取 ISSUED / VERIFY_REQUIRED / RATE_LIMITED / VENDOR_ERROR；签发耗时 card_pin_setup_latency{vendor}</td></tr><tr><td>告警</td><td>RATE_LIMITED 突增；VERIFY_REQUIRED 比例突增；vendor 签发失败率突增</td></tr></tbody></table></div>
-<h2 id="s64">第五部分：用卡</h2>
+<h2 id="s64">第五部分 用卡</h2>
 <p>用卡是漏斗的后半段：充值 → 消费 → 持续消费。核心指标「消费金额」在这里产生，兑换差价和消费分成也跟着它走。资金模式 A、B 在这一部分差别最大：</p>
 <div class="table-wrap"><table><thead><tr><th>环节</th><th>A 预充值</th><th>B 实时扣款</th></tr></thead><tbody><tr><td>钱从哪来</td><td>用户先把 U 充成卡上的美元（5.1）</td><td>U 留在平台账户，刷卡时实时冻结（5.4）</td></tr><tr><td>谁批授权</td><td>vendor 看卡上余额批</td><td>vendor 实时问平台，平台批</td></tr><tr><td>用户看到的资产</td><td>卡上余额，以 vendor 为准，平台缓存（5.3）</td><td>平台账户里授权给卡的资产，以主业务的资产账为准</td></tr><tr><td>交易同步</td><td>都走收件箱（3.2、5.2）</td><td>同左；授权那一步多一条实时通道</td></tr></tbody></table></div>
 <p>卡的限额在 4.4 已经讲过（改限额是一条卡操作，平台存副本），这里不再展开。</p>
@@ -700,7 +700,7 @@ onRewardIssued(event):                              // REWARD_ISSUED（6.3）
 <h3 id="s84">5.4 实时授权（仅 B）</h3>
 <p>B 模式下，用户的 U 留在平台账户里，vendor 每笔授权都实时来问平台批不批。这是整个平台唯一一处要在几秒内同步应答 vendor 的地方，也是 B 模式风险最集中的地方。</p>
 <figure><img src="figs/fig-13.svg" alt="实时授权（仅 B）：平台在时限内冻结用户的 U 并应答，超时由 V 代答" width="1000" height="782" loading="lazy"><figcaption>图 13：实时授权（仅 B）：平台在时限内冻结用户的 U 并应答，超时由 V 代答</figcaption></figure>
-<blockquote class="note"><p>只用资金模式 A 的平台不需要这一节：A 模式下 vendor 看卡上余额自己批授权，不来问平台。B 模式和《从刷卡到刷 U》2.2 的 JIT 一样：vendor 先做卡片校验和自己的风控，再调平台；平台只判断「用户的资产够不够、平台愿不愿意批」。</p></blockquote>
+<blockquote class="note"><p>只用资金模式 A 的平台不需要这一节：A 模式下 vendor 看卡上余额自己批授权，不来问平台。B 模式和原理篇 2.2 的 JIT 一样：vendor 先做卡片校验和自己的风控，再调平台；平台只判断「用户的资产够不够、平台愿不愿意批」。</p></blockquote>
 <h4 id="s85">接口</h4>
 <p><strong>给 vendor 的</strong>（接入层暴露，适配器翻译后交给用卡域）：</p>
 <pre><code>POST /vendor/auth/authorize?vendor=V
@@ -754,12 +754,13 @@ decline(code):
   return DECLINED(code)</code></pre>
 <p>入账、撤销事件仍走收件箱（3.2、5.2），applyTxnEvent 推进交易后，再由用卡域处理授权冻结：</p>
 <pre><code>onPosted(txn):                                     // TXN_POSTED 里的 PURCHASE；事件至少投递一次，要能重跑
+  if txn.ext.asset_status == DONE: return            // 这笔已经处理完，重复到达
   if txn.vendor_auth_id 为空: debitDirect(txn, JIT_SHORTFALL); return   // 没有授权直接入账
   hold = SELECT ... FOR UPDATE by (vendor_name, vendor_auth_id)
   if hold 不存在: onStandIn(txn); return
   if hold.captured_txn_no == txn.txn_no: return     // 这笔入账已经扣过，重复到达
-  if hold.status != HELD: debitDirect(txn, JIT_SHORTFALL); return
-                                                   // 同一授权的第二次入账，或授权过期释放后才入账
+  if hold.status != HELD: debitDirect(txn, hold.stand_in == 1 ? STAND_IN : JIT_SHORTFALL); return
+                                                   // 同一授权的第二次入账，或授权过期释放后才入账；代答的中途失败重跑，欠款类型不变，不会记成两笔
   按 legs 顺序扣入账金额对应的资产：主业务.deductFrozen(freezeNo, amount, idemKey = txn_no + leg 序号)，用入账时的价格
   入账金额大于冻结（小费等） -&gt; 差额按 debitDirect 的办法补扣，但不单独发事件
   扣完还有冻结剩余 -&gt; 主业务.unfreeze(freezeNo, 剩余, idemKey = txn_no + leg 序号)
@@ -802,7 +803,7 @@ onStandIn(txn):                                    // vendor 代答批准了，�
 <div class="table-wrap"><table><thead><tr><th>场景</th><th>处理</th></tr></thead><tbody><tr><td>平台超过内部时限</td><td>主动拒绝，回滚已冻结的资产；不要等 vendor 超时，代答的结果平台控制不了</td></tr><tr><td>网络超时，vendor 代答</td><td>代答规则在接入 vendor 时就约定好（一般小额批、大额拒）；批准的按 onStandIn 事后补扣</td></tr><tr><td>平台已批准，应答没送到 vendor</td><td>vendor 按代答处理；之后 vendor 重发或推送事件，按 vendor_auth_id 对上已有的 hold。代答批准的，入账时照常扣这笔冻结；代答拒绝的，vendor 推来 DECLINED，onDeclined 解冻</td></tr><tr><td>增量授权（酒店、租车追加金额）</td><td>同一个授权 ID 带新的增量序号再来，只冻新增部分，追加到 legs；增量序号由适配器从报文里识别</td></tr><tr><td>用户在授权后、入账前改了资产授权</td><td>已冻结的不受影响，入账按原 legs 扣</td></tr><tr><td>同一笔授权分批入账（分批发货）</td><td>第一次入账就解掉剩余冻结，之后的入账直接扣，用户中途把 U 转走会变成欠款（8.4）。适配器能识别「非最终入账」的 vendor，可以先不解冻剩余：非最终入账只扣本次金额，hold 保持 HELD，最终入账才转 CAPTURED，授权过期则照常释放；这样冻结收尾不会把剩余当成漏解的放掉</td></tr><tr><td>主业务资产服务慢或不可用</td><td>熔断：直接拒绝，不让 vendor 代答；告警</td></tr><tr><td>价格剧烈波动</td><td>缓冲比例做成配置，可以按资产设；稳定币之间一般够用</td></tr></tbody></table></div>
 <h4 id="s90">可观测</h4>
 <div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>快照</td><td>card_auth_hold 记下每笔的决定、原因、各资产冻结了多少、用时</td></tr><tr><td>指标</td><td>应答耗时 P50、P99；批准率和各拒绝原因占比；代答笔数和金额；入账时扣不够的笔数</td></tr><tr><td>告警</td><td>P99 接近 vendor 时限；代答笔数突增（说明平台慢了或断了）；主业务资产调用失败率；user_debt 新增</td></tr></tbody></table></div>
-<h2 id="s91">第六部分：营销</h2>
+<h2 id="s91">第六部分 营销</h2>
 <p>营销是转化链的成本侧（2.2 的三种奖励）。这一部分的核心是奖励单：什么时候建、什么时候发、出了退款怎么收回。返现发到用户的卡上，让它接着被刷掉、拉动消费：A 模式由 vendor 从备付金划进卡，和充值走同一条路（5.1）；B 模式发到用户授权刷卡的资产里。推荐、KOL 奖励发到平台账户。</p>
 <figure><img src="figs/fig-14.svg" alt="奖励单：入账后先进观察期；到期再查一次风控才发，退款就取消或冲回" width="1000" height="598" loading="lazy"><figcaption>图 14：奖励单：入账后先进观察期；到期再查一次风控才发，退款就取消或冲回</figcaption></figure>
 <h3 id="s92">6.1 推荐关系</h3>
@@ -874,18 +875,23 @@ cancelReward(rewardNo, reasonCode, requestNo)</code></pre>
 <pre><code>onTxnPosted(event):                          // 事件已按 event_id 去重；下游自己再幂等一次
   if event.txnType == PURCHASE:
     if 原交易已经全额退款: return               // 退款事件先到的情况
-    for (rule, uid, amount) in matchRules(event): createReward(rule, uid, event.txnNo, amount)
+    for (rule, uid, amount) in matchRules(event):
+      if rule.trigger_event == FIRST_PURCHASE:                       // 开卡奖励、推荐奖励：按卡去重
+        createReward(rule, uid, event.userCardNo, event.txnNo, amount)
+      else:                                                          // 消费奖励：按交易去重
+        createReward(rule, uid, event.txnNo, null, amount)
   if event.txnType in (REFUND, DISPUTE_CREDIT):
     onRefund(event.originTxnNo, event.billingAmount)
   // DISPUTE_DEBIT（vendor 败诉收回贷记）不恢复奖励：小概率，需要时客服人工补发
 
-createReward(rule, uid, triggerRef, amount):
+createReward(rule, uid, triggerRef, triggerTxnNo, amount):
   verdict = 风控.checkReward(uid, rule.rule_code, triggerRef)     // 同步；超时按 HOLD
   if 规则有总额上限 且 verdict != REJECT:
     used = Redis INCRBYFLOAT(rule_code 的已用额度, amount)        // 原子累加，同一规则并发建单也冲不破上限
     if used &gt; 上限: 减回 amount，计入「因上限未发」，return
   一个本地事务：
     insert reward_order(status = verdict == HOLD ? ON_HOLD : PENDING, original_amount = amount,
+                        trigger_ref = triggerRef, trigger_txn_no = triggerTxnNo,
                         role = rule.beneficiary, source_uid = 触发事件的用户,
                         release_at = now + rule.observe_seconds, ...)
       撞唯一键 -&gt; 已建过，回滚，减回已用额度，返回
@@ -932,8 +938,8 @@ clawback(order, delta):
 <div class="table-wrap"><table><thead><tr><th>场景</th><th>处理</th></tr></thead><tbody><tr><td>同一笔入账事件到了两次</td><td>唯一键（rule_code，trigger_ref，uid）挡住</td></tr><tr><td>退款事件比入账事件先到</td><td>5.2 保证交易状态只往前走；建单前检查原交易是否已全额退款，退了就不建</td></tr><tr><td>用户在观察期内销卡</td><td>照常发；卡已销，返现改发到平台账户</td></tr><tr><td>发放时用户的平台账户被主业务冻结或注销</td><td>主业务.credit 失败，保持 ISSUING 并告警，人工决定取消还是等待</td></tr><tr><td>推荐人被停发后，被推荐人才开卡</td><td>风控 checkReward 对推荐人返回 REJECT，建一张已取消的单</td></tr><tr><td>规则的总额上限用完时有交易入账</td><td>不建单，计入「因上限未发」指标；活动规则对用户写明「发完即止」</td></tr></tbody></table></div>
 <h4 id="s106">可观测</h4>
 <div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>快照</td><td>奖励单记下规则版本、触发对象和每次状态变化的原因，回答「这笔为什么是这个数」「为什么没发」</td></tr><tr><td>指标</td><td>各状态的单数和金额（按规则）；每开一张卡的平均营销成本；返现占消费金额的比例；取消率、冲回率；冲回转欠款的金额</td></tr><tr><td>告警</td><td>ISSUING 堆积；ON_HOLD 堆积；冲回转欠款的金额突增</td></tr></tbody></table></div>
-<h2 id="s107">第七部分：风控合规</h2>
-<p>风控能力复用主业务：规则引擎、设备指纹、关系图谱、名单、人工复核都是现成的。U 卡这一部分不讲怎么建风控系统，只讲这个场景下要盯什么、在哪拦。两件事分开讲：风控（7.1）防的是薅羊毛和资金、账户被盗用，损失落在平台身上；卡的合规（7.2）防的是洗钱、制裁这类监管风险，主要责任在 vendor，平台负责配合。</p>
+<h2 id="s107">第七部分 风控合规</h2>
+<p>风控能力复用主业务：规则引擎、设备指纹、关系图谱、名单、人工复核都是现成的。U 卡这一部分不讲怎么建风控系统，只讲这个场景下要盯什么、在哪拦。两件事分开讲：风控（7.1）防的是收入漏收和奖励被薅，损失落在平台身上；卡的合规（7.2）防的是洗钱、制裁这类监管风险，主要责任在 vendor，平台负责配合。</p>
 <figure><img src="figs/fig-15.svg" alt="U 卡风控只盯两条线：收入不漏，奖励不被薅" width="1000" height="736" loading="lazy"><figcaption>图 15：U 卡风控只盯两条线：收入不漏，奖励不被薅</figcaption></figure>
 <h3 id="s108">7.1 风控：要盯什么、在哪拦</h3>
 <p>风控的重点只有两样：<strong>平台的收入不漏</strong>，<strong>平台直接花出去的钱不被套走</strong>。其他风险要不要管、管到什么程度，看资金模式和 vendor 的能力，不作为平台的卡点。识别信号的阈值做成配置，按实际数据调。</p>
@@ -948,7 +954,7 @@ clawback(order, delta):
 <p>vendor 是受监管的一方：它持有发卡相关的牌照，开卡审核、制裁筛查、授权时的交易监控都由它做，结论以它为准（原则一）。平台的准入从轻（4.1），主要是配合 vendor，加上对自己用户本来就要做的筛查。下面只列可能涉及的合规项，具体做法以 vendor 的要求和当地监管为准。</p>
 <div class="table-wrap"><table><thead><tr><th>合规项</th><th>管什么</th><th>主要谁做</th><th>平台要配合什么</th></tr></thead><tbody><tr><td>KYC（了解你的客户）</td><td>核实持卡人身份、地址等</td><td>vendor 审核</td><td>推送资料（4.2）；资料复用主业务</td></tr><tr><td>制裁名单筛查</td><td>持卡人、交易对手是否在制裁名单上</td><td>vendor；主业务对全体用户也做</td><td>命中的冻卡、加黑名单（4.1、4.4）</td></tr><tr><td>支持的国家和地区</td><td>哪些国家的用户能开卡、能在哪用卡</td><td>vendor 按牌照和卡组织要求定</td><td>卡定义的国家范围跟着 vendor 配（4.1）</td></tr><tr><td>受限商户类别（MCC）</td><td>博彩、加密货币交易所、成人内容等类别禁止或限制刷卡</td><td>vendor 在授权时拦截</td><td>B 模式实时授权时可以按平台的名单再拒一次（5.4）</td></tr><tr><td>交易监控（反洗钱）</td><td>异常交易模式，如拆分交易、频繁大额、短时间多地</td><td>vendor</td><td>平台按自己的规则做一层（7.1），命中时冻卡、转人工</td></tr><tr><td>合规问询（RFI）</td><td>vendor 对某个持卡人或某笔交易有疑问，要平台在期限内说明或补资料，如资金来源、交易用途</td><td>vendor 发起</td><td>运营收集资料、按期回复；需要用户补的，经客服联系用户</td></tr><tr><td>可疑交易报告</td><td>向监管报告可疑交易</td><td>受监管的一方（vendor）</td><td>按要求提供资料</td></tr><tr><td>持卡人数据安全（PCI DSS）</td><td>卡号、CVV、PIN 的存储和传输</td><td>vendor</td><td>卡号和 PIN 不经过平台（4.3、4.5）</td></tr><tr><td>数据保护和隐私</td><td>用户个人信息的收集、存储、跨境传输</td><td>平台和 vendor 各自负责</td><td>只传开卡必需的资料；遵守用户所在地的个人信息保护法规</td></tr><tr><td>稳定币和虚拟资产业务</td><td>用户托管 U、把 U 换成法币</td><td>平台自己</td><td>平台所在地的虚拟资产牌照；A 模式充值的兑换、B 模式的实时扣款都属于这一块</td></tr></tbody></table></div>
 <blockquote class="note"><p>vendor 发来的合规问询经接入层收件箱进来（3.2），转给合规运营在后台处理；平台不为它单独建表，处理进度在运营后台和工单里跟踪。</p></blockquote>
-<h2 id="s110">第八部分：账务</h2>
+<h2 id="s110">第八部分 账务</h2>
 <p>账务域只盯两件事：平台挣到的钱收准，平台直接花出去的钱记清（8.1）。</p>
 <ul><li><strong>收入</strong>：开卡费、兑换差价（仅 A）、消费分成。</li><li><strong>直接成本</strong>：营销费用、vendor 费用、坏账。</li></ul>
 <p>其余的看资金模式选择：</p>
@@ -992,7 +998,7 @@ confirm(billNo):
 结算：vendor 打款或抵进备付金后，财务登记 -&gt; SETTLED
   抵进备付金：借 在 vendor 的备付金、应付 vendor / 贷 应收消费分成</code></pre>
 <h4 id="s117">异常和边界</h4>
-<div class="table-wrap"><table><thead><tr><th>场景</th><th>处理</th></tr></thead><tbody><tr><td>账单和平台预估差额大</td><td>DISPUTED，商务按明细和 vendor 核对；确认后按账单金额记收入</td></tr><tr><td>交易在上月入账、本月退款</td><td>本月账单里出现负分成行；平台按退款时已冲减的预估核对</td></tr><tr><td>开卡费事后退给用户（运营决定）</td><td>冲正开卡费那张分录，再按退款记一张</td></tr><tr><td>账单晚到、跨月</td><td>收入确认跟着账单走，不按自然月硬切；经营报表另用预估口径</td></tr><tr><td>营销费用和奖励单合计对不上</td><td>多半是奖励事件漏消费；按奖励单补记（8.2 的日终补偿）</td></tr></tbody></table></div>
+<div class="table-wrap"><table><thead><tr><th>场景</th><th>处理</th></tr></thead><tbody><tr><td>账单和平台预估差额大</td><td>DISPUTED，商务按明细和 vendor 核对；确认后按账单金额记收入</td></tr><tr><td>交易在上月入账、本月退款</td><td>本月账单里出现负分成行；平台按退款时已冲减的预估核对</td></tr><tr><td>开卡费事后退给用户（运营决定）</td><td>原来那张分录不动；退款成功后记一张：借 开卡费收入 / 贷 主业务往来</td></tr><tr><td>账单晚到、跨月</td><td>收入确认跟着账单走，不按自然月硬切；经营报表另用预估口径</td></tr><tr><td>营销费用和奖励单合计对不上</td><td>多半是奖励事件漏消费；按奖励单补记（8.2 的日终补偿）</td></tr></tbody></table></div>
 <h4 id="s118">可观测</h4>
 <div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>指标</td><td>开卡费、兑换差价日收入；各 vendor 每月的预估分成、账单分成、差异率；按奖励规则的每日营销费用；vendor 费用；核销金额</td></tr><tr><td>告警</td><td>账单逾期未到；差异率超过阈值；应收消费分成账龄过长；营销费用日累计接近规则上限</td></tr></tbody></table></div>
 <h3 id="s119">8.2 平台账本</h3>
@@ -1108,7 +1114,7 @@ writeOff(debtNo):                              // OPEN 超过一定天数、追�
 <div class="table-wrap"><table><thead><tr><th>场景</th><th>处理</th></tr></thead><tbody><tr><td>用户有欠款还想刷卡</td><td>B：卡被冻结（来源 DEBT），不能刷卡，还清后自动解冻。A：欠款来自返现冲回（在平台账户追收，不冻卡）或销卡后的透支（卡已销）；卡余额为负由 vendor 在下次充值时抵掉，不是平台的欠款</td></tr><tr><td>欠款的币价变了</td><td>欠款按发生时折算的资产和数量记，之后不随价格变</td></tr></tbody></table></div>
 <h4 id="s139">可观测</h4>
 <div class="table-wrap"><table><thead><tr><th>类型</th><th>内容</th></tr></thead><tbody><tr><td>指标</td><td>各来源的新增欠款笔数和金额；追回率；核销金额；B 模式 Stand-in 占比</td></tr><tr><td>告警</td><td>新增欠款金额突增；单个用户欠款超过阈值；Stand-in 比例突增（多半是实时授权出了问题）</td></tr></tbody></table></div>
-<h2 id="s140">第九部分：数据模型总览</h2>
+<h2 id="s140">第九部分 数据模型总览</h2>
 <p>把第三到第八部分的表放在一起看。</p>
 <h3 id="s141">9.1 ER 图</h3>
 <figure><img src="figs/fig-18.svg" alt="主要表按五个域分组：卡是开卡和用卡的连接点，交易是用卡和营销、账务的连接点" width="1000" height="798" loading="lazy"><figcaption>图 18：主要表按五个域分组：卡是开卡和用卡的连接点，交易是用卡和营销、账务的连接点</figcaption></figure>
@@ -1123,13 +1129,13 @@ writeOff(debtNo):                              // OPEN 超过一定天数、追�
 <ol><li>vendor 说了算的，以 vendor 回执为准：申请单、卡、卡操作、充值单都先记「处理中」，等回执或查询。</li><li>钱在谁那里，就以谁的账为准：A 模式卡余额只缓存，平台账本只记平台自己的钱。</li><li>卡号和 PIN 不落地：用 vendor 组件和一次性令牌。</li><li>每一次和外部的交互都幂等：请求号、收件箱去重、分录唯一键；内部事件丢了由下游按业务表补偿。</li><li>内部模型不跟着某一家 vendor 走：状态、交易类型、拒绝原因都用平台自己的定义。</li></ol>
 <p>接入一家新 vendor，理想情况下只加一个适配器和一份配置；做到这一点，平台就能按地区、成本和稳定性在几家 vendor 之间调配，把流量转化成收入。</p>
 <h2 id="s144">系列文章</h2>
-<ul><li><a href="../intro/index.html">入门篇《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》</a>：卡怎么转、钱怎么走，U 卡改了哪一段</li><li>技术篇《刷 U 的背后：U 卡平台的技术方案》（本文）</li><li><a href="../ops/index.html">运营篇《刷 U 的生意：U 卡平台怎么运营》</a>：账怎么算、上线前定什么、拉新和拉消费怎么做</li></ul>
+<ul><li><a href="../why/index.html">决策篇《为什么会有 U 卡：从哪来、值不值得做、往哪去》</a>：该不该做、做到多大才打平、窗口还有多久</li><li><a href="../intro/index.html">原理篇《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》</a>：卡怎么转、钱怎么走，U 卡改了哪一段</li><li>技术篇《刷 U 的背后：U 卡平台的技术方案》（本文）：平台要搭哪些系统，接口、表和流程怎么设计</li><li><a href="../ops/index.html">运营篇《刷 U 的生意：U 卡平台怎么运营》</a>：账怎么算、上线前定什么、拉新和拉消费怎么做</li></ul>
 <h2 id="s145">附录</h2>
 
 <h3 id="s146">附录一 术语</h3>
 <div class="table-wrap"><table><thead><tr><th>术语</th><th>本文的意思</th></tr></thead><tbody><tr><td>卡 vendor</td><td>给平台提供发卡服务的机构，通常把 BIN Sponsor 和发卡处理商打包成一套接口（1.1）</td></tr><tr><td>资金模式 A / B</td><td>A 预充值法币：用户先把 U 充进卡；B 托管型实时扣款：U 留在平台，刷卡时 vendor 实时问平台（开始之前）</td></tr><tr><td>资产授权</td><td>仅 B：用户勾选哪些资产可以用来刷卡、按什么顺序扣</td></tr><tr><td>转出</td><td>仅 A：把卡上余额换成 U 转回用户的平台账户，由 vendor 直接完成</td></tr><tr><td>返现</td><td>平台按规则计算、记营销费用，发到用户的卡上，拉动消费；推荐、KOL 奖励发到平台账户</td></tr><tr><td>授权 / 入账</td><td>授权是刷卡当时的批准和冻结；入账是清算后的实际扣款，金额可能和授权不同</td></tr><tr><td>撤销</td><td>授权后没有入账就取消，冻结的钱放回</td></tr><tr><td>实时授权（JIT）</td><td>仅 B：vendor 每笔授权都实时问平台批不批</td></tr><tr><td>Stand-in</td><td>平台没在时限内应答时，由 vendor 按预设规则代答</td></tr><tr><td>争议 / 拒付</td><td>用户对一笔已入账的交易提出异议，由 vendor 走卡组织的拒付流程</td></tr><tr><td>临时贷记</td><td>争议处理期间 vendor 先退给用户的钱，败诉会收回</td></tr><tr><td>备付金</td><td>平台预先划给 vendor 的钱，用于 A 模式充值和 B 模式消费结算</td></tr><tr><td>兑换头寸</td><td>收进 U、付出美元留下的敞口，由财务换汇平掉</td></tr><tr><td>收件箱</td><td>外部事件先落库去重再处理</td></tr><tr><td>CAS</td><td>带旧状态条件的更新：<code>UPDATE ... SET status = 新 WHERE ... AND status = 旧</code>（4.2）</td></tr><tr><td>幂等</td><td>同一个请求重复执行，结果和执行一次相同</td></tr><tr><td>补偿拉取</td><td>回调没到或结果未知时，平台主动向 vendor 查询</td></tr><tr><td>冲正</td><td>记错的分录不改，用一张借贷对调的分录抵消</td></tr><tr><td>核销</td><td>确认收不回来的欠款从账上转为坏账损失</td></tr><tr><td>MCC</td><td>商户类别码，卡组织给商户的分类</td></tr><tr><td>RFI</td><td>vendor 发给平台的合规问询</td></tr><tr><td>PCI DSS</td><td>支付卡行业数据安全标准，约束卡号、CVV、PIN 等持卡人数据的存储和传输</td></tr></tbody></table></div>
 <h3 id="s147">附录二 参考资料</h3>
-<ul><li>《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》：本文的业务背景和 A～F 编号，<a href="../intro/index.html">网页版</a></li><li><a href="https://www.marqeta.com/docs/developer-guides/about-jit-funding" target="_blank" rel="noopener">Marqeta：About JIT Funding</a>：实时授权的做法</li><li><a href="https://www.marqeta.com/docs/developer-guides/controlling-spending" target="_blank" rel="noopener">Marqeta：Controlling Spending</a>：卡的消费控制和限额</li><li><a href="https://docs.column.com/guides/intro-to-card-issuing" target="_blank" rel="noopener">Column：Intro to Card Issuing</a>：发卡项目的参与方和资金安排</li><li><a href="https://www.pcisecuritystandards.org/" target="_blank" rel="noopener">PCI Security Standards Council</a>：PCI DSS 官方站点</li><li><a href="https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf" target="_blank" rel="noopener">VISA 核心规则（公开版）</a>：授权、清算、拒付的规则</li></ul>
+<ul><li>《从刷卡到刷 U：传统卡与 U 卡的信息流和资金流》：本文的业务背景和 A～F 编号，<a href="../intro/index.html">网页版</a></li><li><a href="https://www.marqeta.com/docs/developer-guides/about-jit-funding" target="_blank" rel="noopener">Marqeta：About JIT Funding</a>：实时授权的做法</li><li><a href="https://www.marqeta.com/docs/developer-guides/controlling-spending" target="_blank" rel="noopener">Marqeta：Controlling Spending</a>：卡的消费控制和限额</li><li><a href="https://docs.column.com/guides/intro-to-card-issuing" target="_blank" rel="noopener">Column：Intro to Card Issuing</a>：发卡项目的参与方和资金安排</li><li><a href="https://www.pcisecuritystandards.org/" target="_blank" rel="noopener">PCI Security Standards Council</a>：PCI DSS 官方站点</li><li><a href="https://usa.visa.com/dam/VCOM/download/about-visa/visa-rules-public.pdf" target="_blank" rel="noopener">Visa 核心规则（公开版）</a>：授权、清算、拒付的规则</li></ul>
 </main>
 </div>
 <script>

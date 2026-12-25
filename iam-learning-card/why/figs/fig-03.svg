@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="2026 年 7 月头部 U 卡的消费额和玩法" font-size="11.5" width="900" height="430" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="900" height="430" fill="#ffffff"/>
+  <g>
+    <text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">追踪得到的消费里，三家占约 77%，RedotPay 一家过半；走的是三条不同的路</text>
+    <text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">2026 年 7 月消费额，共 7.59 亿美元；来自 Paymentscan 的追踪，只含它追踪得到的卡，RedotPay 的数是公司自报</text>
+  </g>
+  <text x="100" y="86" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">消费额（亿美元）和占比</text>
+  <text x="560" y="86" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">靠什么跑出来</text>
+  <text x="726" y="86" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">能不能持续（推断）</text>
+  <g>
+    <text x="90" y="131" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">RedotPay</text>
+    <path d="M100 115h280.40000000000003q4 0 4 4v16q0 4 -4 4h-280.40000000000003Z" fill="#e96a35"/>
+    <text x="392.40000000000003" y="131" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">3.95，52%（自报）</text>
+    <g>
+      <text x="560" y="124" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">向用户收费，靠规模</text>
+      <text x="560" y="142" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">基础卡没有返现</text>
+    </g>
+    <g>
+      <text x="726" y="124" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">短期能，长期看收费</text>
+      <text x="726" y="142" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">守不守得住</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 158H876" stroke="#e1dfd9" stroke-width="1"/>
+    <text x="90" y="193" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">ether.fi</text>
+    <path d="M100 177h68q4 0 4 4v16q0 4 -4 4h-68Z" fill="#e96a35"/>
+    <text x="180" y="193" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">1.00，13%</text>
+    <g>
+      <text x="560" y="186" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">卡带动借贷、交易</text>
+      <text x="560" y="204" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">可抵押借钱花，返现约 3%</text>
+    </g>
+    <g>
+      <text x="726" y="186" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">看主业务能不能</text>
+      <text x="726" y="204" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">养得起返现</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 220H876" stroke="#e1dfd9" stroke-width="1"/>
+    <text x="90" y="255" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">KAST</text>
+    <path d="M100 239h60.8q4 0 4 4v16q0 4 -4 4h-60.8Z" fill="#e96a35"/>
+    <text x="172.8" y="255" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">0.90，12%</text>
+    <g>
+      <text x="560" y="248" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="700">用补贴换增长</text>
+      <text x="560" y="266" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">高返现、高收益拉新</text>
+    </g>
+    <g>
+      <text x="726" y="248" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">难：加大投入后</text>
+      <text x="726" y="266" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">已转为亏损</text>
+    </g>
+  </g>
+  <g>
+    <path d="M24 282H876" stroke="#e1dfd9" stroke-width="1"/>
+    <text x="90" y="317" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="400">其他</text>
+    <path d="M100 301h121.28q4 0 4 4v16q0 4 -4 4h-121.28Z" fill="#b9b6ad"/>
+    <text x="233.28" y="317" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">1.74，23%</text>
+    <text x="560" y="317" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">其余追踪得到的卡合计</text>
+  </g>
+  <path d="M100 100V340" stroke="#b9b6ad" stroke-width="1"/>
+  <g>
+    <rect x="24" y="356" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="376.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">目前最赚钱的是向用户收费的 RedotPay，不是高返现的 KAST（按公司自报和媒体报道，未经公开审计）</text>
+  </g>
+  <text x="24" y="414" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+  <rect x="62" y="402" width="26" height="16" rx="3" fill="#e96a35"/>
+  <text x="96" y="414" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">头部三家</text>
+  <rect x="170" y="402" width="26" height="16" rx="3" fill="#b9b6ad"/>
+  <text x="204" y="414" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">其他</text>
+</svg>

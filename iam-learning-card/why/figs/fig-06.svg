@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 476" role="img" aria-label="六种情况下打平需要的活跃卡数" font-size="11.5" width="900" height="476" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="900" height="476" fill="#ffffff"/>
+  <g>
+    <text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">让每张卡多挣一点，门槛最多降到三分之一；返现加倍，就永远打不平</text>
+    <text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">每一行只比基准多改一个条件；年固定成本都按 100 万美元算；全部是示意</text>
+  </g>
+  <text x="24" y="88" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">改动什么</text>
+  <text x="294" y="88" font-size="11.5" fill="#5d6066" text-anchor="end" font-weight="700">每月每卡净挣（美元）</text>
+  <text x="306" y="88" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">打平要多少活跃卡</text>
+  <text x="876" y="88" font-size="11.5" fill="#5d6066" text-anchor="end" font-weight="700">对应月消费（美元）</text>
+  <g>
+    <text x="24" y="120" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">基准</text>
+    <text x="24" y="137" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">300 美元、0.5%、6 美元、8 个月</text>
+    <text x="294" y="127" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">0.75</text>
+    <path d="M306 112h326q4 0 4 4v14q0 4 -4 4h-326Z" fill="#1c1d1f"/>
+    <text x="644" y="127" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">约 11 万张</text>
+    <text x="876" y="127" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="400">3,300 万</text>
+  </g>
+  <g>
+    <path d="M24 146H876" stroke="#e1dfd9"/>
+    <text x="24" y="173" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="400">活跃月数 8 → 16 个月</text>
+    <text x="294" y="173" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">1.125</text>
+    <path d="M306 158h216q4 0 4 4v14q0 4 -4 4h-216Z" fill="#e96a35"/>
+    <text x="534" y="173" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">约 7.4 万张</text>
+    <text x="876" y="173" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="400">2,200 万</text>
+  </g>
+  <g>
+    <path d="M24 192H876" stroke="#e1dfd9"/>
+    <text x="24" y="219" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="400">主业务每卡每月多赚 1 美元</text>
+    <text x="294" y="219" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">1.75</text>
+    <path d="M306 204h137.42857142857144q4 0 4 4v14q0 4 -4 4h-137.42857142857144Z" fill="#e96a35"/>
+    <text x="455.42857142857144" y="219" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">约 4.8 万张</text>
+    <text x="876" y="219" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="400">1,400 万</text>
+  </g>
+  <g>
+    <path d="M24 238H876" stroke="#e1dfd9"/>
+    <text x="24" y="265" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="400">每卡月消费 300 → 600 美元</text>
+    <text x="294" y="265" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">2.25</text>
+    <path d="M306 250h106q4 0 4 4v14q0 4 -4 4h-106Z" fill="#e96a35"/>
+    <text x="424" y="265" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">约 3.7 万张</text>
+    <text x="876" y="265" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="400">2,200 万</text>
+  </g>
+  <g>
+    <path d="M24 284H876" stroke="#e1dfd9"/>
+    <text x="24" y="311" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="400">净贡献率 0.5% → 1%</text>
+    <text x="294" y="311" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">2.25</text>
+    <path d="M306 296h106q4 0 4 4v14q0 4 -4 4h-106Z" fill="#e96a35"/>
+    <text x="424" y="311" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">约 3.7 万张</text>
+    <text x="876" y="311" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="400">1,100 万</text>
+  </g>
+  <g>
+    <path d="M24 330H876" stroke="#e1dfd9"/>
+    <text x="24" y="357" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="400">返现 0.5% → 1%</text>
+    <text x="294" y="357" font-size="12.5" fill="#1c1d1f" text-anchor="end" font-weight="700">−0.75</text>
+    <text x="314" y="357" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">每张卡都在亏，卡越多亏越多，永远打不平</text>
+    <text x="876" y="357" font-size="12" fill="#1c1d1f" text-anchor="end" font-weight="400">无</text>
+  </g>
+  <path d="M306 98V372" stroke="#b9b6ad"/>
+  <path d="M636 146V328" stroke="#5d6066" stroke-dasharray="4 3"/>
+  <g>
+    <rect x="24" y="396" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="416.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">打平需要的活跃卡 = 年固定成本 ÷（每月每卡净挣 × 12）；每月每卡净挣 = 月消费 × 净贡献率 + 主业务贡献 − 获客成本 ÷ 活跃月数</text>
+  </g>
+  <text x="24" y="456" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+  <rect x="62" y="444" width="26" height="16" rx="3" fill="#1c1d1f"/>
+  <text x="96" y="456" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">基准</text>
+  <rect x="140" y="444" width="26" height="16" rx="3" fill="#e96a35"/>
+  <text x="174" y="456" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">改一个条件以后</text>
+  <path d="M280 452H306" stroke="#5d6066" stroke-dasharray="4 3"/>
+  <text x="314" y="456" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">虚线 = 基准的位置</text>
+  <text x="440" y="456" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">基准四个数依次是：每卡月消费、净贡献率、获客成本、活跃月数；主业务贡献为 0</text>
+</svg>

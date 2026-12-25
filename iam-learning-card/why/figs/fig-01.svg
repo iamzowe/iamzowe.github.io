@@ -1,0 +1,145 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 440" role="img" aria-label="把 100 USDT 花出去的三条路" font-size="11.5" width="900" height="440" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+  <rect x="0" y="0" width="900" height="440" fill="#ffffff"/>
+  <defs>
+    <marker id="w1-a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+      <path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+    </marker>
+  </defs>
+  <g>
+    <text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">让商户收 U，要一家家说服商户；刷 U 卡，只要说服卡组织和发卡这一侧</text>
+    <text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">例：Bob 有 100 USDT，想在咖啡店付 100 美元；箭头是钱走的方向，手续费和差价先不算</text>
+  </g>
+  <text x="604" y="78" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">主要由谁多做事</text>
+  <text x="764" y="78" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">哪里能用</text>
+  <g>
+    <text x="24" y="95" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">① 先卖成法币再花</text>
+    <g>
+      <g>
+        <rect x="24" y="106" width="100" height="52" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+        <text x="74" y="129" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">Bob</text>
+        <text x="74" y="147" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">100 USDT</text>
+      </g>
+      <g>
+        <path d="M127 132H165" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="146" y="125" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">U</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="168" y="106" width="100" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="218" y="129" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">C2C 卖币</text>
+        <text x="218" y="147" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">卖给陌生人</text>
+      </g>
+      <g>
+        <path d="M271 132H309" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="290" y="125" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">美元</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="312" y="106" width="124" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="374" y="129" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">Bob 的银行</text>
+        <text x="374" y="147" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">等到账</text>
+      </g>
+      <g>
+        <path d="M439 132H477" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="458" y="125" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">美元</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="480" y="106" width="92" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="526" y="129" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">咖啡店</text>
+        <text x="526" y="147" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">收美元</text>
+      </g>
+    </g>
+    <text x="604" y="126" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="400">Bob：每次都走一遍</text>
+    <text x="764" y="126" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="400">有银行账户就行</text>
+    <text x="604" y="148" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">风险</text>
+    <text x="632" y="148" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="400">收到脏钱被冻卡；或者币给了，钱没来</text>
+  </g>
+  <g>
+    <path d="M24 169H876" stroke="#e1dfd9" stroke-width="1"/>
+    <text x="24" y="189" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">② 商户直接收 U</text>
+    <g>
+      <g>
+        <rect x="24" y="200" width="100" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="74" y="223" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">Bob</text>
+        <text x="74" y="241" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">100 USDT</text>
+      </g>
+      <g>
+        <path d="M127 226H477" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="302" y="219" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">U</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="480" y="200" width="92" height="52" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+        <text x="526" y="223" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">咖啡店</text>
+        <text x="526" y="241" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">收 U</text>
+      </g>
+    </g>
+    <text x="604" y="220" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="400">商户：接收款、退款、记账</text>
+    <text x="764" y="220" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="400">目前只有一部分商户</text>
+    <text x="604" y="242" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">风险</text>
+    <text x="632" y="242" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="400">转错了追不回，退款靠商户配合</text>
+  </g>
+  <g>
+    <path d="M24 263H876" stroke="#e1dfd9" stroke-width="1"/>
+    <text x="24" y="283" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">③ 刷 U 卡</text>
+    <g>
+      <g>
+        <rect x="24" y="294" width="100" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="74" y="317" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">Bob</text>
+        <text x="74" y="335" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">100 USDT</text>
+      </g>
+      <g>
+        <path d="M127 320H165" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="146" y="313" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">U</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="168" y="294" width="100" height="52" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+        <text x="218" y="317" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发卡侧</text>
+        <text x="218" y="335" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">U 换成美元</text>
+      </g>
+      <g>
+        <path d="M271 320H309" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="290" y="313" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">美元</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="312" y="294" width="124" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="374" y="317" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">卡组织和收单行</text>
+        <text x="374" y="335" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">照常处理</text>
+      </g>
+      <g>
+        <path d="M439 320H477" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#w1-a)"/>
+        <text x="458" y="313" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">美元</text>
+      </g>
+    </g>
+    <g>
+      <g>
+        <rect x="480" y="294" width="92" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+        <text x="526" y="317" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">咖啡店</text>
+        <text x="526" y="335" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">收美元</text>
+      </g>
+    </g>
+    <text x="604" y="314" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="400">发卡这一侧：把 U 换成美元</text>
+    <text x="764" y="314" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="400">收 Visa、万事达的店</text>
+    <text x="604" y="336" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">风险</text>
+    <text x="632" y="336" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="400">不碰陌生人的钱；要看平台和服务商靠不靠得住</text>
+  </g>
+  <g>
+    <rect x="24" y="362" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+    <text x="36" y="382.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">刷卡时，用户不和陌生人交易，也不往自己的银行账户收法币；商户什么都不用改，现成的刷卡网络直接能用</text>
+  </g>
+  <text x="24" y="420" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+  <rect x="62" y="408" width="26" height="16" rx="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+  <text x="96" y="420" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色框 = 主要由它多做事</text>
+  <rect x="250" y="408" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+  <text x="284" y="420" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">灰色框 = 其他参与方</text>
+  <text x="420" y="420" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">U = 稳定币，这里是 USDT；C2C = 用户之间直接买卖</text>
+</svg>

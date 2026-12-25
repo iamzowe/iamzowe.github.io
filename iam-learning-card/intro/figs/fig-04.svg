@@ -17,7 +17,7 @@
     </linearGradient>
   </defs>
   <text x="24" y="30" font-size="15" font-weight="700" fill="#1c1d1f">授权几秒走完，清算当晚交换，钱到 T+1 才动</text>
-  <text x="24" y="50" font-size="10.5" fill="#5d6066">Bob 刷招行的 VISA 信用卡买 100 美元咖啡；蓝色虚线 = 信息（报文、文件），橙色实线 = 钱；手续费怎么拆见 1.3</text>
+  <text x="24" y="50" font-size="10.5" fill="#5d6066">Bob 刷招行的 Visa 信用卡买 100 美元咖啡；蓝色虚线 = 信息（报文、文件），橙色实线 = 钱；手续费怎么拆见 1.3</text>
   <g>
     <g>
       <rect x="20" y="114" width="720" height="280" rx="10" fill="#eeeeeb" fill-opacity="0.3" stroke="#b9b6ad" stroke-opacity="0.5" stroke-width="1"/>
@@ -92,7 +92,7 @@
     <text x="380" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">收单行</text>
     <text x="380" y="94" text-anchor="middle" font-size="9.5" fill="#5d6066">建行</text>
     <text x="524" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">卡组织</text>
-    <text x="524" y="94" text-anchor="middle" font-size="9.5" fill="#5d6066">VISA</text>
+    <text x="524" y="94" text-anchor="middle" font-size="9.5" fill="#5d6066">Visa</text>
     <text x="668" y="80" text-anchor="middle" font-size="11" font-weight="700" fill="#1c1d1f">发卡行</text>
     <text x="668" y="94" text-anchor="middle" font-size="9.5" fill="#5d6066">招行</text>
   </g>
@@ -229,7 +229,7 @@
   </g>
   <g text-anchor="middle" font-weight="700" fill="#1c1d1f">
     <text x="596" y="597">付 98.20 美元</text>
-    <text x="452" y="597" font-size="9.5" font-weight="400" fill="#5d6066">经 VISA 结算账户转付</text>
+    <text x="452" y="597" font-size="9.5" font-weight="400" fill="#5d6066">经 Visa 结算账户转付</text>
     <text x="308" y="708">付 97.50 美元</text>
     <text x="164" y="795">还款 100 美元</text>
   </g>
