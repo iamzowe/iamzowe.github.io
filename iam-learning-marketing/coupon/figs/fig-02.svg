@@ -1,0 +1,97 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 498" width="900" height="498" role="img" aria-label="和钱直接有关的交接约定得清楚，容易出事的是另外三处" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="498" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">和钱直接有关的交接约定得清楚，容易出事的是另外三处</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">一张券从圈人到评估，各团队负责哪一段；编号是团队之间的交接处</text>
+<rect x="24" y="78" width="852" height="74" rx="6" fill="#ffffff" stroke="#e1dfd9" stroke-width="1"/>
+<rect x="24" y="78" width="100" height="74" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="112" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">前台业务线</text>
+<text x="74" y="130" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">懂用户、懂玩法</text>
+<rect x="24" y="160" width="852" height="74" rx="6" fill="#ffffff" stroke="#e1dfd9" stroke-width="1"/>
+<rect x="24" y="160" width="100" height="74" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="194" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券中台</text>
+<text x="74" y="212" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">管券、管预算</text>
+<rect x="24" y="242" width="852" height="74" rx="6" fill="#ffffff" stroke="#e1dfd9" stroke-width="1"/>
+<rect x="24" y="242" width="100" height="74" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="276" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">支撑平台</text>
+<text x="74" y="294" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">支付、消息、风控</text>
+<rect x="24" y="324" width="852" height="74" rx="6" fill="#ffffff" stroke="#e1dfd9" stroke-width="1"/>
+<rect x="24" y="324" width="100" height="74" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="358" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">财务、数据</text>
+<text x="74" y="376" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">算账、看效果</text>
+<rect x="140" y="90" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="194" y="112" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">圈人</text>
+<text x="194" y="130" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">决定发给谁</text>
+<rect x="264" y="90" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="318" y="112" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">活动玩法</text>
+<text x="318" y="130" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">怎么领、领几张</text>
+<rect x="264" y="172" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="318" y="194" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发券</text>
+<text x="318" y="212" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">扣预算、防重复</text>
+<rect x="388" y="172" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="442" y="194" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">看券、领券</text>
+<text x="442" y="212" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">用户打开列表</text>
+<rect x="512" y="172" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="566" y="194" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用券</text>
+<text x="566" y="212" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">冻结、核销</text>
+<rect x="636" y="172" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="690" y="194" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">导出明细</text>
+<text x="690" y="212" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">每天一份</text>
+<rect x="760" y="172" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="814" y="194" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">从库</text>
+<text x="814" y="212" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">只读的数据</text>
+<rect x="264" y="254" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="318" y="276" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">风控</text>
+<text x="318" y="294" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">按人限领限用</text>
+<path d="M318 251V225" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<rect x="388" y="254" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="442" y="276" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">推送</text>
+<text x="442" y="294" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">您有一张券</text>
+<rect x="512" y="254" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="566" y="276" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付</text>
+<text x="566" y="294" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">收款、退款</text>
+<rect x="636" y="336" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="690" y="358" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">财务</text>
+<text x="690" y="376" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">核对账目</text>
+<rect x="760" y="336" width="108" height="50" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="814" y="358" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">数据团队</text>
+<text x="814" y="376" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">分析效果</text>
+<path d="M251 115H261" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M375 197H385" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M499 197H509" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M623 197H633" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M292 143V169" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<circle cx="278" cy="156" r="8.5" fill="#1c1d1f"/>
+<text x="278" y="160" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">1</text>
+<path d="M344 143V169" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<circle cx="361" cy="156" r="8.5" fill="#e96a35"/>
+<text x="361" y="160" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">4</text>
+<path d="M566 251V225" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<circle cx="583" cy="238" r="8.5" fill="#1c1d1f"/>
+<text x="583" y="242" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">2</text>
+<path d="M690 225V333" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<circle cx="707" cy="280" r="8.5" fill="#1c1d1f"/>
+<text x="707" y="284" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">3</text>
+<path d="M442 251V225" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<circle cx="459" cy="238" r="8.5" fill="#e96a35"/>
+<text x="459" y="242" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">5</text>
+<path d="M814 333V225" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<circle cx="831" cy="280" r="8.5" fill="#e96a35"/>
+<text x="831" y="284" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="700">6</text>
+<rect x="24" y="414" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="434.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">④ 漏了约定，就给套利留了空子；⑤ ⑥ 漏了约定，容易出故障，效果也接不回来</text>
+<text x="24" y="476" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<path d="M62 472H90" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="98" y="476" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">① ② ③ 约定清楚</text>
+<path d="M204.28 472H232.28" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="240.28" y="476" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">④ 每人限领 ⑤ 推送流量 ⑥ 分析取数和效果回传：容易漏掉约定</text>
+<path d="M579.3199999999999 472H607.3199999999999" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="615.32" y="476" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">风控限制</text>
+</svg>

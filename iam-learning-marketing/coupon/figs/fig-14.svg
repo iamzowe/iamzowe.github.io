@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 398" width="900" height="398" role="img" aria-label="慢查询抢走了从库的资源，重放跟不上主库的写入" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="398" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">慢查询抢走了从库的资源，重放跟不上主库的写入</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">MySQL 主从同步的过程：主库记日志、传给从库，从库再按顺序重放一遍</text>
+<rect x="24" y="78" width="280" height="216" rx="10" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="40" y="100" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">主库</text>
+<rect x="364" y="78" width="512" height="216" rx="10" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="384" y="100" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">从库</text>
+<rect x="40" y="116" width="84" height="28" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="82" y="134.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">写入</text>
+<rect x="40" y="150" width="84" height="28" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="82" y="168.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">写入</text>
+<rect x="40" y="184" width="84" height="28" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="82" y="202.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">写入</text>
+<path d="M127 130H150" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M127 164H150" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M127 198H150" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M150 130V198" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M150 164H183" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="186" y="136" width="102" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="237" y="161" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">日志</text>
+<text x="237" y="179" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">记下每次改动</text>
+<text x="164" y="236" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">很多连接同时写</text>
+<path d="M291 164H381" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="334" y="155" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">传日志</text>
+<rect x="384" y="136" width="112" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="440" y="161" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">收到的日志</text>
+<text x="440" y="179" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">等着重放</text>
+<path d="M499 164H537" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="540" y="136" width="132" height="56" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+<text x="606" y="161" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">重放线程</text>
+<text x="606" y="179" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">只有一个，按顺序做</text>
+<path d="M675 164H717" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="720" y="136" width="136" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="788" y="161" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">从库数据</text>
+<text x="788" y="179" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">还停在旧状态</text>
+<text x="384" y="212" font-size="11" fill="#e96a35" text-anchor="start" font-weight="700">没重放的越积越多</text>
+<rect x="540" y="228" width="132" height="48" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="606" y="256.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">CPU、磁盘、内存</text>
+<path d="M606 225V195" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="616" y="214" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">分到的变少</text>
+<rect x="720" y="228" width="136" height="48" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="788" y="249" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">分析 SQL</text>
+<text x="788" y="267" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">扫大量数据</text>
+<path d="M717 252H675" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<rect x="24" y="310" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="330.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">主库很多连接同时写，从库只有一个线程重放，余量本来就小；资源一被抢，延迟就越拉越长</text>
+<text x="24" y="376" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="364" width="26" height="16" rx="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="96" y="376" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色框 = 慢查询</text>
+<path d="M205.14000000000001 372H233.14000000000001" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="241.14" y="376" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">占用资源</text>
+<path d="M309.14 372H337.14" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="345.14" y="376" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">同步的步骤</text>
+<path d="M424.14 372H452.14" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="460.14" y="376" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">重放能用的资源</text>
+</svg>

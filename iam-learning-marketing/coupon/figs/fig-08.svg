@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 496" width="900" height="496" role="img" aria-label="领券：检查放在扣钱前面，扣钱放在写券前面" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="496" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">领券：检查放在扣钱前面，扣钱放在写券前面</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">例：用户下完一单，业务线给这位用户发一张券</text>
+<path d="M130 116V408" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M310 116V408" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M480 116V408" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M650 116V408" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M806 116V408" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<rect x="70" y="74" width="120" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="130" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">业务线</text>
+<rect x="250" y="74" width="120" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="310" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券服务</text>
+<rect x="420" y="74" width="120" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="480" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">风控</text>
+<rect x="590" y="74" width="120" height="42" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="650" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">Redis</text>
+<rect x="746" y="74" width="120" height="42" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="806" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">MySQL</text>
+<path d="M24 136H876" stroke="#e1dfd9"/>
+<rect x="24" y="126" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="140" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">检查</text>
+<path d="M134 170H306" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="220" y="163" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">① 发券，带上业务订单号</text>
+<path d="M314 196H646" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="395" y="189" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">② 占住业务订单号</text>
+<rect x="234" y="210" width="152" height="24" rx="12" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+<text x="310" y="226.5" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">③ 校验活动和批次</text>
+<path d="M314 260H476" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="395" y="253" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">④ 这个人能不能领</text>
+<path d="M24 284H876" stroke="#e1dfd9"/>
+<rect x="24" y="274" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="288" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">扣钱</text>
+<path d="M314 318H646" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="395" y="311" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑤ 定下金额，扣余额</text>
+<path d="M24 340H876" stroke="#e1dfd9"/>
+<rect x="24" y="330" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="344" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">写券</text>
+<path d="M314 374H802" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="395" y="367" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑥ 写入用户券库或手机号券库</text>
+<path d="M306 400H134" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="220" y="393" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑦ 返回这张券</text>
+<rect x="24" y="418" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="438.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">前四步没通过，钱还没动；扣了钱却没写成，就退回余额；流程中途断了，结果是少发一张</text>
+<text x="24" y="474" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<path d="M62 470H90" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="98" y="474" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">检查和返回</text>
+<path d="M177 470H205" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="213" y="474" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色 = 改动钱和券的步骤</text>
+<text x="366.14" y="474" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">①～⑦ = 先后顺序</text>
+</svg>

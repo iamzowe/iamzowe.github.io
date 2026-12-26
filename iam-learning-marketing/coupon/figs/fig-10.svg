@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 388" width="900" height="388" role="img" aria-label="同样是发券失败，白送的可以少一张，卖出去的必须补到成功" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="388" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">同样是发券失败，白送的可以少一张，卖出去的必须补到成功</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">例：发券中途失败，先看这张券是谁出的钱，再决定怎么处理</text>
+<rect x="24" y="162" width="120" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="84" y="187" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发券中途失败</text>
+<text x="84" y="205" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">比如写库失败</text>
+<path d="M147 190H175" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="178" y="162" width="132" height="56" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+<text x="244" y="187" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">这张券谁出的钱？</text>
+<text x="244" y="205" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">先问这一句</text>
+<path d="M313 190H340" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M340 190V122H437" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M340 190V266H437" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="388" y="114" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">补贴券</text>
+<text x="388" y="258" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">售卖券</text>
+<rect x="440" y="94" width="200" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="540" y="119" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">退回预算，返回失败</text>
+<text x="540" y="137" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">平台自己的钱</text>
+<path d="M643 122H673" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="676" y="94" width="200" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="776" y="119" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">接受少发</text>
+<text x="776" y="137" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">需要时人工补发</text>
+<text x="440" y="186" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">冠名券在两者之间：少发的部分，按和商家的约定补足</text>
+<rect x="440" y="238" width="128" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="504" y="263" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">留下待发任务</text>
+<text x="504" y="281" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">先记进数据库</text>
+<path d="M571 266H591" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="594" y="238" width="128" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="658" y="263" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用原订单号重试</text>
+<text x="658" y="281" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">保证只发一份</text>
+<path d="M725 266H745" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="748" y="238" width="128" height="56" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="812" y="263" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">补到成功</text>
+<text x="812" y="281" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">补不上就退款</text>
+<rect x="24" y="312" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="332.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">两种券可以共用一套发券能力，但失败之后的处理要分开</text>
+<text x="24" y="370" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="358" width="26" height="16" rx="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="96" y="370" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色 = 必须兑现</text>
+<rect x="205.14" y="358" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="239.14" y="370" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">处理步骤</text>
+<path d="M307.14 366H335.14" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="343.14" y="370" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">处理顺序</text>
+</svg>

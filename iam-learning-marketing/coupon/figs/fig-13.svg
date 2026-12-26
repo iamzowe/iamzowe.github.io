@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" width="900" height="500" role="img" aria-label="券在主库已经冻结成功，核销时却从延迟的从库读到了旧状态" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="500" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">券在主库已经冻结成功，核销时却从延迟的从库读到了旧状态</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">假设核销时读的是从库：一笔订单用券支付，同一时间，一条分析 SQL 在从库上跑成了慢查询，主从同步开始延迟</text>
+<path d="M130 116V416" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M350 116V416" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M570 116V416" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M790 116V416" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<rect x="60" y="74" width="140" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="130" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付</text>
+<rect x="280" y="74" width="140" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="350" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券系统</text>
+<rect x="500" y="74" width="140" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="570" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">主库</text>
+<rect x="720" y="74" width="140" height="42" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="790" y="99.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">从库</text>
+<path d="M24 140H876" stroke="#e1dfd9"/>
+<rect x="24" y="130" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="144" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付前</text>
+<path d="M134 176H346" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="240" y="169" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">① 冻结这张券</text>
+<path d="M354 200H566" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="460" y="193" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">② 写入「已冻结」</text>
+<rect x="518" y="212" width="104" height="24" rx="12" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.4"/>
+<text x="570" y="228.5" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">已冻结</text>
+<path d="M626 224H734" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="680" y="217" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">③ 同步延迟</text>
+<rect x="738" y="212" width="104" height="24" rx="12" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="790" y="228.5" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">仍是可用</text>
+<path d="M24 268H876" stroke="#e1dfd9"/>
+<rect x="24" y="258" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="272" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付后</text>
+<path d="M134 304H346" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="240" y="297" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">④ 支付成功，核销</text>
+<path d="M354 328H786" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="460" y="321" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑤ 查这张券的状态</text>
+<path d="M786 356H354" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="460" y="349" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑥ 返回「可用」</text>
+<path d="M346 384H134" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="240" y="377" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑦ 拒绝：状态异常</text>
+<rect x="24" y="428" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="448.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">核销的判断没有错，错在看到的是过去；改法是交易链路上的查询一律走主库</text>
+<text x="24" y="484" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<path d="M62 480H90" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="98" y="484" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">正常调用</text>
+<path d="M166 480H194" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="202" y="484" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">主从同步</text>
+<path d="M270 480H298" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="306" y="484" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色 = 被旧状态带偏的步骤</text>
+<text x="470.14" y="484" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">①～⑦ = 先后顺序</text>
+</svg>

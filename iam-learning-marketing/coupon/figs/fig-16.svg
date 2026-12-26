@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 604" width="900" height="604" role="img" aria-label="重做以后：改动有九处，主链路不加新组件" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="604" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">重做以后：改动有九处，主链路不加新组件</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">和图 05 比，橙色是重做时新增或改动的部分，灰色和原来一样</text>
+<rect x="24" y="78" width="100" height="66" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="108" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">上游</text>
+<text x="74" y="126" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">调用券系统</text>
+<rect x="24" y="186" width="100" height="112" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="239" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">服务</text>
+<text x="74" y="257" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">不存数据</text>
+<rect x="24" y="340" width="100" height="52" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="363" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">存储</text>
+<text x="74" y="381" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">钱和券</text>
+<rect x="24" y="434" width="100" height="72" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="74" y="467" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">旁路</text>
+<text x="74" y="485" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">晚几秒也行</text>
+<rect x="140" y="78" width="140" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="210" y="106.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">运营、财务</text>
+<text x="210" y="124.5" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">管预算、建批次</text>
+<rect x="312" y="78" width="120" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="372" y="106.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">业务线、渠道</text>
+<text x="372" y="124.5" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">活动、分享、卡包</text>
+<rect x="446" y="78" width="120" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="506" y="106.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">App</text>
+<text x="506" y="124.5" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">用户看券</text>
+<rect x="580" y="78" width="120" height="66" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="640" y="106.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付</text>
+<text x="640" y="124.5" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">收款、退款</text>
+<rect x="744" y="78" width="132" height="66" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="810" y="98" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">推送平台</text>
+<text x="810" y="116" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">通知用户「您有一张券」</text>
+<text x="810" y="133" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">推之前先登记人数、时间</text>
+<path d="M810 147V165H702V183" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="716" y="180" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">按余量放行</text>
+<rect x="140" y="186" width="140" height="112" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="210" y="212" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">管理后台</text>
+<text x="210" y="230" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">配领券策略：限领、对照组</text>
+<text x="210" y="247" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">配用券策略：规则、选哪张</text>
+<text x="210" y="264" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">看效果：券带来多少订单</text>
+<text x="210" y="281" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">圈人、推送也从这里发起</text>
+<rect x="300" y="186" width="412" height="112" rx="10" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="312" y="205" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="700">在线服务</text>
+<rect x="312" y="216" width="120" height="72" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="372" y="239" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发券</text>
+<text x="372" y="257" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">按人限领</text>
+<text x="372" y="274" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">超过上限不发</text>
+<rect x="446" y="216" width="120" height="72" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="506" y="239" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">查券</text>
+<text x="506" y="257" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">列表有缓存</text>
+<text x="506" y="274" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">只读，不写库</text>
+<rect x="580" y="216" width="120" height="72" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="640" y="239" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用券</text>
+<text x="640" y="257" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">冻结、核销</text>
+<text x="640" y="274" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">没搬完的券当场搬</text>
+<path d="M210.0 147V183" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M372.0 147V213" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M506.0 147V213" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640.0 147V213" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="140" y="340" width="140" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="210" y="363" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">配置库 MySQL</text>
+<text x="210" y="381" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">活动、批次、规则</text>
+<rect x="312" y="340" width="120" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="372" y="363" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">Redis</text>
+<text x="372" y="381" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">余额、防重、缓存</text>
+<rect x="446" y="340" width="120" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="506" y="363" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用户券库 MySQL</text>
+<text x="506" y="381" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">按用户分库</text>
+<rect x="580" y="340" width="120" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="640" y="363" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">手机号券库</text>
+<text x="640" y="381" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">没注册的人的券</text>
+<path d="M210.0 301V337" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M506 301V318" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M372.0 318H640.0" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M372.0 318V337" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M506.0 318V337" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640.0 318V337" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M283 354H309" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<rect x="140" y="434" width="140" height="72" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="210" y="457" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">日志、报警</text>
+<text x="210" y="475" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">每条报警写明负责人</text>
+<text x="210" y="492" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">超时没处理就升级</text>
+<rect x="312" y="434" width="120" height="72" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="372" y="457" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">消息队列</text>
+<text x="372" y="475" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">搬券、回告发券方</text>
+<text x="372" y="492" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">上报用券记录</text>
+<rect x="446" y="434" width="108" height="72" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="500" y="457" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">专用数据副本</text>
+<text x="500" y="475" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">给分析、对账用</text>
+<text x="500" y="492" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">不碰主链路</text>
+<rect x="592" y="434" width="108" height="72" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="646" y="465.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">对账、分析</text>
+<text x="646" y="483.5" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">定时取数</text>
+<path d="M303 301V310H296V470H309" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#h)"/>
+<path d="M506.0 395V431" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="4 3" marker-end="url(#h)"/>
+<path d="M557 470H589" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<rect x="744" y="200" width="132" height="32" rx="6" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="810" y="220.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">下游</text>
+<rect x="744" y="240" width="132" height="58" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="810" y="256" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">用户中心</text>
+<text x="810" y="274" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">手机号换用户 ID</text>
+<text x="810" y="291" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">注册成功发消息</text>
+<rect x="744" y="306" width="132" height="44" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="810" y="325" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">风控</text>
+<text x="810" y="343" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">能不能领</text>
+<path d="M715 242H728" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M728 242V328" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M728 269H741" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M728 328H741" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="24" y="528" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="548.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">领券和用券仍然只走服务、Redis 和 MySQL；消息队列停了，只是搬券、回告和上报会晚一些</text>
+<text x="24" y="582" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="570" width="26" height="16" rx="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="96" y="582" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色 = 新增或改动</text>
+<rect x="216.14" y="570" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="250.14" y="582" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">和原来一样</text>
+<path d="M329.14 578H357.14" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="365.14" y="582" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">主链路</text>
+<path d="M422.14 578H450.14" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="458.14" y="582" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">虚线 = 异步、同步</text>
+</svg>

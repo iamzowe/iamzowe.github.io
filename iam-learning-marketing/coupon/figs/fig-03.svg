@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 426" width="900" height="426" role="img" aria-label="活动给财务看，批次给运营用，券给用户花" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="426" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">活动给财务看，批次给运营用，券给用户花</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">例：一笔 100 万元的预算，切成两个批次（数字是假设的）</text>
+<path d="M24 152H876" stroke="#e1dfd9"/>
+<path d="M24 242H876" stroke="#e1dfd9"/>
+<text x="24" y="108" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">财务</text>
+<text x="24" y="126" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">总共花多少，会不会超</text>
+<rect x="350" y="84" width="190" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="445" y="108" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">活动</text>
+<text x="445" y="126" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">预算 100 万元</text>
+<text x="676" y="108" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="400">管总额和起止时间</text>
+<text x="676" y="126" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">改动少，要稳</text>
+<text x="24" y="198" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">运营</text>
+<text x="24" y="216" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">这次活动怎么玩</text>
+<rect x="240" y="174" width="190" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="335" y="198" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">批次 A</text>
+<text x="335" y="216" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">10 元券，5 万张</text>
+<rect x="460" y="174" width="190" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="555" y="198" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">批次 B</text>
+<text x="555" y="216" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">20 元券，2.5 万张</text>
+<text x="676" y="198" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="400">管面额、条件、有效期</text>
+<text x="676" y="216" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">改动多，要灵活</text>
+<text x="24" y="288" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">用户</text>
+<text x="24" y="306" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">现在能不能用</text>
+<rect x="240" y="264" width="88" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="284" y="288" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券</text>
+<text x="284" y="306" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">用户甲</text>
+<rect x="342" y="264" width="88" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="386" y="288" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券</text>
+<text x="386" y="306" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">用户乙</text>
+<rect x="460" y="264" width="88" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="504" y="288" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券</text>
+<text x="504" y="306" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">用户甲</text>
+<rect x="562" y="264" width="88" height="54" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="606" y="288" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券</text>
+<text x="606" y="306" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">用户丙</text>
+<text x="676" y="288" font-size="11.5" fill="#1c1d1f" text-anchor="start" font-weight="400">管持有人和状态</text>
+<text x="676" y="306" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">量最大，要快</text>
+<path d="M445 141V158" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M445 158H335V171" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M445 158H555V171" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M335 231V248" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M335 248H284V261" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M335 248H386V261" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M555 231V248" fill="none" stroke="#1c1d1f" stroke-width="1.3"/>
+<path d="M555 248H504V261" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M555 248H606V261" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="24" y="340" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="360.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">每一层只回答一种人的问题；下一层加起来，永远不能超过上一层</text>
+<text x="24" y="402" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="390" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="96" y="402" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">系统里的一层</text>
+<path d="M186 398H214" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="222" y="402" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">从上往下切分</text>
+</svg>

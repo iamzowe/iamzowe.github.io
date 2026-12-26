@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 386" width="900" height="386" role="img" aria-label="逻辑库一开始就切好，扩容只是把其中一段搬到新实例" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="386" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">逻辑库一开始就切好，扩容只是把其中一段搬到新实例</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">用户券分成 100 个逻辑库（编号 00–99）、每库 100 张表；每一格是一组实例管的那一段（分段是举例）</text>
+<text x="24" y="104" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">第一阶段</text>
+<text x="24" y="122" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">1 组实例</text>
+<rect x="170" y="82" width="706" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="523" y="105" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">00–99</text>
+<text x="523" y="123" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 A</text>
+<text x="24" y="176" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">第二阶段</text>
+<text x="24" y="194" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">2 组实例</text>
+<rect x="170" y="154" width="350" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="345" y="177" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">00–49</text>
+<text x="345" y="195" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 A</text>
+<rect x="526" y="154" width="350" height="52" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="701" y="177" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">50–99</text>
+<text x="701" y="195" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 B</text>
+<text x="24" y="248" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">第三阶段</text>
+<text x="24" y="266" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">4 组实例</text>
+<rect x="170" y="226" width="173.5" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="256.75" y="249" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">00–24</text>
+<text x="256.75" y="267" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 A</text>
+<rect x="349.5" y="226" width="170.5" height="52" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="434.75" y="249" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">25–49</text>
+<text x="434.75" y="267" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 C</text>
+<rect x="526" y="226" width="170.5" height="52" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="611.25" y="249" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">50–74</text>
+<text x="611.25" y="267" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 B</text>
+<rect x="702.5" y="226" width="173.5" height="52" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="789.25" y="249" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">75–99</text>
+<text x="789.25" y="267" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">实例 D</text>
+<rect x="24" y="302" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="322.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">用户落在哪个逻辑库从未改变，所以不需要逐行迁移数据，只改路由</text>
+<text x="24" y="366" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="354" width="26" height="16" rx="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="96" y="366" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色框 = 这一步新增的实例</text>
+<rect x="260.14" y="354" width="26" height="16" rx="4" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="294.14" y="366" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">灰色框 = 原有实例</text>
+<text x="414.28" y="366" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">格子里的数字 = 逻辑库编号</text>
+</svg>

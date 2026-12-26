@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 856" width="900" height="856" role="img" aria-label="用券：选定一张后先过风控，再冻结，付款成功才核销" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="856" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">用券：选定一张后先过风控，再冻结，付款成功才核销</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">灰底两列是两道判断，风控由业务系统去问，不经过券系统；「不能用、能用」和「付款成功、取消付款」都是二选一</text>
+<rect x="86" y="84" width="108" height="680" rx="10" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<rect x="542" y="84" width="108" height="680" rx="10" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<path d="M432 84V79H760V84" fill="none" stroke="#1c1d1f"/>
+<text x="596" y="73" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">券系统内部</text>
+<path d="M140 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M254 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M368 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M482 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M596 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M710 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<path d="M824 134V760" stroke="#b9b6ad" stroke-dasharray="3 4"/>
+<rect x="90" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.6"/>
+<text x="140" y="110" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">风控</text>
+<text x="140" y="128" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">看人</text>
+<rect x="204" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="254" y="117.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">业务系统</text>
+<rect x="318" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="368" y="117.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付</text>
+<rect x="432" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="482" y="117.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">券服务</text>
+<rect x="546" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.6"/>
+<text x="596" y="110" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">规则引擎</text>
+<text x="596" y="128" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">看券和订单</text>
+<rect x="660" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="710" y="117.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">MySQL 主库</text>
+<rect x="774" y="92" width="100" height="42" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="824" y="117.5" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">发券方</text>
+<path d="M24 156H876" stroke="#e1dfd9"/>
+<rect x="24" y="146" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="160" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">查券</text>
+<path d="M258 188H478" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="311" y="181" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">① 订单能用哪些券</text>
+<path d="M486 212H706" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="539" y="205" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">② 取出没过期的券</text>
+<path d="M486 236H592" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="539" y="229" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">③ 逐张判断，排序</text>
+<path d="M478 260H258" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="311" y="253" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">④ 返回可用券列表</text>
+<path d="M24 282H876" stroke="#e1dfd9"/>
+<rect x="24" y="272" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="286" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">选定</text>
+<rect x="198" y="296" width="164" height="24" rx="12" fill="#ffffff" stroke="#1c1d1f" stroke-width="1.2"/>
+<text x="280" y="312.5" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑤ 默认选一张，或用户换</text>
+<path d="M250 344H144" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="197" y="337" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑥ 这个人能不能用</text>
+<path d="M24 368H876" stroke="#e1dfd9"/>
+<rect x="24" y="358" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="372" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">不能用</text>
+<path d="M258 400H364" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="311" y="393" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑦ 不能用 全额支付</text>
+<text x="382" y="404" font-size="11" fill="#1c1d1f" text-anchor="start" font-weight="700">不用券，流程到这里结束</text>
+<path d="M24 424H876" stroke="#e1dfd9"/>
+<rect x="24" y="414" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="428" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">能用</text>
+<path d="M258 456H364" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="311" y="449" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑦ 能用 去支付</text>
+<path d="M372 480H478" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="425" y="473" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑧ 冻结这张券</text>
+<path d="M486 504H592" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="539" y="497" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑨ 规则再查一遍</text>
+<path d="M486 528H706" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="539" y="521" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑩ 可用 → 已冻结</text>
+<path d="M24 552H876" stroke="#e1dfd9"/>
+<rect x="24" y="542" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="556" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">付款成功</text>
+<path d="M372 584H478" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="425" y="577" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑪ 核销这张券</text>
+<path d="M486 608H706" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="539" y="601" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑫ 已冻结 → 已核销</text>
+<path d="M478 632H372" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="425" y="625" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑬ 核销成功</text>
+<path d="M478 656H144" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="425" y="649" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑭ 上报用券记录</text>
+<path d="M486 680H820" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="539" y="673" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑮ 回告发券方</text>
+<path d="M24 702H876" stroke="#e1dfd9"/>
+<rect x="24" y="692" width="58" height="20" rx="5" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="53" y="706" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">取消付款</text>
+<path d="M372 732H478" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="425" y="725" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="400">⑪ 解冻这张券</text>
+<path d="M486 752H706" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="539" y="745" font-size="11" fill="#1c1d1f" text-anchor="middle" font-weight="700">⑫ 已冻结 → 可用</text>
+<rect x="24" y="778" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="798.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">风控没通过，就全额支付，券还是「可用」；通过了才冻结，再看付款成功还是取消</text>
+<text x="24" y="836" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<path d="M62 832H90" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="98" y="836" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">调用和返回</text>
+<path d="M177 832H205" fill="none" stroke="#e96a35" stroke-width="2" marker-end="url(#h)"/>
+<text x="213" y="836" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">橙色 = 改变券的状态</text>
+<path d="M344.14 832H372.14" fill="none" stroke="#1c1d1f" stroke-width="1.3" stroke-dasharray="4 3" marker-end="url(#a)"/>
+<text x="380.14" y="836" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">返回以后再做，不影响付款</text>
+<rect x="536.14" y="824" width="26" height="16" rx="4" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="570.14" y="836" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">两道判断</text>
+</svg>

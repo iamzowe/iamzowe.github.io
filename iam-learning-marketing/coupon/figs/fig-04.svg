@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 348" width="900" height="348" role="img" aria-label="券的状态沿固定方向走，只有支付取消能让它退回「可用」" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="348" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">券的状态沿固定方向走，只有支付取消能让它退回「可用」</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">一张券从发出到退款或过期；箭头旁写触发它的动作。人工作废不在图内</text>
+<circle cx="36" cy="127" r="6" fill="#1c1d1f"/>
+<path d="M45 127H87" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="66" y="118" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">发券</text>
+<rect x="90" y="104" width="130" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="155" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">可用</text>
+<rect x="300" y="104" width="130" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="365" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">已冻结</text>
+<rect x="510" y="104" width="130" height="46" rx="23" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="575" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">已核销</text>
+<rect x="720" y="104" width="130" height="46" rx="23" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+<text x="785" y="132" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">已退款</text>
+<path d="M223 127H297" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="260" y="118" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">支付前</text>
+<path d="M433 127H507" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="470" y="118" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">支付成功</text>
+<path d="M643 127H717" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="680" y="118" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">退款</text>
+<path d="M365 101V84H155V101" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#h)"/>
+<text x="260" y="78" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">支付取消，解冻</text>
+<path d="M155 153V193" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="167" y="177" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">过了有效期还没用</text>
+<rect x="90" y="196" width="130" height="46" rx="23" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+<text x="155" y="224" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">已过期</text>
+<rect x="24" y="264" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="284.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">每次更新都把旧状态写进条件：两个订单抢同一张券，只有一个能成功</text>
+<text x="24" y="326" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="314" width="26" height="16" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="96" y="326" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">状态</text>
+<rect x="142" y="314" width="26" height="16" rx="8" fill="#ffffff" stroke="#1c1d1f" stroke-width="2"/>
+<text x="176" y="326" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">终态</text>
+<path d="M222 322H250" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="258" y="326" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">往前走</text>
+<path d="M315 322H343" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#h)"/>
+<text x="351" y="326" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">退回</text>
+<text x="397" y="326" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">圆点 = 券在这里产生</text>
+</svg>

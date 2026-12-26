@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 392" width="900" height="392" role="img" aria-label="一轮推送，请求被放大三次，最后全压到数据库上" font-family="PingFang SC, 'Noto Sans SC', 'Microsoft YaHei', sans-serif">
+<rect width="900" height="392" fill="#ffffff"/>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#1c1d1f" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+<marker id="h" viewBox="0 0 10 10" refX="8.5" refY="5" markerUnits="userSpaceOnUse" markerWidth="10" markerHeight="10" orient="auto-start-reverse">
+<path d="M1.5 1.5L8.5 5L1.5 8.5" fill="none" stroke="#e96a35" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+</marker>
+</defs>
+<text x="24" y="32" font-size="16" fill="#1c1d1f" text-anchor="start" font-weight="700">一轮推送，请求被放大三次，最后全压到数据库上</text>
+<text x="24" y="53" font-size="11.5" fill="#5d6066" text-anchor="start" font-weight="400">假设券列表没有缓存；同一批用户，平时分散着打开，推送之后集中打开</text>
+<text x="24" y="90" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">① 时间挤在一起</text>
+<text x="372" y="90" font-size="12.5" fill="#1c1d1f" text-anchor="start" font-weight="700">② 一次打开，带出多次请求</text>
+<rect x="40" y="226" width="270" height="14" fill="#eeeeeb"/>
+<path d="M150 240C156 240 158 118 170 118C184 118 194 226 226 240Z" fill="#e96a35" fill-opacity="0.85"/>
+<path d="M40 240H318" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="190" y="126" font-size="11" fill="#e96a35" text-anchor="start" font-weight="700">推送后：几分钟内一起打开</text>
+<text x="240" y="218" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">平时：分散在一天</text>
+<text x="296" y="256" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">时间</text>
+<text x="40" y="108" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">请求数</text>
+<path d="M40 240V116" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M346 78V262" stroke="#e1dfd9"/>
+<rect x="372" y="112" width="100" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="422" y="137" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">打开 App</text>
+<text x="422" y="155" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">点开推送</text>
+<path d="M475 140H501" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="504" y="112" width="126" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="567" y="137" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">查券列表</text>
+<text x="567" y="155" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">没有缓存，直接查库</text>
+<path d="M633 140H659" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="662" y="112" width="104" height="56" rx="8" fill="#ffffff" stroke="#b9b6ad" stroke-width="1"/>
+<text x="714" y="137" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">搬手机号券</text>
+<text x="714" y="155" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">最多写 60 次</text>
+<path d="M769 140H791" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="794" y="112" width="82" height="56" rx="8" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="835" y="137" font-size="12.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">数据库</text>
+<text x="835" y="155" font-size="11" fill="#5d6066" text-anchor="middle" font-weight="400">排队、超时</text>
+<path d="M835 171V222H422V171" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#h)"/>
+<text x="628" y="214" font-size="11.5" fill="#1c1d1f" text-anchor="middle" font-weight="700">③ 越慢，请求越多：打不开就反复刷新</text>
+<rect x="24" y="286" width="852" height="32" rx="8" fill="#eeeeeb" fill-opacity="0.6"/>
+<text x="36" y="306.5" font-size="12" fill="#1c1d1f" text-anchor="start" font-weight="400">用户还是那些用户，只是挤在同一时刻来；分批推送，就是把这个尖峰重新摊平</text>
+<text x="24" y="362" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">图例：</text>
+<rect x="62" y="350" width="26" height="16" rx="4" fill="#e96a35" stroke="#e96a35" stroke-width="1"/>
+<text x="96" y="362" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">推送后的请求</text>
+<rect x="186" y="350" width="26" height="16" rx="4" fill="#eeeeeb" stroke="#eeeeeb" stroke-width="1"/>
+<text x="220" y="362" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">平时的请求</text>
+<path d="M299 358H327" fill="none" stroke="#1c1d1f" stroke-width="1.3" marker-end="url(#a)"/>
+<text x="335" y="362" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">请求经过的步骤</text>
+<path d="M436 358H464" fill="none" stroke="#e96a35" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#h)"/>
+<text x="472" y="362" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">重试带来的新请求</text>
+<rect x="584" y="350" width="26" height="16" rx="4" fill="#ffffff" stroke="#e96a35" stroke-width="2"/>
+<text x="618" y="362" font-size="11" fill="#5d6066" text-anchor="start" font-weight="400">被压垮的地方</text>
+</svg>
