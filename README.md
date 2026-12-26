@@ -14,4 +14,4 @@
 
 ## 许可协议
 
-各系列的许可协议见各自的系列首页。U 卡系列的正文和插图采用 CC BY-NC-ND 4.0，见 [iam-learning-card/LICENSE](iam-learning-card/LICENSE)。
+文章和插图采用 CC BY-NC-ND 4.0，见根目录 [LICENSE](LICENSE)。
